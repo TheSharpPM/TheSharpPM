@@ -1,7 +1,146 @@
 {
-  "updated": "2026-11-28T13:50:51.053523+00:00",
-  "total": 916,
+  "updated": "2026-11-29T13:57:45.452665+00:00",
+  "total": 923,
   "items": [
+    {
+      "title": "Critical User Journeys and Jobs to Be Done: Why You Need Both",
+      "url": "https://medium.com/@alan.ho/critical-user-journeys-and-jobs-to-be-done-why-you-need-both-c938a19640f6?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-11-29T13:48:59+00:00",
+      "summary": "One guides discovery and strategy; the other clarifies ownership, measurement, and what matters most under pressure Continue reading on Medium »",
+      "tags": [
+        "Metrics"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "AI Tools That Interview Customers for You",
+      "url": "https://medium.com/@narek_92448/ai-tools-that-interview-customers-for-you-00b9a3461230?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-11-29T13:44:36+00:00",
+      "summary": "Frank AI Researcher docs Continue reading on Medium »",
+      "tags": [
+        "AI Strategy",
+        "Career"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Mediocre AI?",
+      "url": "https://medium.com/10-min-briefing-on-startup-tech-news/mediocre-ai-stefan-wolpers-age-of-product-com-65099f587fb0?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-11-29T13:38:04+00:00",
+      "summary": "Why Your Colleagues May Fall Victim to a Sampling Error Continue reading on Food for Agile Thought »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Coding is solved—now what do we do? | Simon Willison",
+      "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+      "source": "Lenny's Newsletter",
+      "type": "article",
+      "date": "2026-11-29T13:31:32+00:00",
+      "summary": "Listen now (74 mins) | Simon Willison on what it feels like to be a working engineer at the end of 2026",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Meet the Product Coalition agents",
+      "url": "https://www.productcoalition.com/p/meet-the-product-coalition-agents",
+      "source": "Product Coalition",
+      "type": "article",
+      "date": "2026-11-29T13:20:21+00:00",
+      "summary": "Real work, every day. A small team of AI agents helps run the publication, the podcast and the community.",
+      "tags": [
+        "AI Strategy",
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Why the Road to Rosie Starts With a Vacuum | Matic",
+      "url": "https://a16z.simplecast.com/episodes/why-the-road-to-rosie-starts-with-a-vacuum-matic-QkfBfhYW",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-11-29T11:00:00+00:00",
+      "summary": "The race to build a robot for the home is increasingly focused on humanoids. Matic is taking the opposite approach: start with one mundane chore, make the robot reliable enough that families actually trust it, and build toward “Rosie the Robot” from there. For The Method, Sophia",
+      "tags": [
+        "Automation",
+        "Hardware Differentiation"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Stripe: Events Manager, Event Technology and Registration",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-events-manager-event-technology-and-registration",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-11-29T06:02:41+00:00",
+      "summary": "Headquarters: Remote US About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunitie...",
+      "tags": [
+        "Career",
+        "Compliance",
+        "Communication"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Reddit: Machine Learning Manager, Feed Ecosystems",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-machine-learning-manager-feed-ecosystems",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-11-29T06:02:34+00:00",
+      "summary": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
+      "tags": [
+        "AI Strategy",
+        "Career",
+        "Leadership"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "🔮 The 1.3-second hijack, tokens over talent & robots vs. mirrors++",
+      "url": "https://www.exponentialview.co/p/ev-612",
+      "source": "Exponential View",
+      "type": "trend",
+      "date": "2026-11-29T04:42:33+00:00",
+      "summary": "Your Sunday briefing on AI and the exponential age",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+      "source": "Lenny's Newsletter",
+      "type": "article",
+      "date": "2026-11-28T21:00:32+00:00",
+      "summary": "Community Wisdom 307",
+      "tags": [
+        "Community"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "If AI Can Do the Math, What Do the Mathematicians Do?",
+      "url": "https://a16z.simplecast.com/episodes/if-ai-can-do-the-math-what-do-the-mathematicians-do-OoSy9OFi",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-11-28T17:03:23+00:00",
+      "summary": "What’s it like to watch AI solve a problem you’ve spent years on? Researcher Ittai Abraham spent about two years working on a set of math problems. Years later, he gave one of them to an AI model. In about an hour, it made progress where he’d gotten stuck. Stanford cryptographer",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "What I Thought Made a Great Product in 2023 vs. What I Think Now",
       "url": "https://medium.com/@olafioyeseyifunmi/what-i-thought-made-a-great-product-in-2023-vs-what-i-think-now-490400f4bce5?source=rss------product_management-5",
@@ -572,6 +711,18 @@
       "is_fallback": true
     },
     {
+      "title": "Aide",
+      "url": "https://www.producthunt.com/products/aide-4",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-11-24T07:56:31+00:00",
+      "summary": "Minimalist Activity Monitor for Mac Discussion | Link",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
       "title": "Storyblok: Senior QA Engineer - Europe",
       "url": "https://weworkremotely.com/remote-jobs/storyblok-senior-qa-engineer-europe",
       "source": "We Work Remotely",
@@ -831,6 +982,18 @@
       "tags": [
         "AI Strategy",
         "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "IconJar 3",
+      "url": "https://www.producthunt.com/products/iconjar",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-11-21T21:55:50+00:00",
+      "summary": "Every icon you own, in one searchable library on your Mac Discussion | Link",
+      "tags": [
+        "Product Strategy"
       ],
       "is_fallback": true
     },
@@ -11335,79 +11498,6 @@
       "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
       "tags": [
         "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "How I turned Claude into a self-improving PM assistant | Daniel Blum (PM, Melio)",
-      "url": "https://www.lennysnewsletter.com/p/how-i-turned-claude-into-a-self-improving",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-08-31T12:04:18+00:00",
-      "summary": "Listen now | 🎙️ PM Daniel Blum walks through the exact Cowork and Claude setup that manages his Notion, tracks his tasks across Slack and email, and self-improves every week without him lifting a finger",
-      "tags": [
-        "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "I Shipped Smart AI With Zero Data. Users Noticed Immediately",
-      "url": "https://medium.com/@gmtasoftware/i-shipped-smart-ai-with-zero-data-users-noticed-immediately-843f07a7008f?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-08-31T10:41:40+00:00",
-      "summary": "Priya Nair’s habit-tracking app, Loopwell, launched with the feature she was proudest of: an AI engine that would learn each user’s rhythm… Continue reading on Medium »",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Better Work Is Not Better Thinking — Weekly Notes for EdTech Platform Builders, August 31, 2026",
-      "url": "https://medium.com/@benjaminmeindl/better-work-is-not-better-thinking-weekly-notes-for-edtech-platform-builders-august-31-2026-6e1fb33cf23d?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-08-31T10:30:50+00:00",
-      "summary": "A grading design that favored polished submissions over measured reasoning, plus a week of trust-boundary failures in agent infrastructure Continue reading on Medium »",
-      "tags": [
-        "Platform Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Meta Settles, A Framework For Regulating Content, The Rest of Big Tech",
-      "url": "https://stratechery.com/2026/meta-settles-a-framework-for-regulating-content-the-rest-of-big-tech/",
-      "source": "Stratechery",
-      "type": "trend",
-      "date": "2026-08-31T10:00:00+00:00",
-      "summary": "Meta's settlement makes sense for all parties, but the entire sage highlights why any solution to regulating technology feels off.",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Gavin Baker: Why AI Demand Is Outrunning Compute Supply",
-      "url": "https://a16z.simplecast.com/episodes/gavin-baker-why-ai-demand-is-outrunning-compute-supply-z97oFoOG",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-08-31T10:00:00+00:00",
-      "summary": "a16z’s David George sits down with Gavin Baker to unpack the state of the AI boom, why demand for intelligence may still be dramatically underestimated, and why the outcome doesn't necessarily have to be winner-take-all. David and Gavin explore the possibility that frontier labs,...",
-      "tags": [
-        "AI Strategy",
-        "Security"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "EP–2350 FX–MIC",
-      "url": "https://www.producthunt.com/products/teenage-engineering",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-08-31T04:41:46+00:00",
-      "summary": "The programmable mic you can squeeze, shake & play Discussion | Link",
-      "tags": [
-        "Product Strategy"
       ],
       "is_fallback": true
     }
