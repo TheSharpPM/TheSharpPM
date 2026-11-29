@@ -1,0 +1,46 @@
+{
+  "edition": "2026-11-29",
+  "headline_theme": "AI tools amplify, they don't democratize",
+  "target_audience": "Senior PM",
+  "hook_source": "Exponential View",
+  "editorial": "Azeem Azhar’s “🔮 The 1.3‑second hijack, tokens over talent & robots vs. mirrors++” (Exponential View) shows that a sub‑second latency edge can swing market share, but only for firms that already own the data pipelines to exploit it. The headline that AI will level the playing field is a myth; the real story is that AI becomes a new bottleneck, rewarding those with entrenched infrastructure.\n\nBenedict Evans argues in \"AI, tools and transformation\" that the real impact of AI will be on the *process* of product work, not the *outcome* of every feature. He notes that teams that simply slap a model onto an existing workflow see marginal gains, while firms that redesign their decision‑making loops around model output unlock true productivity. The ProductTalk podcast with Teresa Torres and Petra Wille reinforces the point: without disciplined discovery rituals, even the smartest model becomes noise. Together these pieces expose a false dichotomy: AI is not a universal shortcut, it’s a lever that magnifies existing organizational strengths and weaknesses.\n\nFor Senior PMs, the mandate is clear: stop chasing shiny APIs and start engineering the *process* that lets your best people use those APIs at scale. Prioritize a cross‑functional data‑ownership charter, embed model‑evaluation checkpoints in your roadmap, and allocate budget to the tooling scaffolding (data pipelines, monitoring, governance) rather than the model itself. Your influence over engineering, design, and analytics teams gives you the authority to set those standards. This week, audit one major feature pipeline for data‑quality gaps, draft a lightweight model‑review template, and schedule a discovery sprint that forces the team to ask \"what decision does the model actually inform?\" before any code is written.",
+  "key_takeaways": [
+    "AI amplifies existing organizational strengths and weaknesses rather than leveling the field.",
+    "Process redesign, not model adoption, delivers meaningful productivity gains.",
+    "Infrastructure and data quality are the real competitive moats in an AI‑first world."
+  ],
+  "must_reads": [
+    {
+      "source": "Benedict Evans",
+      "title": "AI, tools and transformation",
+      "url": "https://www.ben-evans.com/benedictevans/2026/9/3/ai-tools-and-transformation",
+      "why": "Evans cuts through the hype, showing that AI’s true leverage lies in reshaping product workflows. He warns that teams that merely bolt a model onto legacy processes will see only incremental gains, a caution any PM eyeing quick wins must heed."
+    },
+    {
+      "source": "Exponential View",
+      "title": "🔮 The 1.3‑second hijack, tokens over talent & robots vs. mirrors++",
+      "url": "https://www.exponentialview.co/p/ev-612",
+      "why": "Azhar’s deep‑dive reveals how a sub‑second latency advantage can swing market share, but only for firms with the data‑engineering depth to exploit it. The piece underscores that AI power is bounded by infrastructure, not imagination."
+    },
+    {
+      "source": "ProductTalk",
+      "title": "Bugs – All Things Product Podcast with Teresa Torres & Petra Wille",
+      "url": "https://www.producttalk.org/bugs-all-things-product-podcast-with-teresa-torres-petra-wille/",
+      "why": "Torres and Wille stress disciplined discovery as the antidote to AI‑induced noise, reminding senior product leaders that without clear hypothesis testing, even the smartest model becomes a distraction."
+    }
+  ],
+  "contrarian": {
+    "note": "Thompson argues that AI centralization will diminish the impact of individual product champions, suggesting a future where only well‑resourced teams can shape markets – a stark counterpoint to any narrative that AI democratizes product influence.",
+    "source": "Stratechery",
+    "title": "The Individual Exception",
+    "url": "https://stratechery.com/2026/the-individual-exception/"
+  },
+  "also_worth": [],
+  "pm_homework": [
+    "Audit a major feature pipeline for data‑quality gaps and document findings.",
+    "Draft a lightweight model‑review checklist that forces a decision‑impact justification before engineering begins.",
+    "Run a discovery sprint that forces the team to articulate the specific decision a model is meant to improve."
+  ],
+  "generated_at": "2026-11-29T16:13:49.780656+00:00",
+  "model_used": "openai/gpt-oss-120b"
+}

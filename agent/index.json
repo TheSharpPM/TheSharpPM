@@ -1,6 +1,11 @@
 {
   "editions": [
     {
+      "date": "2026-11-29",
+      "headline_theme": "AI tools amplify, they don't democratize",
+      "file": "agent/2026-11-29.json"
+    },
+    {
       "date": "2026-11-22",
       "headline_theme": "AI hype is a distraction; focus on decision hygiene",
       "file": "agent/2026-11-22.json"
@@ -161,5 +166,5 @@
       "file": "agent/2026-05-03.json"
     }
   ],
-  "updated_at": "2026-11-22T15:15:52.793840+00:00"
+  "updated_at": "2026-11-29T16:13:49.781033+00:00"
 }
