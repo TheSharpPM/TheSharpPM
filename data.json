@@ -1,7 +1,206 @@
 {
-  "updated": "2026-11-29T13:57:45.452665+00:00",
-  "total": 923,
+  "updated": "2026-11-30T16:29:07.061221+00:00",
+  "total": 928,
   "items": [
+    {
+      "title": "The PRD Didn’t Disappear — It Moved Into Prototypes, Evals, and Agent Skills",
+      "url": "https://garythomasgeorge.medium.com/the-prd-didnt-disappear-it-moved-into-prototypes-evals-and-agent-skills-f510f785ca8a?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-11-30T16:15:31+00:00",
+      "summary": "Reflections on Jaclyn Konzelmann’s “The PRD I Was Proud Of (And Why I’d Never Write It Today)” Continue reading on Medium »",
+      "tags": [
+        "Product Design"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+      "source": "Lenny's Newsletter",
+      "type": "article",
+      "date": "2026-11-30T16:02:00+00:00",
+      "summary": "Your weekly listens from How I AI, part of the Lenny's Podcast Network",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Before you put an LLM in your product, test it on 200 answers you already know",
+      "url": "https://medium.com/@sayarhjalil/before-you-put-an-llm-in-your-product-test-it-on-200-answers-you-already-know-5fced91de997?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-11-30T15:32:30+00:00",
+      "summary": "I skipped this step on a lead-finding tool for a VC fund. It’s the one thing I’d do differently. Continue reading on Medium »",
+      "tags": [
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Chs. 12 & 13: Managing Discovery Cycles & Showing Your Work",
+      "url": "https://www.producttalk.org/chs-12-13-managing-discovery-cycles-showing-your-work/",
+      "source": "Product Talk",
+      "type": "article",
+      "date": "2026-11-30T14:00:00+00:00",
+      "summary": "Continuous Discovery Habits turns five this year. And to celebrate we are reading the book together. Each month, I am releasing an in-depth reading guide that includes: The chapters we will be reading A preview of the most important concepts we'll be learning about Short videos y...",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+      "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+      "source": "Lenny's Newsletter",
+      "type": "article",
+      "date": "2026-11-30T13:04:13+00:00",
+      "summary": "Listen now | 🎙️ Turning recordings into shorts, changelogs into pop-punk product videos, and blog posts into animated podcasts with Claude, Gemini 4 Neon, Suno, and HyperFrames",
+      "tags": [
+        "AI Tools",
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Nine Specs That Decide Whether a 4G Dash Cam Sells in Your Market",
+      "url": "https://medium.com/@amj276394/nine-specs-that-decide-whether-a-4g-dash-cam-sells-in-your-market-19cdc3192621?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-11-30T13:01:01+00:00",
+      "summary": "This article was first published on our blog at Custom 4G Dash Cam Solutions: OEM/ODM for Fleet and Commercial Use, where we share… Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "📈 What 300 years of tech booms tell us about AI",
+      "url": "https://www.exponentialview.co/p/monday-data-300-years-tech-booms",
+      "source": "Exponential View",
+      "type": "trend",
+      "date": "2026-11-30T11:08:09+00:00",
+      "summary": "Three in four technology booms that needed a physical buildout ended in a bust...",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Agentic Commerce and Cart Construction",
+      "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+      "source": "Stratechery",
+      "type": "trend",
+      "date": "2026-11-30T11:00:00+00:00",
+      "summary": "Agentic commerce is misunderstood: the purchase isn't the point; having a partner who solves problems — and constructs carts — is the future, and Meta's big opportunity.",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "What Actually Makes a Startup Defensible? | Andrey Fradkin",
+      "url": "https://a16z.simplecast.com/episodes/what-actually-makes-a-startup-defensible-andrey-fradkin-jm3UQSDA",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-11-30T11:00:00+00:00",
+      "summary": "Founders talk constantly about network effects, flywheels, data moats, and defensibility. But how much of that language actually helps predict which companies win? a16z’s Martin Casado sits down with economist Andrey Fradkin to reconcile the startup vocabulary of defensibility wi...",
+      "tags": [
+        "Competitive Analysis",
+        "Platform Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "The Part of a 4G Dash Cam Deal That No Spec Sheet Covers",
+      "url": "https://medium.com/@amj276394/the-part-of-a-4g-dash-cam-deal-that-no-spec-sheet-covers-5da664bd7b5a?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-11-30T10:31:01+00:00",
+      "summary": "This article was first published on our blog at How 4G Live Streaming Dash Cams Transform Real-Time Fleet Monitoring, where we share… Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Product-Led Summit Toronto | November 2026",
+      "url": "https://www.productledalliance.com/product-led-summit-toronto-2026/",
+      "source": "Product-Led Alliance",
+      "type": "event",
+      "date": "2026-11-30T10:07:34+00:00",
+      "summary": "Catch up with all sessions from Product-Led Summit Toronto, including insights from eBay, Adobe, Air Canada, Thomson Reuters, and more.",
+      "tags": [
+        "Product Culture"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "AI for Product Leaders 2026",
+      "url": "https://www.productledalliance.com/ai-for-product-leaders-report/",
+      "source": "Product-Led Alliance",
+      "type": "event",
+      "date": "2026-11-30T07:55:00+00:00",
+      "summary": "Download the AI for Product Leaders 2026 report: see how your AI adoption compares, learn from product leaders at Oracle, Salesforce and more, and get a ready-to-use AI action checklist.",
+      "tags": [
+        "AI Strategy",
+        "Leadership"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Reddit: Machine Learning Manager, Feed Relevance (Retrieval)",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-machine-learning-manager-feed-relevance-retrieval",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-11-30T06:02:17+00:00",
+      "summary": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
+      "tags": [
+        "AI Strategy",
+        "Career",
+        "Leadership"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Pinterest: Sr. Data Scientist, Core",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-data-scientist-core",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-11-30T06:02:17+00:00",
+      "summary": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the",
+      "tags": [
+        "AI Strategy",
+        "Career",
+        "Data"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "nullfar",
+      "url": "https://www.producthunt.com/products/nullfar",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-11-29T19:52:08+00:00",
+      "summary": "Browser video calls over encrypted WebRTC with 0 setup Discussion | Link",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "not24get.me",
+      "url": "https://www.producthunt.com/products/not24get",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-11-29T19:26:07+00:00",
+      "summary": "Now with stored page copies, dead-link checks and AI search Discussion | Link",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "Critical User Journeys and Jobs to Be Done: Why You Need Both",
       "url": "https://medium.com/@alan.ho/critical-user-journeys-and-jobs-to-be-done-why-you-need-both-c938a19640f6?source=rss------product_strategy-5",
@@ -11363,141 +11562,6 @@
       "summary": "The easiest way to respond to a confused customer is to blame the customer. Continue reading on Medium »",
       "tags": [
         "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "49agents IDE",
-      "url": "https://www.producthunt.com/products/49agents-ide",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-01T15:06:23+00:00",
-      "summary": "2D IDE for running agents across projects without fatigue Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "How to turn your AI into a world-class designer",
-      "url": "https://www.lennysnewsletter.com/p/how-to-turn-your-ai-into-a-world",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-09-01T12:45:59+00:00",
-      "summary": "An end-to-end process for tapping into AI’s hidden creativity",
-      "tags": [
-        "AI Strategy",
-        "Product Design"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Activation debt:  The balance most PMs never measure",
-      "url": "https://www.productledalliance.com/activation-debt-the-balance-most-pms-never-measure/",
-      "source": "Product-Led Alliance",
-      "type": "event",
-      "date": "2026-09-01T12:00:19+00:00",
-      "summary": "Why activation isn’t a moment; it’s an ongoing balance, and what it costs you when you treat it like an event",
-      "tags": [
-        "Growth"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "A Billion People Use Gemini. But How Many Are Thinking Better?",
-      "url": "https://medium.com/@tohbie.adelaja/a-billion-people-use-gemini-but-how-many-are-thinking-better-db4266e136b1?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-01T10:04:41+00:00",
-      "summary": "If you're ready to lead with curiosity over speed, this blueprint is your wake-up call. Continue reading on Medium »",
-      "tags": [
-        "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "📈 Data to start your week",
-      "url": "https://www.exponentialview.co/p/data-to-start-your-week-01-09-26",
-      "source": "Exponential View",
-      "type": "trend",
-      "date": "2026-09-01T10:03:24+00:00",
-      "summary": "Nvidia doubles again; AI’s cover-up habit; the $1.50 data centre bill++",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Nvidia Earnings, Dollars Per Gigawatt, Open and Hugging Face",
-      "url": "https://stratechery.com/2026/nvidia-earnings-dollars-per-gigawatt-open-and-hugging-face/",
-      "source": "Stratechery",
-      "type": "trend",
-      "date": "2026-09-01T10:00:00+00:00",
-      "summary": "Nvidia's earnings were remarking and boring — two sides of the same coin. Everything the company does is about avoiding a consolidated world.",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Daniel Litt: The Mathematician's Guide to AI",
-      "url": "https://a16z.simplecast.com/episodes/daniel-litt-the-mathematicians-guide-to-ai-TyLaUSzk",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-01T10:00:00+00:00",
-      "summary": "a16z’s Lisha Li sits down with Daniel Litt, Assistant Professor of Mathematics at the University of Toronto, to unpack AI's rapid progress in mathematics, what today's frontier models can actually do, and what they're still missing about the way mathematicians think. Daniel expla...",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "The Recording Mistakes I Notice Most Often in Product Demos",
-      "url": "https://medium.com/@morgankung.focusee/the-recording-mistakes-i-notice-most-often-in-product-demos-d9f931c534c1?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-01T09:32:32+00:00",
-      "summary": "I’ve watched a lot of product demos over the years — both as a founder building software and as someone who spends a lot of time thinking… Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "ZoomInfo Technologies LLC: Manager, Data Platform",
-      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-manager-data-platform",
-      "source": "We Work Remotely",
-      "type": "job",
-      "date": "2026-09-01T07:30:49+00:00",
-      "summary": "Headquarters: Remote ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that amplify your impact and a culture",
-      "tags": [
-        "Career",
-        "AI Strategy",
-        "Data"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Can a Super App Start with Internal Teams Before Opening to Partners?",
-      "url": "https://medium.com/@FinClip/can-a-super-app-start-with-internal-teams-before-opening-to-partners-232f6debcaf8?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-01T06:38:42+00:00",
-      "summary": "The partner ecosystem often appears first in a super app strategy deck. Continue reading on Medium »",
-      "tags": [
-        "Platform Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "🎙️ How I AI: How this PM uses Claude to handle 70% to 80% of his workday",
-      "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-this-pm-uses-claude",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-08-31T15:01:58+00:00",
-      "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
-      "tags": [
-        "AI Tools"
       ],
       "is_fallback": true
     }
