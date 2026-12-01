@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-01T20:45:12.699596+00:00",
-  "total": 930,
+  "updated": "2026-12-01T23:24:40.001133+00:00",
+  "total": 935,
   "items": [
+    {
+      "title": "Santa’s Not Coming by Sleigh",
+      "url": "https://medium.com/the-story-well/santas-not-coming-by-sleigh-e9c457533b97?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-01T23:10:41+00:00",
+      "summary": "The company Christmas party had it all: crafts, games, hot chocolate, and a room full of excited kids waiting for Santa’s sleigh to land… Continue reading on The Story Well »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "What to Revise After You Mark a Practice Paper",
+      "url": "https://medium.com/kairi-ai/what-to-revise-after-you-mark-a-practice-paper-e24cc87e4320?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-01T23:01:03+00:00",
+      "summary": "A worked osmosis example shows how to choose a focused task and check your explanation in a different setting. Continue reading on KAIRI »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "We Tried to Fix Reading With a Habit App. Here’s What We Got Wrong.",
+      "url": "https://medium.com/@rabishankar.learn/we-tried-to-fix-reading-with-a-habit-app-heres-what-we-got-wrong-d0f44f9e7ba6?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-01T21:54:46+00:00",
+      "summary": "Our research was thorough, our market numbers were big, and our idea felt obviously right. That was the problem. Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "Fast Car, Wrong Direction: Why Pen and Paper Still Win at the Start",
       "url": "https://medium.com/@ornameir/fast-car-wrong-direction-why-pen-and-paper-still-win-at-the-start-073f910aa789?source=rss------product_management-5",
@@ -1599,6 +1635,19 @@
       "is_fallback": true
     },
     {
+      "title": "keypaste",
+      "url": "https://www.producthunt.com/products/keypaste-2",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-11-19T16:50:26+00:00",
+      "summary": "Passwords, keys and AI agent access in one file you own Discussion | Link",
+      "tags": [
+        "AI Strategy",
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
       "title": "Before replacing a billing system, decide what you can safely test to determine the right direction",
       "url": "https://medium.com/@salmanasif5/before-replacing-a-billing-system-decide-what-you-can-safely-test-to-determine-the-right-direction-5579e56b4eed?source=rss------product_strategy-5",
       "source": "Medium Strategy",
@@ -1681,6 +1730,19 @@
       "summary": "An AI team on your iPhone that does real work Discussion | Link",
       "tags": [
         "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "returnmd",
+      "url": "https://www.producthunt.com/products/returnmd",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-11-19T11:55:55+00:00",
+      "summary": "See which AI agents visit your website & serve them markdown Discussion | Link",
+      "tags": [
+        "AI Strategy",
+        "AI Tools"
       ],
       "is_fallback": true
     },
