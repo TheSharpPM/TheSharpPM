@@ -96,10 +96,12 @@ def main():
     second = agent.execute_tool("read_memory", {})
     r.check("the second call returns the digest, not the archive",
             "editions" not in second and "note" in second, list(second))
-    r.check("the digest carries the three things memory is for",
-            all(k in second for k in ("recent_headline_themes",
-                                      "recent_target_audiences",
-                                      "recent_hook_sources")), list(second))
+    r.check("the digest carries the themes and this week's rules",
+            "recent_headline_themes" in second
+            and all(k in second.get("rules_this_week", {}) for k in (
+                "target_audience_options", "hook_source_not_allowed",
+                "contrarian_source_not_allowed", "do_not_cite")),
+            list(second))
     r.check("the digest is smaller than the payload it replaces",
             len(str(second)) < len(str(first)),
             (len(str(second)), len(str(first))))

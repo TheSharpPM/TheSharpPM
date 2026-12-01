@@ -26,6 +26,7 @@ bare checkout and against the real pinned packages after
 | File | Covers |
 | --- | --- |
 | `test_publish_gates.py` | The sourcing gates in `tool_publish_edition`: citation provenance, recency, verbatim pull quotes, headline theme repetition |
+| `test_rotation_and_recycling.py` | Contrarian-source rotation, the recycled-citation gate and its fallbacks, the editorial-length message, and the rules stated up front in `read_memory` and the opening turn. Uses a synthetic edition history, so new editions cannot change the outcome |
 | `test_tool_spans.py` | `span_output()` payload shaping, and the tool-span lifecycle including every tracing-failure path |
 
 `test_publish_gates.py` redirects `AGENT_DIR` and `INDEX_FILE` to a
