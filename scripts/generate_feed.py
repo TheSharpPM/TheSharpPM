@@ -69,6 +69,18 @@ def _safe_url(url):
     return "#"
 
 
+_STRONG_RE = re.compile(r"\*\*(\S(?:[^*]*?\S)?)\*\*")
+_EM_RE = re.compile(r"\*(\S(?:[^*]*?\S)?)\*")
+
+
+def _render_inline(text):
+    """Escape text, then turn Markdown emphasis (*Title*, **point**) into
+    <em>/<strong>. Mirrors renderInline() in agent-edition.html."""
+    html = escape(text)
+    html = _STRONG_RE.sub(r"<strong>\1</strong>", html)
+    return _EM_RE.sub(r"<em>\1</em>", html)
+
+
 def _pub_date(edition):
     """Best-effort RFC-822 pubDate. Prefer generated_at, fall back to the
     edition date at noon UTC, then to now()."""
@@ -102,7 +114,7 @@ def _build_description(edition):
         for para in re.split(r"\n\s*\n", editorial):
             para = para.strip()
             if para:
-                parts.append(f"<p>{escape(para)}</p>")
+                parts.append(f"<p>{_render_inline(para)}</p>")
     must_reads = edition.get("must_reads") or []
     if must_reads:
         parts.append("<h3>Must reads</h3><ul>")
