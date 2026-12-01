@@ -1,7 +1,170 @@
 {
-  "updated": "2026-11-30T16:29:07.061221+00:00",
-  "total": 928,
+  "updated": "2026-12-01T20:45:12.699596+00:00",
+  "total": 930,
   "items": [
+    {
+      "title": "Fast Car, Wrong Direction: Why Pen and Paper Still Win at the Start",
+      "url": "https://medium.com/@ornameir/fast-car-wrong-direction-why-pen-and-paper-still-win-at-the-start-073f910aa789?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-01T20:25:40+00:00",
+      "summary": "Imagine yourself sitting inside an extraordinary, custom-built Lamborghini — a true one-of-a-kind masterpiece designed exclusively for you… Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Fast Car, Wrong Direction: Why Pen and Paper Still Win at the Start",
+      "url": "https://medium.com/@ornameir/fast-car-wrong-direction-why-pen-and-paper-still-win-at-the-start-073f910aa789?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-01T20:25:40+00:00",
+      "summary": "Imagine yourself sitting inside an extraordinary, custom-built Lamborghini — a true one-of-a-kind masterpiece designed exclusively for you… Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "🗞️ The Substack bears are wrong",
+      "url": "https://www.exponentialview.co/p/the-substack-bears-are-wrong",
+      "source": "Exponential View",
+      "type": "trend",
+      "date": "2026-12-01T19:53:54+00:00",
+      "summary": "Business isn’t easy.... but then again it isn’t meant to be.",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Warner Music Group: Product Manager, Financial Operations",
+      "url": "https://weworkremotely.com/remote-jobs/warner-music-group-product-manager-financial-operations",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-01T19:40:26+00:00",
+      "summary": "Headquarters: Toronto, Ontario At Warner Music Group, we’re a global collective of music makers and music lovers, tech innovators and inspired entrepreneurs, game-changing creatives and passionate team members. Here, we turn dreams into stardom and audiences into fans. We are gui...",
+      "tags": [
+        "AI Strategy",
+        "Career",
+        "Communication"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Churn isn’t a Number. It’s a Trail — And Most Analytics Tools Erase It",
+      "url": "https://medium.com/@thesandeepcodes/churn-isnt-a-number-it-s-a-trail-and-most-analytics-tools-erase-it-911d423d3814?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-01T18:53:08+00:00",
+      "summary": "Every analytics tool will proudly show you a churn rate. A clean little percentage, red if it’s bad, green if you’re doing okay. It sits… Continue reading on Medium »",
+      "tags": [
+        "Metrics",
+        "Retention"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Sezzle: Product Management Intern",
+      "url": "https://weworkremotely.com/remote-jobs/sezzle-product-management-intern-1",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-01T18:33:42+00:00",
+      "summary": "Headquarters: Mexico, Remote About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with a wide range of flexible payment options designed to give customers more choice...",
+      "tags": [
+        "Career",
+        "AI Tools",
+        "Communication"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Be brief. Be brilliant. Be gone.",
+      "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+      "source": "Lenny's Newsletter",
+      "type": "article",
+      "date": "2026-12-01T14:03:50+00:00",
+      "summary": "How to communicate effectively to executives in high-stakes situations",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Clarity - All Things Product Podcast with Teresa Torres & Petra Wille",
+      "url": "https://www.producttalk.org/clarity-all-things-product-podcast-with-teresa-torres-petra-wille/",
+      "source": "Product Talk",
+      "type": "article",
+      "date": "2026-12-01T14:00:00+00:00",
+      "summary": "Listen to this episode on: Spotify | Apple Podcasts When everything is changing at once, what’s the one thing a leader actually owes their team? Clarity. Recorded at the tail end of annual planning season, this episode has Petra Wille and Teresa Torres comparing notes on what the...",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Every deleted 86,730 lines of its personal-agent product and gave the whole company one agent, and…",
+      "url": "https://medium.com/lets-code-future/every-deleted-86-730-lines-of-its-personal-agent-product-and-gave-the-whole-company-one-agent-and-f416139dc148?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-01T12:36:12+00:00",
+      "summary": "On October 20, 2026, Every published a piece by Willie Williams, its head of platform, in its Source Code column, titled “Why We Replaced… Continue reading on Let’s Code Future »",
+      "tags": [
+        "Platform Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "How do you know  when it's time to quit?",
+      "url": "https://www.productledalliance.com/how-do-you-know-when-its-time-to-quit/",
+      "source": "Product-Led Alliance",
+      "type": "event",
+      "date": "2026-12-01T12:00:00+00:00",
+      "summary": "One engineering manager's honest guide to knowing when it's time to go.",
+      "tags": [
+        "Product Culture"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
+      "url": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
+      "source": "Stratechery",
+      "type": "trend",
+      "date": "2026-12-01T11:00:00+00:00",
+      "summary": "AI software will be fundamentally different than human-written software; the real market opportunity for the frontier labs is in being the first to deliver it.",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "What Happens When Making the Game Becomes the Game? | Spawn",
+      "url": "https://a16z.simplecast.com/episodes/what-happens-when-making-the-game-becomes-the-game-spawn-ZB_dGw7H",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-12-01T11:00:00+00:00",
+      "summary": "What if making a game became part of playing it? a16z’s Anish Acharya and Josh Elman sit down with Spawn founder Jacob Sansbury and build a multiplayer game live, changing its world, rules, and mechanics simply by talking to an AI agent. Jacob explains how Spawn collapses the gap...",
+      "tags": [
+        "AI Strategy",
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Product- Led Awards 2026:  Your winners",
+      "url": "https://www.productledalliance.com/product-led-awards-2026-your-winners/",
+      "source": "Product-Led Alliance",
+      "type": "event",
+      "date": "2026-11-30T17:20:00+00:00",
+      "summary": "Meet the winners of the Product-Led awards 2026, from Chief Product Officer of the Year to our Top 5 AI-Fluent Product Innovators.",
+      "tags": [
+        "AI Strategy",
+        "Leadership"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "The PRD Didn’t Disappear — It Moved Into Prototypes, Evals, and Agent Skills",
       "url": "https://garythomasgeorge.medium.com/the-prd-didnt-disappear-it-moved-into-prototypes-evals-and-agent-skills-f510f785ca8a?source=rss------product_management-5",
@@ -529,6 +692,18 @@
       "tags": [
         "AI Strategy",
         "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Obvious",
+      "url": "https://www.producthunt.com/products/obvious",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-11-26T15:16:52+00:00",
+      "summary": "Build your dream software factory Discussion | Link",
+      "tags": [
+        "Product Strategy"
       ],
       "is_fallback": true
     },
@@ -6259,6 +6434,18 @@
       "is_fallback": true
     },
     {
+      "title": "Gander",
+      "url": "https://www.producthunt.com/products/gander",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-10-13T13:48:58+00:00",
+      "summary": "Your own hands-free tour guide. Just look and ask! Discussion | Link",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
       "title": "Training Expectations - All Things Product Podcast with Teresa Torres & Petra Wille",
       "url": "https://www.producttalk.org/training-expectations-all-things-product-podcast-with-teresa-torres-petra-wille/",
       "source": "Product Talk",
@@ -11402,164 +11589,6 @@
       "type": "article",
       "date": "2026-09-03T02:18:31+00:00",
       "summary": "A driver enters a car park and finds that payment requires an app. A policyholder trying to make one claim is sent to a second application… Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Agentic Video Understanding in Gemini",
-      "url": "https://www.producthunt.com/products/google",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-02T19:44:06+00:00",
-      "summary": "Agentic video analysis for faster, smarter Gemini insights Discussion | Link",
-      "tags": [
-        "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Product Roadmap Guide: Steps, Strategy & Free Template",
-      "url": "https://medium.com/@hateem.khan/product-roadmap-guide-steps-strategy-free-template-2cbc23d14467?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-02T18:15:17+00:00",
-      "summary": "Learn how to build an effective product roadmap from scratch, prioritize features, set goals, manage timelines, and use a free roadmap… Continue reading on Medium »",
-      "tags": [
-        "Prioritization",
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Queuebrick",
-      "url": "https://www.producthunt.com/products/queuebrick",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-02T14:42:18+00:00",
-      "summary": "The Letterboxd alternative Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Get My Eval Test Harness and Run Your First Experiment",
-      "url": "https://www.producttalk.org/ai-evals-test-harness/",
-      "source": "Product Talk",
-      "type": "article",
-      "date": "2026-09-02T13:05:45+00:00",
-      "summary": "My in-depth AI evals guide explains what evals are and how to build them. This post gives you the tool I use to run them. Here's the practical problem. To get a baseline, you have to run every input through your prompt, save each output, run every",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "AI Evals: A Hands-On Guide for Product Teams",
-      "url": "https://www.producttalk.org/ai-evals/",
-      "source": "Product Talk",
-      "type": "article",
-      "date": "2026-09-02T13:00:59+00:00",
-      "summary": "AI evals tell you whether your AI product or workflow is any good. A hands-on guide to error analysis, the four types of evals, and your first experiment.",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Grok Bot vs. OpenClaw: How I replaced my entire agent stack",
-      "url": "https://www.lennysnewsletter.com/p/grok-bot-vs-openclaw-how-i-replaced",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-09-02T12:03:39+00:00",
-      "summary": "Watch now | 🎙️ I’ve been running Grok Bot for several weeks, and I’ve killed every OpenClaw I had. Here are the nine bots doing real work across my inbox, my kids’ school pickups, my PR queue, and my wardrobe",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Fable 5.1, Enterprise Frontier Safeguards",
-      "url": "https://stratechery.com/2026/fable-5-1-enterprise-frontier-safeguards/",
-      "source": "Stratechery",
-      "type": "trend",
-      "date": "2026-09-02T10:00:00+00:00",
-      "summary": "Fable 5.1 is out, and the hated Fable data retention policy is not just being altered, but entirely removed in the meantime. Plus, why increased caching is a win-win.",
-      "tags": [
-        "Retention"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Inside Moderna’s Personalized Cancer Vaccine",
-      "url": "https://a16z.simplecast.com/episodes/inside-modernas-personalized-cancer-vaccine-214RAv4s",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-02T10:00:00+00:00",
-      "summary": "a16z General Partner Jorge Conde sits down with Moderna CEO Stéphane Bancel to discuss a major milestone for mRNA technology: positive Phase 3 results from Moderna and Merck’s individualized treatment for melanoma, after more than a decade of work on personalized cancer vaccines....",
-      "tags": [
-        "Product Culture"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "The Transcript Was the Easy Part",
-      "url": "https://medium.com/@shakhbanov.zurab/the-transcript-was-the-easy-part-5faaf7f26fb4?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-02T08:51:39+00:00",
-      "summary": "AI meeting assistants solved speech. The interesting fight is over what happens to a sentence after it’s spoken. Continue reading on Medium »",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "The Difference Between Product and Enterprise Development",
-      "url": "https://medium.productcoalition.com/the-difference-between-product-and-enterprise-development-9fbf40ad0e41?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-02T08:44:32+00:00",
-      "summary": "This article continues the series on hybrid IT governance: — White Paper: The Governance Machinery for Combining Startup Agility and… Continue reading on Product Coalition »",
-      "tags": [
-        "Risk Management"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Prioritization Isn’t a Score. It’s a Trade-Off Decision.",
-      "url": "https://medium.com/@ashutoshjoshi4545/prioritization-isnt-a-score-it-s-a-trade-off-decision-34e2a8244e69?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-02T05:33:54+00:00",
-      "summary": "Early in my product career, I thought good prioritization meant having an ironclad spreadsheet. Continue reading on Medium »",
-      "tags": [
-        "Prioritization",
-        "Career"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Dyson CameraJet",
-      "url": "https://www.producthunt.com/products/dyson-humidifier",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-02T05:33:12+00:00",
-      "summary": "Precision-floss between teeth while you brush Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Why Sabeer Nelli Treats Customer Confusion as a Product Signal",
-      "url": "https://nithindigitalgrowth.medium.com/why-sabeer-nelli-treats-customer-confusion-as-a-product-signal-e2a9ae7ff64d?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-02T05:12:22+00:00",
-      "summary": "The easiest way to respond to a confused customer is to blame the customer. Continue reading on Medium »",
       "tags": [
         "Product Strategy"
       ],
