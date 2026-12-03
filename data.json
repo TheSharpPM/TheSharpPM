@@ -1,7 +1,134 @@
 {
-  "updated": "2026-12-01T23:24:40.001133+00:00",
-  "total": 935,
+  "updated": "2026-12-03T04:32:41.528875+00:00",
+  "total": 933,
   "items": [
+    {
+      "title": "Scrum Roles Explained: Who Does What? The 3 Key Roles Behind Every Successful Agile Team",
+      "url": "https://medium.com/@sohag933/scrum-roles-explained-who-does-what-the-3-key-roles-behind-every-successful-agile-team-c74fa0822485?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-03T03:54:40+00:00",
+      "summary": "Understand how the Product Owner, Scrum Master, and Developers collaborate to build better products and deliver real business value. Continue reading on Medium »",
+      "tags": [
+        "Career"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "The double booking problem that tech people laugh at",
+      "url": "https://medium.com/@daxp2909/the-double-booking-problem-that-tech-people-laugh-at-263939fb0d60?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-03T03:51:30+00:00",
+      "summary": "SlotManifest Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "The AI product leader’s decision ledger",
+      "url": "https://medium.com/@ut.designer/the-ai-product-leaders-decision-ledger-538cb75244e9?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-02T21:17:40+00:00",
+      "summary": "AI has made it easier to generate alternatives. It has not made it easier to decide which alternative deserves to exist. Continue reading on Medium »",
+      "tags": [
+        "AI Strategy",
+        "Leadership"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
+      "url": "https://a16z.simplecast.com/episodes/is-ai-breaking-cryptography-what-the-latest-results-actually-mean-a16z-frontier-7s0721qq",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-12-02T19:02:25+00:00",
+      "summary": "Is AI about to break the cryptography protecting everything from bank accounts and software updates to military communications? Despite recent fears, the latest results don’t show that. But they do suggest that the way we prepare for cryptographic attacks needs to change. In this...",
+      "tags": [
+        "AI Strategy",
+        "AI Tools",
+        "Communication"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Pinterest: Sr. Manager, Machine Learning Engineering-Applied Research",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-manager-machine-learning-engineering-applied-research",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-02T18:32:55+00:00",
+      "summary": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the",
+      "tags": [
+        "AI Strategy",
+        "Career",
+        "Communication"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Reddit: Product Manager, Developer Ecosystem",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-product-manager-developer-ecosystem",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-02T18:32:38+00:00",
+      "summary": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
+      "tags": [
+        "AI Strategy",
+        "Career",
+        "Platform Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "AWS re:Invent, Structural Security, Containing Agents",
+      "url": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+      "source": "Stratechery",
+      "type": "trend",
+      "date": "2026-12-02T11:00:00+00:00",
+      "summary": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
+      "tags": [
+        "Security"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "When Shipping Stopped Meaning Launching",
+      "url": "https://www.productcoalition.com/p/when-shipping-stopped-meaning-launching",
+      "source": "Product Coalition",
+      "type": "article",
+      "date": "2026-12-02T10:10:35+00:00",
+      "summary": "From launch announcements to selective exposure, the release decision still needs an owner.",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "AI Made Me Faster, Then Forced Me to Care More About the Product",
+      "url": "https://medium.com/nextgen-dev-ai-code/ai-made-me-faster-then-forced-me-to-care-more-about-the-product-0513a54489f1?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-02T08:12:16+00:00",
+      "summary": "As implementation accelerates, the real work lies in improving user outcomes, communicating clearly and building simpler solutions Continue reading on NextGen Dev: AI & Product → pH7.me »",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Amazon Ergo",
+      "url": "https://www.producthunt.com/products/amazon-ergo",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-02T01:51:30+00:00",
+      "summary": "Amazon's open-weight coding AI at 400+ tokens/sec Discussion | Link",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "Santa’s Not Coming by Sleigh",
       "url": "https://medium.com/the-story-well/santas-not-coming-by-sleigh-e9c457533b97?source=rss------product_management-5",
@@ -636,6 +763,18 @@
       "summary": "Reinvention is not reserved for CEOs, technology leaders, entrepreneurs, or people working in multinational corporations. It is happening… Continue reading on Medium »",
       "tags": [
         "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Atelier by Drippy",
+      "url": "https://www.producthunt.com/products/drippy-beta",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-11-27T12:33:05+00:00",
+      "summary": "AI-Powered 3D Creative Studio for Modern Streetwear Brands Discussion | Link",
+      "tags": [
+        "AI Strategy"
       ],
       "is_fallback": true
     },
@@ -11491,166 +11630,6 @@
       "type": "trend",
       "date": "2026-09-04T08:09:19+00:00",
       "summary": "An iOS teleprompter app controlled by your voice Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Experiential Labs",
-      "url": "https://www.producthunt.com/products/experiential-labs",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-04T03:10:57+00:00",
-      "summary": "Open source AI gateway turning traffic into a better model Discussion | Link",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Can You Add Super App Capability Without Redesigning the App Customers Already Know?",
-      "url": "https://medium.com/@FinClip/can-you-add-super-app-capability-without-redesigning-the-app-customers-already-know-43e6e7e76c09?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-04T02:26:30+00:00",
-      "summary": "When an established company considers making its mobile app more expandable, the discussion can quickly turn into a redesign programme. Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "9 Product Strategy Mistakes That Quietly Kill Great Products",
-      "url": "https://medium.com/@eastjoy68/9-product-strategy-mistakes-that-quietly-kill-great-products-ff92178a16c0?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-03T23:24:33+00:00",
-      "summary": "Learn the most common product strategy mistakes companies make, why they happen, and practical steps to fix them before they cost you… Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "AI, tools and transformation",
-      "url": "https://www.ben-evans.com/benedictevans/2026/9/3/ai-tools-and-transformation",
-      "source": "Benedict Evans",
-      "type": "trend",
-      "date": "2026-09-03T21:26:04+00:00",
-      "summary": "It’s very tempting to imagine that AI turns everyone into a tool-builder - now everyone can just ask the model to make the software they need, and apps as we know them are dead. I think that misunderstands how most people think and where software actually comes from, and more imp...",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "GPT-6 Astra",
-      "url": "https://www.producthunt.com/products/gpt-6-astra",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-03T20:14:40+00:00",
-      "summary": "OpenAI's most capable model for end-to-end work Discussion | Link",
-      "tags": [
-        "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "GPT-6 Astra is a banger - here’s everything I’ve built",
-      "url": "https://www.lennysnewsletter.com/p/gpt-6-astra-is-a-banger-heres-everything",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-09-03T19:34:20+00:00",
-      "summary": "Watch now | 🎙️ My hands-on GPT-6 Astra review covers real production work in Figma, Flora, and Adio, one-shot coding wins 5.6 and Fable couldn’t match, and a hardware hack I’ve chased for months",
-      "tags": [
-        "AI Tools",
-        "Hardware Differentiation",
-        "Product Design"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Inline",
-      "url": "https://www.producthunt.com/products/inline-5",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-03T10:39:09+00:00",
-      "summary": "A thread-based chat app for work with your team and agents Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "The $100B Niches Hiding Inside Payments",
-      "url": "https://a16z.simplecast.com/episodes/the-100b-niches-hiding-inside-payments-aKQoOt7o",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-03T10:00:00+00:00",
-      "summary": "Erik Torenberg is joined by a16z General Partner Alex Rampell and Affirm Co-Founder and CEO Max Levchin for a conversation on 25 years of fintech, from the early days of digital payments to the origins of Affirm and the next generation of agentic commerce. Max and Alex revisit wh...",
-      "tags": [
-        "Growth"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "From Support Tickets to Customer Insight: How We Built Drishti",
-      "url": "https://tales.pratilipi.com/from-support-tickets-to-customer-insight-how-we-built-drishti-b4287990a8ff?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-03T09:16:22+00:00",
-      "summary": "A practical approach to turning individual support conversations into themes that Customer Support, Customer Success, and product teams… Continue reading on Team Pratilipi »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Smartsheet: Director of Business Planning & Strategic Initiatives - Office of the CPTO (Remote Eligible)",
-      "url": "https://weworkremotely.com/remote-jobs/smartsheet-director-of-business-planning-strategic-initiatives-office-of-the-cpto-remote-eligible",
-      "source": "We Work Remotely",
-      "type": "job",
-      "date": "2026-09-03T07:31:02+00:00",
-      "summary": "Headquarters: -REMOTE, USA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual task...",
-      "tags": [
-        "Career",
-        "Communication",
-        "Stakeholders"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Nex",
-      "url": "https://www.producthunt.com/products/nex-4",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-03T03:04:36+00:00",
-      "summary": "Claude Cowork for high-volume GTM workflows Discussion | Link",
-      "tags": [
-        "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Edyt",
-      "url": "https://www.producthunt.com/products/edyt",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-03T02:52:58+00:00",
-      "summary": "AI for text you can't even select. Any app on Mac & Windows Discussion | Link",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Does Every New Customer Service Really Need Its Own App?",
-      "url": "https://medium.com/@FinClip/does-every-new-customer-service-really-need-its-own-app-e4ea61533e01?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-03T02:18:31+00:00",
-      "summary": "A driver enters a car park and finds that payment requires an app. A policyholder trying to make one claim is sent to a second application… Continue reading on Medium »",
       "tags": [
         "Product Strategy"
       ],
