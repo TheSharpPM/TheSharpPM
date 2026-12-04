@@ -1,7 +1,122 @@
 {
-  "updated": "2026-12-03T04:32:41.528875+00:00",
-  "total": 933,
+  "updated": "2026-12-04T05:44:08.620213+00:00",
+  "total": 936,
   "items": [
+    {
+      "title": "What ten years of training CEOs taught me about building AI products",
+      "url": "https://medium.com/@amal0perera/what-ten-years-of-training-ceos-taught-me-about-building-ai-products-bd047cf1db9d?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-04T04:54:05+00:00",
+      "summary": "The hardest part of AI was never the model. It was the same thing I spent a decade teaching in boardrooms. Continue reading on Medium »",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Top Task Management Software for Teams and Project Management Offices",
+      "url": "https://medium.com/@walkerlara994/top-task-management-software-for-teams-and-project-management-offices-bbfab4426275?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-04T04:44:27+00:00",
+      "summary": "Managing daily tasks becomes increasingly difficult as teams grow and projects become more complex. Employees may handle several… Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "From Customer Journey to Content Strategy: Understanding the Connection Between Product and…",
+      "url": "https://medium.com/@nazliirem.turkmen/from-customer-journey-to-content-strategy-understanding-the-connection-between-product-and-fc3fa02e7e10?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-03T20:08:27+00:00",
+      "summary": "In today’s digital landscape, understanding users is no longer limited to designing better products or improving user experiences. It has… Continue reading on Medium »",
+      "tags": [
+        "Competitive Analysis",
+        "Product Design"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "When a Software Estimate Makes a Business Opportunity Look Unviable",
+      "url": "https://medium.com/@salmanasif5/when-a-software-estimate-makes-a-business-opportunity-look-unviable-5f91d97d81bc?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-03T19:53:32+00:00",
+      "summary": "Before negotiating the price or walking away, ask whether the proposed solution is the right investment. Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Product sunsetting  framework",
+      "url": "https://www.productledalliance.com/product-sunsetting-framework/",
+      "source": "Product-Led Alliance",
+      "type": "event",
+      "date": "2026-12-03T18:46:29+00:00",
+      "summary": "Know when to sunset a product, and how to do it well.",
+      "tags": [
+        "Product Culture"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Dropbox: Finance Transformation Project Manager, FP&A, Record to Report & Internal Audit",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-finance-transformation-project-manager-fp-a-record-to-report-internal-audit-1",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-03T18:33:27+00:00",
+      "summary": "Headquarters: Remote - US: Select locations Role Description The Finance Transformation team helps the CFO organization improve how Finance work gets done through AI, automation, self-service tools and process redesign. We turn business problems into prioritized roadmaps, build p...",
+      "tags": [
+        "Career",
+        "Prioritization",
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Dropbox: Finance Transformation Project Manager, FP&A, Record to Report & Internal Audit",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-finance-transformation-project-manager-fp-a-record-to-report-internal-audit",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-03T18:33:22+00:00",
+      "summary": "Headquarters: Remote - Canada: Select locations Role Description The Finance Transformation team helps the CFO organization improve how Finance work gets done through AI, automation, self-service tools and process redesign. We turn business problems into prioritized roadmaps, bui...",
+      "tags": [
+        "Career",
+        "Prioritization",
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Why It Still Matters to Know What’s AI | Pangram’s Max Spero",
+      "url": "https://a16z.simplecast.com/episodes/why-it-still-matters-to-know-whats-ai-pangrams-max-spero-HCxtfBPX",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-12-03T15:00:00+00:00",
+      "summary": "As AI-generated writing, images, and video spread across the internet, the question is becoming less “Is AI bad?” and more “Do we know what we’re looking at?” a16z’s Olivia Moore sits down with Pangram co-founder and CEO Max Spero to discuss how AI detection works, why more capab...",
+      "tags": [
+        "AI Strategy",
+        "Communication"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
+      "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+      "source": "Stratechery",
+      "type": "trend",
+      "date": "2026-12-03T11:00:00+00:00",
+      "summary": "An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.",
+      "tags": [
+        "AI Strategy",
+        "Career"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "Scrum Roles Explained: Who Does What? The 3 Key Roles Behind Every Successful Agile Team",
       "url": "https://medium.com/@sohag933/scrum-roles-explained-who-does-what-the-3-key-roles-behind-every-successful-agile-team-c74fa0822485?source=rss------product_management-5",
@@ -21,6 +136,18 @@
       "type": "article",
       "date": "2026-12-03T03:51:30+00:00",
       "summary": "SlotManifest Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Muse Charm",
+      "url": "https://www.producthunt.com/products/meta",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-03T03:50:16+00:00",
+      "summary": "Your Muse has a new home Discussion | Link",
       "tags": [
         "Product Strategy"
       ],
@@ -239,6 +366,18 @@
         "Career",
         "AI Tools",
         "Communication"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Dockito",
+      "url": "https://www.producthunt.com/products/dockito",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-01T17:47:53+00:00",
+      "summary": "Every document your product needs. Discussion | Link",
+      "tags": [
+        "Product Strategy"
       ],
       "is_fallback": true
     },
@@ -11531,105 +11670,6 @@
       "type": "trend",
       "date": "2026-09-05T07:11:06+00:00",
       "summary": "Open source app for recording vids with a teleprompter Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Mycel",
-      "url": "https://www.producthunt.com/products/mycel",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-05T02:51:02+00:00",
-      "summary": "Bring one past deliverable. Mycel drafts every future one. Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "2026.36: Friction and Feedback",
-      "url": "https://stratechery.com/2026/friction-and-feedback/",
-      "source": "Stratechery",
-      "type": "trend",
-      "date": "2026-09-04T17:55:39+00:00",
-      "summary": "The best Stratechery content from the week of August 31, 2026, including the market speaking, Apple finding religion, and society losing friction.",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "How Marcel Semmler, CPO of Bauer Media Group,  is redefining product management’s role",
-      "url": "https://www.productledalliance.com/why-pms-must-become-business-builders/",
-      "source": "Product-Led Alliance",
-      "type": "event",
-      "date": "2026-09-04T15:00:24+00:00",
-      "summary": "From managing roadmaps to owning commercial outcomes.",
-      "tags": [
-        "Leadership",
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "An Interview with OpenAI President Greg Brockman About Astra and Alignment",
-      "url": "https://stratechery.com/2026/an-interview-with-openai-president-greg-brockman-about-astra-and-alignment/",
-      "source": "Stratechery",
-      "type": "trend",
-      "date": "2026-09-04T10:00:00+00:00",
-      "summary": "An interview with OpenAI President and Co-Founder Greg Brockman about the history of OpenAI, Astra and alignment, and the weight of building the future.",
-      "tags": [
-        "AI Tools",
-        "Career",
-        "Stakeholders"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Fei Fei Li: The Race to Build World Models For AI",
-      "url": "https://a16z.simplecast.com/episodes/fei-fei-li-the-race-to-build-world-models-for-ai-tvIN7XfT",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-04T10:00:00+00:00",
-      "summary": "World Labs co-founders Fei-Fei Li, Justin Johnson, and Ben Mildenhall join a16z General Partner Martin Casado to discuss Atlas, their latest world model, and what it reveals about the pursuit of spatial intelligence. At the center of Atlas is what the team calls “new view predict...",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Why Your MVP Is Probably Not an MVP",
-      "url": "https://medium.com/@taherpittalvala/why-your-mvp-is-probably-not-an-mvp-9a96f8b35d92?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-04T09:26:00+00:00",
-      "summary": "Most founders have heard the term MVP. Minimum Viable Product. The version of your product you launch with before building everything else. Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "LinkedIn Premium Needs a Career Memory",
-      "url": "https://medium.com/@divi2749/linkedin-premium-needs-a-career-memory-f031ce783827?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-04T08:46:56+00:00",
-      "summary": "What if LinkedIn used your professional history to improve your feed, profile, job suggestions, and career direction? Continue reading on Medium »",
-      "tags": [
-        "Career"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Sciptly",
-      "url": "https://www.producthunt.com/products/sciptly",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-04T08:09:19+00:00",
-      "summary": "An iOS teleprompter app controlled by your voice Discussion | Link",
       "tags": [
         "Product Strategy"
       ],
