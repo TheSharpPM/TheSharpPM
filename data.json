@@ -1,7 +1,173 @@
 {
-  "updated": "2026-12-04T05:44:08.620213+00:00",
-  "total": 936,
+  "updated": "2026-12-05T14:00:24.496832+00:00",
+  "total": 937,
   "items": [
+    {
+      "title": "Product Prioritization Frameworks: RICE, ICE and MoSCoW for SaaS Roadmaps",
+      "url": "https://medium.com/@oliviabennett220795/product-prioritization-frameworks-rice-ice-and-moscow-for-saas-roadmaps-ddff33c0bce4?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-05T13:51:01+00:00",
+      "summary": "RICE, ICE and MoSCoW are the three frameworks SaaS teams reach for when they need to turn a messy backlog into a defensible roadmap. Each… Continue reading on Medium »",
+      "tags": [
+        "Prioritization",
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "How to write a software brief before you outsource",
+      "url": "https://medium.com/@silverscintilla5/how-to-write-a-software-brief-before-you-outsource-e3ec168f3a21?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-05T13:41:03+00:00",
+      "summary": "The quality of a software project is often decided before any code is written. Send five companies a one-paragraph idea and you will get… Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "TRM Labs: Director of Product, Onchain Compliance",
+      "url": "https://weworkremotely.com/remote-jobs/trm-labs-director-of-product-onchain-compliance?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-05T11:00:05+00:00",
+      "summary": "Headquarters: United States Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pi...",
+      "tags": [
+        "Career",
+        "AI Strategy",
+        "Compliance"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Who Decides Which AI Model Is Best? | Arena",
+      "url": "https://a16z.simplecast.com/episodes/who-decides-which-ai-model-is-best-arena-sTiYg57c",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-12-05T11:00:00+00:00",
+      "summary": "OpenAI has ChatGPT, Anthropic has Claude, and Google has Gemini. But how do we actually know which model is best? For The Method, Sophia Dew visits Arena, where co-founder and CEO Anastasios Angelopoulos explains why millions of blind, head-to-head comparisons from real users can...",
+      "tags": [
+        "AI Tools",
+        "AI Strategy",
+        "Platform Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Snowflake: Senior Solution Engineer - Majors",
+      "url": "https://weworkremotely.com/remote-jobs/snowflake-senior-solution-engineer-majors?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-05T10:40:04+00:00",
+      "summary": "Headquarters: DE-Germany-Remote At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an inn...",
+      "tags": [
+        "AI Strategy",
+        "Career",
+        "Competitive Analysis"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "What Your API Price Has to Cover",
+      "url": "https://www.productcoalition.com/p/what-your-api-price-has-to-cover",
+      "source": "Product Coalition",
+      "type": "article",
+      "date": "2026-12-05T09:01:36+00:00",
+      "summary": "Licensing data creates continuing obligations that the payload alone cannot explain.",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Why Restaurant Reservation Platforms Fail",
+      "url": "https://medium.com/@raftlabs/why-restaurant-reservation-platforms-fail-29acd186371b?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-05T08:26:01+00:00",
+      "summary": "OpenTable is two products, not one. Most teams ship a broken restaurant dashboard and never sign 10 locations. Continue reading on Medium »",
+      "tags": [
+        "Metrics",
+        "Platform Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "2026.49: Agent Questions",
+      "url": "https://stratechery.com/2026/agent-questions/",
+      "source": "Stratechery",
+      "type": "trend",
+      "date": "2026-12-04T18:00:00+00:00",
+      "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Quantum Guard for Mac",
+      "url": "https://www.producthunt.com/products/quantum-guard-for-mac",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-04T15:41:15+00:00",
+      "summary": "Find and fix the post-quantum gaps on your Mac Discussion | Link",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "The Missile Gap: Building the Arsenal for Modern Warfare",
+      "url": "https://a16z.simplecast.com/episodes/the-missile-gap-building-the-arsenal-for-modern-warfare-xH8tWF_c",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-12-04T15:30:00+00:00",
+      "summary": "Modern warfare requires missiles by the thousands, but many of today’s most capable systems were designed to be produced by the dozens. Covenant’s answer is Anthem: a long-range precision strike system designed from day one for mass production. Covenant President and Chief Growth...",
+      "tags": [
+        "Growth",
+        "Security"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Moving From Proofreader Back to Designer",
+      "url": "https://medium.com/@uxstrategist.manu/moving-from-proofreader-back-to-designer-a18420efbbea?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-04T15:16:01+00:00",
+      "summary": "Protecting human creative energy, fixing approval fatigue, and preparing products for both human visitors and AI buyers. Continue reading on Medium »",
+      "tags": [
+        "AI Strategy",
+        "Product Design"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Rajya Laxmi Yellajosyula  shares her pilot-to-production playbook for enterprise AI solutions",
+      "url": "https://www.productledalliance.com/rajya-laxmi-yellajosyula-shares-her-pilot-to-production-playbook-for-enterprise-ai-solutions/",
+      "source": "Product-Led Alliance",
+      "type": "event",
+      "date": "2026-12-04T15:00:00+00:00",
+      "summary": "The research is clear, and so is the fix.",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
+      "url": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
+      "source": "Stratechery",
+      "type": "trend",
+      "date": "2026-12-04T11:34:51+00:00",
+      "summary": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "What ten years of training CEOs taught me about building AI products",
       "url": "https://medium.com/@amal0perera/what-ten-years-of-training-ceos-taught-me-about-building-ai-products-bd047cf1db9d?source=rss------product_management-5",
@@ -661,6 +827,18 @@
       "type": "trend",
       "date": "2026-11-29T19:26:07+00:00",
       "summary": "Now with stored page copies, dead-link checks and AI search Discussion | Link",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "SHOTCOUNT",
+      "url": "https://www.producthunt.com/products/shotcount",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-11-29T14:37:51+00:00",
+      "summary": "AI that counts every basketball shot, live, from your phone Discussion | Link",
       "tags": [
         "AI Strategy"
       ],
@@ -11508,170 +11686,6 @@
       "summary": "Full-screen meeting reminders with AI briefings Discussion | Link",
       "tags": [
         "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Why companies are becoming a series of loops | Anish Acharya (a16z)",
-      "url": "https://www.lennysnewsletter.com/p/why-companies-are-becoming-a-series",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-09-06T12:32:00+00:00",
-      "summary": "Anish Acharya on why the permanent-underclass fear is wrong, how every job function becomes a loop, and where consumer AI is headed",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Your AI Doctor Is Coming | Julie Yoo",
-      "url": "https://a16z.simplecast.com/episodes/your-ai-doctor-is-coming-julie-yoo-YEmlPria",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-06T10:00:00+00:00",
-      "summary": "a16z General Partner Julie Yoo joins MTS host Sophia Dew to explain why she believes healthcare could benefit more from AI than almost any other industry, and why decades of slow technology adoption may actually give healthcare an advantage in the AI era. Julie traces healthcare’...",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Product Management: The Orchestrator",
-      "url": "https://medium.com/@nageshraopmp/product-management-the-orchestrator-26bc09a470e3?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-06T09:03:26+00:00",
-      "summary": "From the Field — 1 | Connecting the Dots — Personal observations & lessons from working with products, people and organizations Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "AI Coding Agents 101: What Shipping Two Products Actually Taught Me",
-      "url": "https://chetanchanna.medium.com/ai-coding-agents-101-what-shipping-two-products-actually-taught-me-342d7bb9cb76?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-06T07:49:02+00:00",
-      "summary": "The code was the easy part. Continue reading on Medium »",
-      "tags": [
-        "AI Strategy",
-        "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Reddit: Director, Intellectual Property",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-director-intellectual-property",
-      "source": "We Work Remotely",
-      "type": "job",
-      "date": "2026-09-06T07:30:50+00:00",
-      "summary": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
-      "tags": [
-        "Career",
-        "Competitive Analysis",
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "From Robotics Ambition to Product Reality: Lessons from Failure",
-      "url": "https://medium.com/@shinevijayan/from-robotics-ambition-to-product-reality-lessons-from-failure-6f2777c24d44?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-06T06:42:38+00:00",
-      "summary": "What my failed product-lab startup taught me about product management Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "🔮 Astra outruns visibility EV#600",
-      "url": "https://www.exponentialview.co/p/ev-600",
-      "source": "Exponential View",
-      "type": "trend",
-      "date": "2026-09-06T03:39:40+00:00",
-      "summary": "Plus: Cancer vaccine, AI in jobs data & Ukraine’s massive robot army++",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "🧠 Community Wisdom: Driving AI adoption when habits are the bottleneck, leveling up from APM to a mid-level PM role, converting a wave of new users to subscription, and more",
-      "url": "https://www.lennysnewsletter.com/p/community-wisdom-driving-ai-adoption",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-09-05T17:00:46+00:00",
-      "summary": "Community Wisdom 200",
-      "tags": [
-        "AI Strategy",
-        "Community",
-        "Pricing"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Cortex",
-      "url": "https://www.producthunt.com/products/cortex-25",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-05T10:05:18+00:00",
-      "summary": "Turn API specs into docs, SDKs, and MCP servers Discussion | Link",
-      "tags": [
-        "Platform Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Aaron Levie on Why Open AI Wins",
-      "url": "https://a16z.simplecast.com/episodes/aaron-levie-on-why-open-ai-wins-YUnuv_hR",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-05T10:00:00+00:00",
-      "summary": "Box co-founder and CEO Aaron Levie joins MTS hosts Theo Jaffee and Sofia Puccini to make the case for open-weight AI, unpack the economics of open versus closed models, and explain why he believes more openness could strengthen rather than undermine the U.S. AI ecosystem. Aaron a...",
-      "tags": [
-        "AI Strategy",
-        "Platform Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Design the Chair. But Don’t Forget the Room.",
-      "url": "https://medium.com/@mark_48113/design-the-chair-but-dont-forget-the-room-8b5de214ec38?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-05T09:03:41+00:00",
-      "summary": "Eero Saarinen’s rule for architecture is the sharpest product advice I’ve found. Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "The Price on That Pricing Page Is Not the Price. It Is Your Price.",
-      "url": "https://medium.com/@fazilbaker.fb/the-price-on-that-pricing-page-is-not-the-price-it-is-your-price-13d4fc418eb4?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-05T07:54:47+00:00",
-      "summary": "I checked the pricing pages of three AI writing tools on the same afternoon, from the same laptop, on the same connection. Continue reading on Medium »",
-      "tags": [
-        "AI Strategy",
-        "Communication",
-        "Pricing"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Jupitrr Cut",
-      "url": "https://www.producthunt.com/products/jupitrr",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-05T07:11:06+00:00",
-      "summary": "Open source app for recording vids with a teleprompter Discussion | Link",
-      "tags": [
-        "Product Strategy"
       ],
       "is_fallback": true
     }
