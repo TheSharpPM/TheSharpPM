@@ -1,6 +1,11 @@
 {
   "editions": [
     {
+      "date": "2026-12-06",
+      "headline_theme": "When Experiments Become Noise, AI Becomes Noise",
+      "file": "agent/2026-12-06.json"
+    },
+    {
       "date": "2026-11-29",
       "headline_theme": "AI tools amplify, they don't democratize",
       "file": "agent/2026-11-29.json"
@@ -166,5 +171,5 @@
       "file": "agent/2026-05-03.json"
     }
   ],
-  "updated_at": "2026-11-29T16:13:49.781033+00:00"
+  "updated_at": "2026-12-06T16:23:13.200026+00:00"
 }
