@@ -1,7 +1,196 @@
 {
-  "updated": "2026-12-06T14:09:12.439150+00:00",
-  "total": 940,
+  "updated": "2026-12-07T16:35:34.874971+00:00",
+  "total": 941,
   "items": [
+    {
+      "title": "Our take on a user research plan during the product discovery phase",
+      "url": "https://medium.com/@maroogle/our-take-on-a-user-research-plan-during-the-product-discovery-phase-0220d29e05ef?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-07T16:17:38+00:00",
+      "summary": "This post first appeared on the Polymorph blog on 16 February 2023 Continue reading on Medium »",
+      "tags": [
+        "User Research"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Service Design: Improving Business Processes AND Customer Experience",
+      "url": "https://medium.com/@maroogle/service-design-improving-business-processes-and-customer-experience-bf3229ea375e?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-07T16:15:17+00:00",
+      "summary": "This post first appeared on the Polymorph blog on 10 February 2023 Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+      "source": "Lenny's Newsletter",
+      "type": "article",
+      "date": "2026-12-07T16:01:47+00:00",
+      "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "📈 Monday data: AI revenue hits $372 billion",
+      "url": "https://www.exponentialview.co/p/monday-data-7-dec-2026",
+      "source": "Exponential View",
+      "type": "trend",
+      "date": "2026-12-07T15:40:04+00:00",
+      "summary": "Plus: AI labs’ hiring priorities & vulnpocalypse",
+      "tags": [
+        "AI Strategy",
+        "Career"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Spotify Wrapped: How Spotify Turned Listening Data Into a Marketing Strategy",
+      "url": "https://medium.com/@sanjana2851/spotify-wrapped-how-spotify-turned-listening-data-into-a-marketing-strategy-686d46c532be?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-07T14:56:08+00:00",
+      "summary": "Did you check your Spotify Wrapped yet? Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Chs. 14 & 15: Start Small and Iterate",
+      "url": "https://www.producttalk.org/chs-14-15-start-small-and-iterate/",
+      "source": "Product Talk",
+      "type": "article",
+      "date": "2026-12-07T14:00:00+00:00",
+      "summary": "We made it! After a full year of reading Continuous Discovery Habits together, we've arrived at the final month of our book club. This December, we're reading the book's closing chapters—a powerful reminder that while this book may be ending, your continuous",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Mobile App or Responsive Website? How to Advise a Client Honestly",
+      "url": "https://malaikayasmeen.medium.com/mobile-app-or-responsive-website-how-to-advise-a-client-honestly-34155b99e415?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-07T13:31:01+00:00",
+      "summary": "Many clients ask for an app when a good website would do. Some need an app and do not know it. Here is how to tell them apart. Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
+      "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+      "source": "Lenny's Newsletter",
+      "type": "article",
+      "date": "2026-12-07T13:02:54+00:00",
+      "summary": "Watch now (41 mins) | 🎙️ Hoopsalytics co-founders Bill Dettering and Mike Murphy show how their AI assistant coach turns box scores into game summaries, lineup recommendations, and shooting reports",
+      "tags": [
+        "AI Strategy",
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Databricks CEO Ali Ghodsi: “AI Kind of Manages Me”",
+      "url": "https://a16z.simplecast.com/episodes/databricks-ceo-ali-ghodsi-ai-kind-of-manages-me-o5W5mP0W",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-12-07T11:15:54+00:00",
+      "summary": "What happens when AI doesn’t just help employees, but starts helping run the company? Databricks CEO Ali Ghodsi says its AI system now prepares his meetings, analyzes the business, suggests decisions, and, as he puts it, “kind of manages me.” Speaking at the TomorrowX Summit, Ali...",
+      "tags": [
+        "AI Strategy",
+        "Productivity"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+      "url": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
+      "source": "Stratechery",
+      "type": "trend",
+      "date": "2026-12-07T11:00:00+00:00",
+      "summary": "A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA's privileged position is fundamentally changing.",
+      "tags": [
+        "Security"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "CommonLit: Production Coordinator",
+      "url": "https://weworkremotely.com/remote-jobs/commonlit-production-coordinator?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-07T10:20:06+00:00",
+      "summary": "Headquarters: Remote, USA CommonLit is a nonprofit education technology organization dedicated to ensuring that all students, especially students in Title I schools, graduate with the reading, writing, communication, and problem-solving skills they need to be successful in colleg...",
+      "tags": [
+        "Career",
+        "AI Strategy",
+        "Communication"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Intermedia: Senior UI/UX Designer",
+      "url": "https://weworkremotely.com/remote-jobs/intermedia-senior-ui-ux-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-07T09:20:05+00:00",
+      "summary": "Headquarters: Portugal UI/UX Designer 2 – AI About the Role We are looking for a Senior UI/UX Designer – AI to help define the next generation of intelligent experiences across Intermedia's products. In this role, you will design experiences that make artificial intelligence usef...",
+      "tags": [
+        "Career",
+        "AI Strategy",
+        "Product Design"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Ante",
+      "url": "https://www.producthunt.com/products/ante-3",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-07T07:22:25+00:00",
+      "summary": "The knowledge base for the AI era Discussion | Link",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "LEGO",
+      "url": "https://www.acquired.fm/episodes/lego",
+      "source": "Acquired",
+      "type": "podcast",
+      "date": "2026-12-07T03:09:48+00:00",
+      "summary": "The LEGO Group has become the world’s biggest toy company with a single product… Sort of. LEGO’s genius is that it isn’t a product, but rather an entire system upon which products are built. And it has become so much more. It’s a canvas for artists. It’s the premier experiential",
+      "tags": [
+        "Pricing",
+        "AI Tools",
+        "Platform Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Verduni",
+      "url": "https://www.producthunt.com/products/verduni",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-07T00:37:07+00:00",
+      "summary": "Language learning, Tap-to-translate PDF & eBook reader Discussion | Link",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "The Butterfly Never Tries to Become a Better Caterpillar. It Reinvents Itself.",
       "url": "https://patarychandan.medium.com/the-butterfly-never-tries-to-become-a-better-caterpillar-it-reinvents-itself-95ce39e876c7?source=rss------product_management-5",
@@ -11554,178 +11743,6 @@
         "AI Strategy",
         "AI Tools",
         "Privacy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Autonomous Product Delivery",
-      "url": "https://www.producthunt.com/products/autonomyai",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-08T15:13:35+00:00",
-      "summary": "Discover, plan, build, ship, repeat. Product teams run it Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Facilitation Skills - All Things Product Podcast with Teresa Torres & Petra Wille",
-      "url": "https://www.producttalk.org/facilitation-skills-all-things-product-with-teresa-torres-petra-wille/",
-      "source": "Product Talk",
-      "type": "article",
-      "date": "2026-09-08T13:00:35+00:00",
-      "summary": "Listen to this episode on: Spotify | Apple Podcasts Conflict on a product team isn't a warning sign — the absence of it usually is. In this episode of All Things Product, Petra Wille and Teresa Torres tackle a question Teresa hears constantly: what should a product trio do",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "How we built Grok Bot in a month | Roman Ugarte (SpaceXAI)",
-      "url": "https://www.lennysnewsletter.com/p/how-we-built-grok-bot-in-a-month",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-09-08T12:31:49+00:00",
-      "summary": "Listen now | Roman Ugarte of SpaceXAI on going from first line of code to the world’s hottest AI product in seven weeks, and what it really takes to win in the most competitive market ever",
-      "tags": [
-        "AI Strategy",
-        "Competitive Analysis"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Building for desire,  not habit",
-      "url": "https://www.productledalliance.com/building-for-desire-not-habit/",
-      "source": "Product-Led Alliance",
-      "type": "event",
-      "date": "2026-09-08T12:00:05+00:00",
-      "summary": "I spent years building for habit. Entertainment taught me to build for desire.",
-      "tags": [
-        "Product Culture"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "FinalFrame",
-      "url": "https://www.producthunt.com/products/finalframe",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-08T10:33:54+00:00",
-      "summary": "AI photo critique: what to fix next and when to stop editing Discussion | Link",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Write Things Down",
-      "url": "https://stratechery.com/2026/write-things-down/",
-      "source": "Stratechery",
-      "type": "trend",
-      "date": "2026-09-08T10:00:00+00:00",
-      "summary": "Writing things down is powerful, for humans and for AI; what comes first, however, is what to write, why to do it, and actually getting things done.",
-      "tags": [
-        "Communication"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "OpenAI Researchers on the Future of Mathematical Reasoning",
-      "url": "https://a16z.simplecast.com/episodes/openai-researchers-on-the-future-of-mathematical-reasoning-Jn50EkyR",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-08T10:00:00+00:00",
-      "summary": "a16z Infra Partner Lisha Li sits down with OpenAI mathematicians Mehtaab Sawhney and Mark Sellke to discuss how quickly AI’s mathematical capabilities are advancing, what recent results reveal about model reasoning, and what happens when AI begins making progress on problems math...",
-      "tags": [
-        "AI Strategy",
-        "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Best Travel Expense Tracking App",
-      "url": "https://medium.com/@sharepay.marketing/best-travel-expense-tracking-app-945720da40d3?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-08T09:03:52+00:00",
-      "summary": "Best Travel Expense Tracking App: Making Group Travel Expenses Easier Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "The Line You Wait In",
-      "url": "https://medium.com/@plannedengineering.works/the-line-you-wait-in-8caa20e3e0a3?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-08T08:31:50+00:00",
-      "summary": "I’m not sure anybody opens a dating app expecting to meet the love of their life that evening. You open it the way you begin one of those… Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Your Growth Chart Is Lying to You",
-      "url": "https://www.productcoalition.com/p/the-only-number-your-product-cannot",
-      "source": "Product Coalition",
-      "type": "article",
-      "date": "2026-09-08T07:56:13+00:00",
-      "summary": "Acquisition metrics flatter you. CLTV tells you whether you built a business.",
-      "tags": [
-        "Growth",
-        "Metrics"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Why 90% of Streaming Startups Fail Before Month 18",
-      "url": "https://medium.com/@streamit.tech/why-90-of-streaming-startups-fail-before-month-18-7fdd526dd4b0?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-08T03:41:00+00:00",
-      "summary": "90% of Streaming Startups Die Within 18 Months. Here’s the Autopsy. Streamit.tech Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "PM Case Study: Building a11yOne — From Broken Audit Workflows to One Chrome Workspace",
-      "url": "https://medium.com/@palakilvisweswaran/pm-case-study-building-a11yone-from-broken-audit-workflows-to-one-chrome-workspace-6c4849190698?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-08T03:05:01+00:00",
-      "summary": "One Tool. Every Accessibility Workflow. Continue reading on Medium »",
-      "tags": [
-        "Compliance"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Paragraph Notes",
-      "url": "https://www.producthunt.com/products/paragraph-notes",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-07T16:31:09+00:00",
-      "summary": "A private Markdown notes app for Mac Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "🎙️ How I AI: GPT-6 Astra is a banger + Stripe’s AI playbook + Grok Bot vs. OpenClaw: why I replaced my entire agent stack",
-      "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-6-astra-is-a-banger",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-09-07T15:02:41+00:00",
-      "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
-      "tags": [
-        "AI Strategy",
-        "AI Tools"
       ],
       "is_fallback": true
     }
