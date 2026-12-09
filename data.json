@@ -1,7 +1,148 @@
 {
-  "updated": "2026-12-08T16:10:01.395841+00:00",
-  "total": 946,
+  "updated": "2026-12-09T18:39:51.124247+00:00",
+  "total": 953,
   "items": [
+    {
+      "title": "Your Users Don’t Want an AI Assistant. They Want the Task Gone.",
+      "url": "https://medium.com/@vinay.acharya20/your-users-dont-want-an-ai-assistant-they-want-the-task-gone-ba2bb3f6c8e6?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-09T18:17:42+00:00",
+      "summary": "Copilots ask for attention. Finished work earns trust. Here is how to tell which one you are building. Continue reading on Medium »",
+      "tags": [
+        "AI Strategy",
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "🔮 Orbital data centers only pay off if they blanket the sky",
+      "url": "https://www.exponentialview.co/p/orbital-data-centers-deep-dive",
+      "source": "Exponential View",
+      "type": "trend",
+      "date": "2026-12-09T18:14:51+00:00",
+      "summary": "What will it take for orbit to be cheap enough to matter, and who wins?",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Leading an Offshore Development Team as a Product Owner",
+      "url": "https://medium.com/@mainalid_36754/leading-an-offshore-development-team-as-a-product-owner-fe8d72cd566a?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-09T18:04:38+00:00",
+      "summary": "The challenges of working across time zones, cultures, and distances — and the practical lessons that make distributed teams successful. Continue reading on Medium »",
+      "tags": [
+        "Career"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Why Do Apps Get Redesigned When Nothing Seems Broken?",
+      "url": "https://medium.com/emojot-engineering/why-do-apps-get-redesigned-when-nothing-seems-broken-b527d9c609a2?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-09T18:02:25+00:00",
+      "summary": "The business, technology and product decisions behind the sudden redesigns of familiar applications. Continue reading on Emojot Engineering »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "A roadmap is a portfolio of product decisions",
+      "url": "https://medium.com/@ut.designer/a-roadmap-is-a-portfolio-of-product-decisions-e88c9edf47d7?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-09T17:29:58+00:00",
+      "summary": "Making prioritisation explicit in an AI-native team Continue reading on Medium »",
+      "tags": [
+        "AI Strategy",
+        "Prioritization",
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "The Parts Bottlenecking American Manufacturing | Amca",
+      "url": "https://a16z.simplecast.com/episodes/the-parts-bottlenecking-american-manufacturing-amca-R74YhN8Y",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-12-09T16:00:00+00:00",
+      "summary": "America’s industrial bottleneck is not always a lack of factories. Sometimes the problem is a decades-old component that was never designed to be made quickly or at scale. a16z’s Elena Burger and Connor Love sit down with Amca co-founder and CEO Jai Malik to explain the differenc...",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Has AI changed how product leaders decide,  or just the busywork around it?",
+      "url": "https://www.productledalliance.com/has-ai-changed-decision-making/",
+      "source": "Product-Led Alliance",
+      "type": "event",
+      "date": "2026-12-09T15:00:00+00:00",
+      "summary": "Discover how AI is changing product work with insights from leaders at Salesforce, Oracle, AXA UK, and Deloitte.",
+      "tags": [
+        "AI Strategy",
+        "Leadership"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "agiloft: Product Manager, Procurement Integrations",
+      "url": "https://weworkremotely.com/remote-jobs/agiloft-product-manager-procurement-integrations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-09T14:20:18+00:00",
+      "summary": "Headquarters: Canada As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platfo...",
+      "tags": [
+        "Career",
+        "Communication",
+        "Stakeholders"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+      "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+      "source": "Lenny's Newsletter",
+      "type": "article",
+      "date": "2026-12-09T13:02:44+00:00",
+      "summary": "Watch now (39 mins) | 🎙️ Metaview CTO Nick Mayhew walks through the Claude Code setup, MCP connector, and Slack agent that took his company from sub-20% to nearly 90% AI adoption in under a year",
+      "tags": [
+        "AI Strategy",
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "iOS and AI, The App Inversion, AI Abstraction",
+      "url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
+      "source": "Stratechery",
+      "type": "trend",
+      "date": "2026-12-09T11:00:00+00:00",
+      "summary": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Affirm: Manager, Software Engineering (Identity)",
+      "url": "https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-identity?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-09T06:03:31+00:00",
+      "summary": "Headquarters: Remote UK At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Engineering team The Engineering team builds systems that power Aff...",
+      "tags": [
+        "Stakeholders",
+        "Career",
+        "Compliance"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "Product First Principles #4: What Great Product Management Ultimately Comes Down To",
       "url": "https://medium.com/@srisri0910/product-first-principles-4-what-great-product-management-ultimately-comes-down-to-7d748fb7340d?source=rss------product_management-5",
@@ -398,6 +539,20 @@
       "summary": "Are we ready for AI to compress 1,000 years of invention into a year? Sam Altman says we’re on the eve of the singularity, and the strangest part may be the mismatch between machines working at machine speed and society adapting at human speed. Sam joins a16z co-founder Ben Horow...",
       "tags": [
         "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Amnify",
+      "url": "https://www.producthunt.com/products/amnify",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-06T10:09:33+00:00",
+      "summary": "AI agents that find security issues and fix them via PRs Discussion | Link",
+      "tags": [
+        "AI Strategy",
+        "AI Tools",
+        "Security"
       ],
       "is_fallback": true
     },
@@ -831,6 +986,18 @@
       "tags": [
         "AI Strategy",
         "Leadership"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Viktor Jobs",
+      "url": "https://www.producthunt.com/products/viktor",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-02T19:55:36+00:00",
+      "summary": "Delegate outcomes, not tasks Discussion | Link",
+      "tags": [
+        "Product Strategy"
       ],
       "is_fallback": true
     },
@@ -11731,81 +11898,6 @@
         "Career",
         "Communication",
         "Platform Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "The iPhone Duo, The Intelligent Personal Hub, Apple Watch Audio Intelligence",
-      "url": "https://stratechery.com/2026/the-iphone-duo-the-intelligent-personal-hub-apple-watch-audio-intelligence/",
-      "source": "Stratechery",
-      "type": "trend",
-      "date": "2026-09-10T10:00:00+00:00",
-      "summary": "Apple once again demonstrated the power of integrating hardware and software, but it's biggest AI blindspot might be its belief in the primacy of apps.",
-      "tags": [
-        "AI Strategy",
-        "Hardware Differentiation"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "How AI Is Rewriting the Power Law of Venture Capital",
-      "url": "https://a16z.simplecast.com/episodes/aram-x-jen-x-dg-draft-dXGKJks2",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-10T10:00:00+00:00",
-      "summary": "a16z’s Jen Kha and David George sit down with Accolade Partners’ Aram Verdiyan to discuss how AI is changing the power law of technology investing, why the largest companies can compound advantages in ways that weren’t possible before, and what that means for how investors constr...",
-      "tags": [
-        "AI Strategy",
-        "Communication",
-        "Growth"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "I Gave Google AI Studio a Product Idea.",
-      "url": "https://devdeejay.medium.com/i-gave-google-ai-studio-a-product-idea-252d472e86a9?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-10T08:58:15+00:00",
-      "summary": "It Built the Damn Thing. Day 5 of 30 Days of Code. Continue reading on Medium »",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Rebar Threading Machine Buying Guide: Capacity, Thread Length, Power & Die Selection",
-      "url": "https://trpmachinetools.medium.com/rebar-threading-machine-buying-guide-capacity-thread-length-power-die-selection-abcb3d0eeeba?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-10T08:11:07+00:00",
-      "summary": "A rebar threading machine is an important part of a mechanical rebar splicing system. It prepares the end of a TMT/reinforcement bar so… Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Vibe Eyes",
-      "url": "https://www.producthunt.com/products/vibe-eyes",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-09T19:08:08+00:00",
-      "summary": "Put your pets in your macOS menu bar Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Curie",
-      "url": "https://www.producthunt.com/products/curie-4",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-09T17:29:29+00:00",
-      "summary": "Assistant for scientific literature and document analysis. Discussion | Link",
-      "tags": [
-        "Product Strategy"
       ],
       "is_fallback": true
     }
