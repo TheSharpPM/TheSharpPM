@@ -1,7 +1,120 @@
 {
-  "updated": "2026-12-09T18:39:51.124247+00:00",
+  "updated": "2026-12-10T20:31:02.330111+00:00",
   "total": 953,
   "items": [
+    {
+      "title": "Every Project Grows Up. Except the Ones That Never Have To.",
+      "url": "https://medium.com/@andre_rocha_ai/every-project-grows-up-except-the-ones-that-never-have-to-054c834197f0?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-10T20:09:37+00:00",
+      "summary": "How an innovation team becomes an innovation theater factory, and what a lab is actually for. Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Nvidia Files Its Delayed 10-Q and Cuts Huang’s Pay to $1 as the SEC, DOJ and Commerce Probe — Daily…",
+      "url": "https://medium.com/daily-post-of-ai/nvidia-files-its-delayed-10-q-and-cuts-huangs-pay-to-1-as-the-sec-doj-and-commerce-probe-daily-ac2604aa5962?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-10T20:04:26+00:00",
+      "summary": "Issue №66 — Thursday, December 10, 2026 Continue reading on Daily Post of AI »",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Bitwarden: Senior Product Manager - Admin & MSP",
+      "url": "https://weworkremotely.com/remote-jobs/bitwarden-senior-product-manager-admin-msp?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-10T18:33:15+00:00",
+      "summary": "Headquarters: Remote Senior Product Manager - Admin and MSP Bitwarden empowers enterprises, developers, and individuals to securely store and share sensitive data. With a transparent, open-source approach to password management, secrets management, and passwordless and passkey in...",
+      "tags": [
+        "Career",
+        "Prioritization",
+        "Communication"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "When Your Roadmap Ranking Is Fragile, Research the Assumption Before Building the Feature",
+      "url": "https://medium.com/@aispeckit_hq/when-your-roadmap-ranking-is-fragile-research-the-assumption-before-building-the-feature-e5bcc08c54b2?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-10T15:18:57+00:00",
+      "summary": "Originally published at AI Spec Kit on Substack. Continue reading on Medium »",
+      "tags": [
+        "AI Strategy",
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "The Zero-Person Biotech | Tacit Labs’ Nicole Fitzgerald",
+      "url": "https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-12-10T14:05:00+00:00",
+      "summary": "What would it take for an AI model to run an entire drug discovery program, from an initial therapeutic hypothesis to a candidate ready for clinical trials? a16z’s Lisha Li sits down with Tacit Labs co-founder and CEO Nicole Fitzgerald to discuss why science may be the next major...",
+      "tags": [
+        "AI Strategy",
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Pinterest: The Business Behind Your Saved Pins",
+      "url": "https://medium.com/@sanjana2851/pinterest-the-business-behind-your-saved-pins-ad08bf6a6f20?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-10T11:58:21+00:00",
+      "summary": "I’m probably one of those people who would choose Pinterest over Instagram or almost any other social media platform. Half the time, I… Continue reading on Medium »",
+      "tags": [
+        "Platform Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "An Interview With Mark Gurman About Covering Apple’s Past and Future",
+      "url": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
+      "source": "Stratechery",
+      "type": "trend",
+      "date": "2026-12-10T11:00:00+00:00",
+      "summary": "An interview with Mark Gurman about covering Apple, the company's risk aversion, and why its focus on apps may make it miss the agentic future. Plus, why John Ternus has such a big job in front of him.",
+      "tags": [
+        "Career"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "The Discount Is Only Half the Deal",
+      "url": "https://www.productcoalition.com/p/the-discount-is-only-half-the-deal",
+      "source": "Product Coalition",
+      "type": "article",
+      "date": "2026-12-10T09:01:11+00:00",
+      "summary": "Separate the price concession from the future capacity your agreement spends",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "AI Search Console by Writesonic",
+      "url": "https://www.producthunt.com/products/writesonic-2",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-10T06:01:27+00:00",
+      "summary": "Search Console for ChatGPT: from mention to conversion Discussion | Link",
+      "tags": [
+        "AI Strategy",
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "Your Users Don’t Want an AI Assistant. They Want the Task Gone.",
       "url": "https://medium.com/@vinay.acharya20/your-users-dont-want-an-ai-assistant-they-want-the-task-gone-ba2bb3f6c8e6?source=rss------product_management-5",
@@ -126,6 +239,18 @@
       "summary": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
       "tags": [
         "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Crew Chief",
+      "url": "https://www.producthunt.com/products/crew-chief-2",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-09T07:11:37+00:00",
+      "summary": "Claude Code as a manager that picks the best model per task Discussion | Link",
+      "tags": [
+        "AI Tools"
       ],
       "is_fallback": true
     },
@@ -3110,6 +3235,20 @@
         "AI Strategy",
         "AI Tools",
         "Stakeholders"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Upstart: Product Quality Manager, Unsecured Lending",
+      "url": "https://weworkremotely.com/remote-jobs/upstart-product-quality-manager-unsecured-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-11-17T17:11:55+00:00",
+      "summary": "Headquarters: United States URL: https://www.upstart.com/ The Team Upstart’s Product Quality Oversight team builds and operates the first line of defense quality oversight program for unsecured lending, including personal loans, small-dollar loans, and cash line. The team assesse...",
+      "tags": [
+        "Career",
+        "Compliance",
+        "AI Strategy"
       ],
       "is_fallback": true
     },
@@ -11755,149 +11894,6 @@
       "summary": "Every modern product manager has been taught the gospel of continuous discovery: Talk to users. Run interviews. Validate hypotheses. Build… Continue reading on Medium »",
       "tags": [
         "Career"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "GeoPro Labs Inc: Head of Operations - Shopify App Portfolio",
-      "url": "https://weworkremotely.com/remote-jobs/geopro-labs-inc-head-of-operations-shopify-app-portfolio",
-      "source": "We Work Remotely",
-      "type": "job",
-      "date": "2026-09-11T19:55:10+00:00",
-      "summary": "Headquarters: Victoria, British Columbia, Canada URL: https://geoproapp.com The opportunity I'm looking for an experienced operator to take ownership of a portfolio of three established Shopify apps with a combined ARR of approximately $1.87M. The portfolio includes: Geo:Pro: Geo...",
-      "tags": [
-        "Prioritization",
-        "Career",
-        "Communication"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "2026.37: Duo Threats",
-      "url": "https://stratechery.com/2026/duo-threats/",
-      "source": "Stratechery",
-      "type": "trend",
-      "date": "2026-09-11T17:00:00+00:00",
-      "summary": "The best Stratechery content from the week of September 7, 2026, including the arrival of the Duo, AI that benefits humanity, and closing the book on a catastrophe.",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Strong Opinions, Loosely Held",
-      "url": "https://www.svpg.com/strong-opinions-loosely-held/",
-      "source": "SVPG",
-      "type": "article",
-      "date": "2026-09-11T14:56:15+00:00",
-      "summary": "Note: This is the narrative version of a keynote talk for the Lenny & Friends Summit. Recently I was asked a question that I haven’t been able to get out of my head: “In light of all that has changed, what are the things that you used to argue were true, that you no longer... The...",
-      "tags": [
-        "Communication",
-        "Hardware Differentiation"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "What It Takes to Build a Startup | Andrew Chen & Matt Perault",
-      "url": "https://a16z.simplecast.com/episodes/what-it-takes-to-build-a-startup-andrew-chen-matt-perault-ihdfyK_8",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-11T10:00:00+00:00",
-      "summary": "a16z’s Matt Perault sits down with General Partner and Speedrun lead Andrew Chen on the a16z AI Policy Brief to explore what “Little Tech” actually looks like at the earliest stages, and why the realities of building a two- or three-person startup are often missing from policy de...",
-      "tags": [
-        "Compliance",
-        "AI Strategy",
-        "Platform Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Your Backlog Is Becoming Executable. It Needs a Type System.",
-      "url": "https://3l.taha.one/ai-product-backlog-type-system-1b269e8a71fa?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-11T09:15:32+00:00",
-      "summary": "AI agents can execute product intent. The hard part is making sure they can tell evidence, assumptions, decisions, and requirements apart. Continue reading on Lead, Laugh, Learn »",
-      "tags": [
-        "AI Strategy",
-        "AI Tools",
-        "Prioritization"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Your Backlog Is Becoming Executable. It Needs a Type System.",
-      "url": "https://3l.taha.one/ai-product-backlog-type-system-1b269e8a71fa?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-11T09:15:32+00:00",
-      "summary": "AI agents can execute product intent. The hard part is making sure they can tell evidence, assumptions, decisions, and requirements apart. Continue reading on Lead, Laugh, Learn »",
-      "tags": [
-        "AI Strategy",
-        "AI Tools",
-        "Prioritization"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "The Best Expense Tracker Is the One You’ll Actually Use",
-      "url": "https://medium.com/@anvayasharma509/the-best-expense-tracker-is-the-one-youll-actually-use-b43b6fdbe2ac?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-11T09:13:59+00:00",
-      "summary": "I have tried every reasonable way to track my expenses. Dedicated budgeting apps. Notion templates. Spreadsheets with color-coded… Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "The Netflix Flywheel: How Data, Not Design, Keeps 90% of Subscribers From Leaving",
-      "url": "https://medium.com/@streamit.tech/the-netflix-flywheel-how-data-not-design-keeps-90-of-subscribers-from-leaving-4ffdd9adb673?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-11T04:01:04+00:00",
-      "summary": "Everyone Copies Netflix’s Homepage. Nobody Copies the System Behind It. Streamit.tech Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Moji",
-      "url": "https://www.producthunt.com/products/moji-2",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-11T02:58:28+00:00",
-      "summary": "Open Markdown files like PDFs. Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "GLYPH Immersive",
-      "url": "https://www.producthunt.com/products/glyph-immersive",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-10T20:57:20+00:00",
-      "summary": "a free tool for modular grid lettering Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Coaching.com: Membership Coordinator",
-      "url": "https://weworkremotely.com/remote-jobs/coaching-com-membership-coordinator-1",
-      "source": "We Work Remotely",
-      "type": "job",
-      "date": "2026-09-10T19:39:20+00:00",
-      "summary": "Headquarters: United States URL: https://coaching.com Membership Coordinator GENERAL INFORMATION Department Membership Reporting to Membership Manager & Director Start Date Immediate Salary US$28,000.00/annually IS THIS YOU? Do your friends and family consistently come to you for...",
-      "tags": [
-        "Career",
-        "Communication",
-        "Platform Strategy"
       ],
       "is_fallback": true
     }
