@@ -1,7 +1,133 @@
 {
-  "updated": "2026-12-10T20:31:02.330111+00:00",
-  "total": 953,
+  "updated": "2026-12-11T21:40:17.395199+00:00",
+  "total": 957,
   "items": [
+    {
+      "title": "Outcomes Before Output",
+      "url": "https://medium.com/@lore8080/outcomes-before-output-7dbf8e6291d9?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-11T21:01:01+00:00",
+      "summary": "Learning 101 | Episode 22 Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Navigating Emotional Resonance and Interaction Craft in AI Conversational Interfaces",
+      "url": "https://medium.com/@curiousmind1786/navigating-emotional-resonance-and-interaction-craft-in-ai-conversational-interfaces-edf97267e7d2?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-11T20:46:01+00:00",
+      "summary": "As conversational AI systems become more integral to digital touchpoints, understanding how people interpret and respond to these entities… Continue reading on Medium »",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+      "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+      "source": "Lenny's Newsletter",
+      "type": "article",
+      "date": "2026-12-11T19:15:38+00:00",
+      "summary": "Watch now (34 mins) | 🎙️ My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why OpenAI won me back.",
+      "tags": [
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Coinbase: Sales Enablement Manager",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-sales-enablement-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-11T18:34:25+00:00",
+      "summary": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agent...",
+      "tags": [
+        "Communication",
+        "Career",
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "2026.50: Apple, Apps, and AI",
+      "url": "https://stratechery.com/2026/apple-apps-and-ai/",
+      "source": "Stratechery",
+      "type": "trend",
+      "date": "2026-12-11T18:00:00+00:00",
+      "summary": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
+      "tags": [
+        "AI Strategy",
+        "Hardware Differentiation"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Tim Herbig on How to Tell a Good Strategy From a List of Priorities",
+      "url": "https://aakashgupta.medium.com/tim-herbig-on-how-to-tell-a-good-strategy-from-a-list-of-priorities-e5ff23359a0e?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-11T17:01:01+00:00",
+      "summary": "When features get cheap, not having chosen the right feature gets more expensive. Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
+      "url": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
+      "source": "Stratechery",
+      "type": "trend",
+      "date": "2026-12-11T11:00:00+00:00",
+      "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+      "tags": [
+        "AI Strategy",
+        "Hardware Differentiation"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "The Missing Layer Between AI Models and Real Work | Benedict Evans & Steven Sinofsky",
+      "url": "https://a16z.simplecast.com/episodes/the-missing-layer-between-ai-models-and-real-work-benedict-evans-steven-sinofsky-2DRjhvSQ",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-12-11T11:00:00+00:00",
+      "summary": "AI models are improving quickly, but most people still use them only occasionally. Benedict Evans and Steven Sinofsky argue that the gap between those two facts may be where the next generation of companies gets built. Erik Torenberg sits down with Evans and Sinofsky following Ev...",
+      "tags": [
+        "AI Strategy",
+        "Communication"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Trust Is the Conversion Problem",
+      "url": "https://medium.com/@raftlabs/trust-is-the-conversion-problem-601afc03a4ea?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-11T08:51:01+00:00",
+      "summary": "Pet care marketplaces earn 20% commission. Background checks, GPS tracking, and escrow payments are why strangers trust each other. Continue reading on Medium »",
+      "tags": [
+        "Platform Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Claude Duet",
+      "url": "https://www.producthunt.com/products/claude",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-11T00:59:43+00:00",
+      "summary": "Proactive AI agent for work Discussion | Link",
+      "tags": [
+        "AI Tools",
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "Every Project Grows Up. Except the Ones That Never Have To.",
       "url": "https://medium.com/@andre_rocha_ai/every-project-grows-up-except-the-ones-that-never-have-to-054c834197f0?source=rss------product_management-5",
@@ -37,6 +163,18 @@
         "Career",
         "Prioritization",
         "Communication"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Clarify Signals",
+      "url": "https://www.producthunt.com/products/clarify-6",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-10T17:42:18+00:00",
+      "summary": "Buying signals, right in your CRM. Discussion | Link",
+      "tags": [
+        "Product Strategy"
       ],
       "is_fallback": true
     },
@@ -11806,94 +11944,6 @@
       "summary": "نجاح المنتجات الرقمية مش مرهون بقدرتها على لفت الانتباه Continue reading on Medium »",
       "tags": [
         "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "🧠 Community Wisdom: AI basketball coaching, Jira vs. Linear, building a business case for platform teams, favorite AI use cases, and more",
-      "url": "https://www.lennysnewsletter.com/p/community-wisdom-ai-basketball-coaching",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-09-12T17:45:34+00:00",
-      "summary": "Community Wisdom 298",
-      "tags": [
-        "AI Strategy",
-        "Community",
-        "Platform Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Why Companies Are Becoming a Series of Loops | Anish Acharya on Lenny’s Podcast",
-      "url": "https://a16z.simplecast.com/episodes/why-companies-are-becoming-a-series-of-loops-anish-acharya-on-lennys-podcast-ZW9GBD70",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-12T10:00:00+00:00",
-      "summary": "a16z General Partner Anish Acharya joins Lenny Rachitsky on Lenny’s Podcast to discuss why fears of an AI-driven “permanent underclass” may be misplaced, how AI is changing the way companies operate, and why the opportunity may be less about replacing people and more about dramat...",
-      "tags": [
-        "AI Strategy",
-        "Productivity"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Miro and Atomic Product-Market Fit",
-      "url": "https://rbefored.com/miro-and-atomic-product-market-fit-56db5f1a6d12?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-12T08:30:46+00:00",
-      "summary": "Miro had PMF, right? But then they just sold for a fraction of an earlier valuation. Why? How? The answer is in my Atomic PMF model. Continue reading on Delta CX Hive »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Miro and Atomic Product-Market Fit",
-      "url": "https://rbefored.com/miro-and-atomic-product-market-fit-56db5f1a6d12?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-12T08:30:46+00:00",
-      "summary": "Miro had PMF, right? But then they just sold for a fraction of an earlier valuation. Why? How? The answer is in my Atomic PMF model. Continue reading on Delta CX Hive »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Stop Asking What Your Agent Can Do. Ask What It Has Earned.",
-      "url": "https://medium.com/design-bootcamp/stop-asking-what-your-agent-can-do-ask-what-it-has-earned-cd1aacd0ca1f?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-12T08:29:50+00:00",
-      "summary": "We keep asking what AI agents can do. The harder question is what they have earned the right to do without us. Continue reading on Bootcamp »",
-      "tags": [
-        "AI Strategy",
-        "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Resurf",
-      "url": "https://www.producthunt.com/products/resurf-2",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-11T21:36:08+00:00",
-      "summary": "A Personal Context App Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Discovery is a way to avoid deciding.",
-      "url": "https://medium.com/@productguyy/discovery-is-a-way-to-avoid-deciding-88d29eeb53ec?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-11T21:28:09+00:00",
-      "summary": "Every modern product manager has been taught the gospel of continuous discovery: Talk to users. Run interviews. Validate hypotheses. Build… Continue reading on Medium »",
-      "tags": [
-        "Career"
       ],
       "is_fallback": true
     }
