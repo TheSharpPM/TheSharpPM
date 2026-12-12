@@ -1,7 +1,105 @@
 {
-  "updated": "2026-12-11T21:40:17.395199+00:00",
+  "updated": "2026-12-12T20:21:45.120424+00:00",
   "total": 957,
   "items": [
+    {
+      "title": "The One Question I’d Ask in Every Product Review",
+      "url": "https://medium.com/@sethgreenlaw/the-one-question-id-ask-in-every-product-review-d7f18f15954c?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-12T19:39:42+00:00",
+      "summary": "If you tell me we’ve automated 90% of the work involved in scheduling an inspection, I’m going to be pretty interested in the other 10%. Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Naming a New Product or Service Without Regretting It a Year Later",
+      "url": "https://medium.com/illumination/naming-a-new-product-or-service-without-regretting-it-a-year-later-f874c918e625?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-12T19:04:03+00:00",
+      "summary": "A name chosen in a hurry can follow a product for decades. A few calm checks before the launch spare you an expensive change later Continue reading on ILLUMINATION »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Stripe: People Systems Recruiting Administrator",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-people-systems-recruiting-administrator?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-12T18:32:55+00:00",
+      "summary": "Headquarters: US - Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business...",
+      "tags": [
+        "Career",
+        "Communication",
+        "Metrics"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
+      "source": "Lenny's Newsletter",
+      "type": "article",
+      "date": "2026-12-12T16:54:41+00:00",
+      "summary": "Community Wisdom 309",
+      "tags": [
+        "Community"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "What If Superintelligence Belonged to Everyone? | Prime Intellect",
+      "url": "https://a16z.simplecast.com/episodes/what-if-superintelligence-belonged-to-everyone-prime-intellect-1R31CvIJ",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-12-12T11:00:00+00:00",
+      "summary": "What if superintelligence belonged not to one company or government, but to everyone? For The Method, Sophia Dew visits Prime Intellect, where co-founder and CEO Vincent Weisser is building toward open superintelligence: infrastructure and agents designed to make increasingly cap...",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "A Customer Asked Whether the High Chair Seat Could Be Washed Whole",
+      "url": "https://medium.com/@backtrue_24010/a-customer-asked-whether-the-high-chair-seat-could-be-washed-whole-1c80ccd0cfdb?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-12T08:07:38+00:00",
+      "summary": "Ask which step is actually stuck before writing the cleaning copy Continue reading on Medium »",
+      "tags": [
+        "Communication"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Which Selling Point Leads When the Customer Has a 16:00 Deadline?",
+      "url": "https://medium.com/@backtrue_24010/which-selling-point-leads-when-the-customer-has-a-16-00-deadline-8829980cba77?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-12T08:07:14+00:00",
+      "summary": "Rank the fixed purchase conditions first, then keep only claims your stock and product documents can support today Continue reading on Medium »",
+      "tags": [
+        "Communication"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "🔥 The bad news years of artificial intelligence",
+      "url": "https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes",
+      "source": "Exponential View",
+      "type": "trend",
+      "date": "2026-12-12T05:14:27+00:00",
+      "summary": "AI's harms move at machine speed, its gains at the pace of institutions. That makes for some turbulence.",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "Outcomes Before Output",
       "url": "https://medium.com/@lore8080/outcomes-before-output-7dbf8e6291d9?source=rss------product_management-5",
@@ -1303,6 +1401,18 @@
         "AI Strategy",
         "Career",
         "Platform Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Amazon Trainium3SR",
+      "url": "https://www.producthunt.com/products/amazon-trainium3sr",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-02T18:04:17+00:00",
+      "summary": "AWS's two-chip inference system for faster token output Discussion | Link",
+      "tags": [
+        "Product Strategy"
       ],
       "is_fallback": true
     },
@@ -11836,114 +11946,6 @@
       "summary": "The AI assistant that does email for you Discussion | Link",
       "tags": [
         "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "KiwiDesk",
-      "url": "https://www.producthunt.com/products/kiwidesk",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-13T16:31:36+00:00",
-      "summary": "Tiling that feels like it shipped with macOS. Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Discovery is a way to avoid deciding.",
-      "url": "https://medium.com/analysts-corner/discovery-is-a-way-to-avoid-deciding-ee67027ba351?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-13T15:36:22+00:00",
-      "summary": "Every modern product manager has been taught the gospel of continuous discovery: Talk to users. Run interviews. Validate hypotheses. Build… Continue reading on Analyst’s corner »",
-      "tags": [
-        "Career"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "World Models, Robotics, and the Future of 3D AI",
-      "url": "https://a16z.simplecast.com/episodes/world-models-robotics-and-the-future-of-3d-ai-mGOuUHi0",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-13T10:00:00+00:00",
-      "summary": "World Labs co-founder Justin Johnson joins MTS hosts Theo Jaffee and Sophia Puccini to discuss Atlas, World Labs’ latest world model, and the broader case for AI systems that understand and interact with the physical world. Justin explains how Atlas approaches three core tasks: g...",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "What Companies Gain and Lose by Implementing AI: A 3–5 Year Horizon",
-      "url": "https://medium.com/@avgrudin_14459/what-companies-gain-and-lose-by-implementing-ai-a-3-5-year-horizon-6a9df322a7fe?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-13T09:43:40+00:00",
-      "summary": "AI lowers the cost of production. It raises the cost of trust, verification, and meaning. Continue reading on Medium »",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "🔮 Look up, the curve turned #601",
-      "url": "https://www.exponentialview.co/p/ev-601",
-      "source": "Exponential View",
-      "type": "trend",
-      "date": "2026-09-13T09:35:42+00:00",
-      "summary": "On the economy, Navier–Stokes & safety concerns",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "A Shopping Cart Has to Speak the Store’s Language",
-      "url": "https://medium.com/@rentshelf/a-shopping-cart-has-to-speak-the-stores-language-fe6a84ad0ccb?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-13T09:35:32+00:00",
-      "summary": "What rental metadata taught us about localization beyond the visible date picker Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Marqly 6.0",
-      "url": "https://www.producthunt.com/products/marqly",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-13T08:34:52+00:00",
-      "summary": "Ask your bookmarks. Bring them to your AI. Discussion | Link",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Good Enough Is a Strategy",
-      "url": "https://aditi-agrawal.medium.com/good-enough-is-a-strategy-b0e78b3b7ec9?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-13T06:49:26+00:00",
-      "summary": "I once sat in a review and argued to ship something with a feature still missing. Someone across the table told me we’d regret it. I’ve… Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "&",
-      "url": "https://medium.com/@mernasamuel477/-bfd9d937a3a0?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-13T06:01:01+00:00",
-      "summary": "نجاح المنتجات الرقمية مش مرهون بقدرتها على لفت الانتباه Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
       ],
       "is_fallback": true
     }
