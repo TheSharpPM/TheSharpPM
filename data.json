@@ -1,7 +1,117 @@
 {
-  "updated": "2026-12-12T20:21:45.120424+00:00",
+  "updated": "2026-12-13T19:42:56.167918+00:00",
   "total": 957,
   "items": [
+    {
+      "title": "The Best AI Feature Might Be the One Users Barely Notice",
+      "url": "https://medium.com/@md-abu-noman/the-best-ai-feature-might-be-the-one-users-barely-notice-f659fab0bebd?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-13T19:25:23+00:00",
+      "summary": "Building an AI-powered product isn’t about showing people what the model can do. Continue reading on Medium »",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "50 Product Management Acronyms Every Product Manager Should Know",
+      "url": "https://medium.com/@arushi09rana/50-product-management-acronyms-every-product-manager-should-know-04ddeddc002b?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-13T19:20:26+00:00",
+      "summary": "From MVP and PMF to RICE, WSJF, CAC, LTV, RAG, and MCP — a practical guide to the language of modern Product Management. Continue reading on Medium »",
+      "tags": [
+        "Product Strategy",
+        "Retention"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "50 Product Management Acronyms Every Product Manager Should Know",
+      "url": "https://medium.com/@arushi09rana/50-product-management-acronyms-every-product-manager-should-know-04ddeddc002b?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-13T19:20:26+00:00",
+      "summary": "From MVP and PMF to RICE, WSJF, CAC, LTV, RAG, and MCP — a practical guide to the language of modern Product Management. Continue reading on Medium »",
+      "tags": [
+        "Product Strategy",
+        "Retention"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Instagram Started as a Different App: How Cutting Features Made It Work",
+      "url": "https://medium.com/@chinmaykashyap8890/instagram-started-as-a-different-app-how-cutting-features-made-it-work-00046c7a0242?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-13T19:12:35+00:00",
+      "summary": "On 6 October 2010, a new photo app went live on Apple’s App Store. By the end of the day, 25,000 people had signed up. The app ran on one… Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Town & Country Dist., Inc.: office assistant",
+      "url": "https://weworkremotely.com/remote-jobs/town-country-dist-inc-office-assistant?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-13T15:00:30+00:00",
+      "summary": "Headquarters: Itasca, Il URL: http://www.tcbeer.com We are seeking an organized and dependable Office Assistant to provide administrative support, maintain accurate records, prepare documents, and deliver professional customer service. This role is well suited to someone who can",
+      "tags": [
+        "Career"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+      "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "source": "Lenny's Newsletter",
+      "type": "article",
+      "date": "2026-12-13T13:31:59+00:00",
+      "summary": "Listen now (77 mins) | Jeff Patton on ditching the user story template, “dancing bearware,” and the two things every great product team does",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "The Five Worlds of Computing | Tim Roughgarden on P vs. NP",
+      "url": "https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-12-13T11:00:00+00:00",
+      "summary": "Whether AI can break the cryptography that runs the internet is a top-of-mind concern — with most of the discourse framed as zero-sum, all-or-nothing, or just doom-and-gloom pessimistic. With discourse (and disclosures!) running wild, we need a clean way to reason about everythin...",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "The Answer Was Right. How Much Help Did It Take?",
+      "url": "https://www.productcoalition.com/p/the-answer-was-right-how-much-help",
+      "source": "Product Coalition",
+      "type": "article",
+      "date": "2026-12-13T09:00:57+00:00",
+      "summary": "The Build: What question-led agents are teaching me about observing learning.",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
+      "url": "https://www.exponentialview.co/p/ev-614",
+      "source": "Exponential View",
+      "type": "trend",
+      "date": "2026-12-13T08:30:59+00:00",
+      "summary": "Your Sunday briefing on AI and the exponential age",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "The One Question I’d Ask in Every Product Review",
       "url": "https://medium.com/@sethgreenlaw/the-one-question-id-ask-in-every-product-review-d7f18f15954c?source=rss------product_management-5",
@@ -273,6 +383,18 @@
       "summary": "Buying signals, right in your CRM. Discussion | Link",
       "tags": [
         "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Gemini Transcribe 1 & Live 1",
+      "url": "https://www.producthunt.com/products/gemini-6",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-10T17:12:43+00:00",
+      "summary": "Google's speech-to-text for live calls and long recordings Discussion | Link",
+      "tags": [
+        "AI Tools"
       ],
       "is_fallback": true
     },
@@ -4537,6 +4659,19 @@
         "Career",
         "AI Strategy",
         "Communication"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "SoftSync",
+      "url": "https://www.producthunt.com/products/softsync",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-11-08T21:40:23+00:00",
+      "summary": "The all-in-one AI CRM for growth Discussion | Link",
+      "tags": [
+        "AI Strategy",
+        "Growth"
       ],
       "is_fallback": true
     },
@@ -11806,146 +11941,6 @@
       "tags": [
         "AI Strategy",
         "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "🎙️ How I AI: How two SpaceXAI designers use Grok Bot to do their jobs",
-      "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-spacexai-designers",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-09-14T15:03:48+00:00",
-      "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
-      "tags": [
-        "Product Design"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "How Grok Bot designers use AI agents to build personal sites and product prototypes | John Bai & Peng Zheng",
-      "url": "https://www.lennysnewsletter.com/p/how-grok-bot-designers-use-ai-agents",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-09-14T12:04:39+00:00",
-      "summary": "Watch now (42 mins) | 🎙️ Two designers at SpaceXAI show me how they use Grok Bot to run Figma from the gym, update a portfolio with one photo, and turn shower thoughts into working prototypes",
-      "tags": [
-        "Product Design",
-        "AI Strategy",
-        "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Pacing the Frontier, AI’s Digital Limits, AI Commissars",
-      "url": "https://stratechery.com/2026/pacing-the-frontier-ais-digital-limits-ai-commissars/",
-      "source": "Stratechery",
-      "type": "trend",
-      "date": "2026-09-14T10:00:00+00:00",
-      "summary": "Dario Amodei wants to pace the frontier; it's an unrealistic proposal that seems mostly geared to political control of AI.",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Greg Brockman on Why OpenAI Says We’re Entering the AGI Era",
-      "url": "https://a16z.simplecast.com/episodes/greg-brockman-on-why-openai-says-were-entering-the-agi-era-deKod42i",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-14T10:00:00+00:00",
-      "summary": "Ben Horowitz and Erik Torenberg sit down with OpenAI co-founder and President Greg Brockman to discuss why he believes AI has entered a new phase, what OpenAI’s latest models reveal about the path to AGI, and the safety and security challenges that come with increasingly capable",
-      "tags": [
-        "AI Strategy",
-        "AI Tools",
-        "Security"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "📈 Anthropic’s $517 billion shopping list",
-      "url": "https://www.exponentialview.co/p/monday-data-14-09-2026",
-      "source": "Exponential View",
-      "type": "trend",
-      "date": "2026-09-14T09:52:14+00:00",
-      "summary": "Plus: $300 billion chip subsidies, no jobs; a learning slump; AI decodes bio++",
-      "tags": [
-        "AI Strategy",
-        "AI Tools",
-        "Hardware Differentiation"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Journey into Product Management",
-      "url": "https://medium.com/@olaleyefiyinfoluwa6/journey-into-product-management-1fba2579677d?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-14T09:44:18+00:00",
-      "summary": "The thought of pursuing it clung tightly to me, so I gave it another shot this year, and I got in. So, after several years of trying to… Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Our Downloads Looked Great in the Deck. Our DAU/MAU Ratio Told the Real Story",
-      "url": "https://medium.com/@gmtasoftware/our-downloads-looked-great-in-the-deck-our-dau-mau-ratio-told-the-real-story-3ff728d05ab3?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-14T09:39:51+00:00",
-      "summary": "Maya Chen had the download numbers every seed-stage founder wants in a pitch deck. Ledgerly, her personal budgeting app, was adding users… Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Lumiko",
-      "url": "https://www.producthunt.com/products/lumiko",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-14T07:08:16+00:00",
-      "summary": "Screen recordings that edit themselves with Auto Zoom-Pan Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Doneit 3.2",
-      "url": "https://www.producthunt.com/products/doneit",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-14T05:59:28+00:00",
-      "summary": "Reimagined Doneit Assist, support for Siri AI, and more Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Home Depot",
-      "url": "https://www.acquired.fm/episodes/home-depot",
-      "source": "Acquired",
-      "type": "podcast",
-      "date": "2026-09-14T03:35:03+00:00",
-      "summary": "Home Depot's founding story is like an Avengers movie… if the Avengers got fired, went broke, and stacked empty paint cans ten feet high to look legitimate. After being unceremoniously fired from their previous hardware chain at ages 48 and 35, Bernie Marcus and Arthur Blank took...",
-      "tags": [
-        "Career",
-        "AI Tools",
-        "Competitive Analysis"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Slashy Assistant",
-      "url": "https://www.producthunt.com/products/slashy-3",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-14T02:52:46+00:00",
-      "summary": "The AI assistant that does email for you Discussion | Link",
-      "tags": [
-        "AI Strategy"
       ],
       "is_fallback": true
     }
