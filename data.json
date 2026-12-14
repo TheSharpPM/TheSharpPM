@@ -1,7 +1,133 @@
 {
-  "updated": "2026-12-13T19:42:56.167918+00:00",
-  "total": 957,
+  "updated": "2026-12-14T21:56:22.679609+00:00",
+  "total": 956,
   "items": [
+    {
+      "title": "Stop answering me. Show me where I am.",
+      "url": "https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-14T21:15:42+00:00",
+      "summary": "Why the next AI interface isn’t a better answer, it’s a territory you can walk. Continue reading on UX Collective »",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Rule-Based or LLM? AI Negotiators Need a Veto",
+      "url": "https://medium.com/@fabioherle/rule-based-or-llm-ai-negotiators-need-a-veto-314c89e8e0c2?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-14T21:08:14+00:00",
+      "summary": "Several weeks ago a reader of this series asked me why autonomous negotiations have not (yet?) spread like wildfire. The potential is… Continue reading on Medium »",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Learning velocity beats output volume",
+      "url": "https://medium.com/@ut.designer/learning-velocity-beats-output-volume-ee4474197a18?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-14T18:52:44+00:00",
+      "summary": "A startup operating principle for AI-assisted teams Continue reading on Medium »",
+      "tags": [
+        "AI Strategy",
+        "Engineering Velocity"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "State of Product 2027",
+      "url": "https://www.productledalliance.com/state-of-product-2027/",
+      "source": "Product-Led Alliance",
+      "type": "event",
+      "date": "2026-12-14T16:34:44+00:00",
+      "summary": "99% of product teams have AI in at least one workflow, yet 69% say decisions haven't sped up. Get Atlassian's State of Product 2027 report.",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Which GenAI feature do you build first?",
+      "url": "https://medium.com/analysts-corner/which-genai-feature-do-you-build-first-ed7a0747da06?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-14T16:27:23+00:00",
+      "summary": "A risk-adjusted way to sequence GenAI features, and why I argued against the most-requested one in the first sprint Continue reading on Analyst’s corner »",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+      "source": "Lenny's Newsletter",
+      "type": "article",
+      "date": "2026-12-14T16:01:57+00:00",
+      "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+      "tags": [
+        "AI Strategy",
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "📈 Monday data: How is AI changing who gets a first interview?",
+      "url": "https://www.exponentialview.co/p/monday-data-how-is-ai-changing-who",
+      "source": "Exponential View",
+      "type": "trend",
+      "date": "2026-12-14T13:41:55+00:00",
+      "summary": "The humble referral is back in business",
+      "tags": [
+        "AI Strategy",
+        "Career",
+        "Growth"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "AI Computers",
+      "url": "https://stratechery.com/2026/ai-computers/",
+      "source": "Stratechery",
+      "type": "trend",
+      "date": "2026-12-14T11:45:43+00:00",
+      "summary": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices.",
+      "tags": [
+        "AI Strategy",
+        "Hardware Differentiation"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "The New Theory of the Game | Reid Hoffman on Building in the AI Era",
+      "url": "https://a16z.simplecast.com/episodes/the-new-theory-of-the-game-reid-hoffman-on-building-in-the-ai-era-tZWswrYn",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-12-14T11:00:00+00:00",
+      "summary": "AI is making coding, experimentation, and company building dramatically cheaper, but Reid Hoffman argues that the transformation will arrive unevenly rather than all at once. Erik Torenberg and Josh Elman sit down with Hoffman to revisit what changed in AI over the past year, fro...",
+      "tags": [
+        "AI Strategy",
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Product Operations Summit London | December 2026",
+      "url": "https://www.productledalliance.com/product-operations-summit-london-2026/",
+      "source": "Product-Led Alliance",
+      "type": "event",
+      "date": "2026-12-14T09:53:22+00:00",
+      "summary": "Catch up with all sessions from Product Operations Summit London, including insights from Uber, Wise, Sky, Ocado, and more.",
+      "tags": [
+        "Product Culture"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "The Best AI Feature Might Be the One Users Barely Notice",
       "url": "https://medium.com/@md-abu-noman/the-best-ai-feature-might-be-the-one-users-barely-notice-f659fab0bebd?source=rss------product_management-5",
@@ -49,6 +175,34 @@
       "summary": "On 6 October 2010, a new photo app went live on Apple’s App Store. By the end of the day, 25,000 people had signed up. The app ran on one… Continue reading on Medium »",
       "tags": [
         "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Coinbase: Senior Engineering Manager, AI Foundations",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-senior-engineering-manager-ai-foundations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-13T18:33:50+00:00",
+      "summary": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agent...",
+      "tags": [
+        "Career",
+        "AI Strategy",
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Coinbase: Senior Engineering Manager",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-senior-engineering-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-13T18:33:44+00:00",
+      "summary": "Headquarters: Remote - India Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI age...",
+      "tags": [
+        "Career",
+        "AI Strategy",
+        "AI Tools"
       ],
       "is_fallback": true
     },
@@ -1420,6 +1574,19 @@
       "tags": [
         "AI Strategy",
         "Career"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Jason AI 2.0",
+      "url": "https://www.producthunt.com/products/reply-io",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-03T09:41:19+00:00",
+      "summary": "A GTM team of nine specialists inside your AI agent Discussion | Link",
+      "tags": [
+        "AI Strategy",
+        "AI Tools"
       ],
       "is_fallback": true
     },
@@ -5425,6 +5592,18 @@
       "type": "article",
       "date": "2026-11-03T02:17:23+00:00",
       "summary": "Systems thinking is mostly used to understand problems, rarely to change them. Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Knowmad",
+      "url": "https://www.producthunt.com/products/knowmad",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-11-02T22:22:06+00:00",
+      "summary": "A wiki written just for you, and a podcast about any topic Discussion | Link",
       "tags": [
         "Product Strategy"
       ],
@@ -11760,187 +11939,6 @@
       "summary": "AI applications win where they reshape workflows, own context, reduce effort, and turn model capability into trusted outcomes. Continue reading on Medium »",
       "tags": [
         "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "GBrain",
-      "url": "https://www.producthunt.com/products/gbrain",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-15T21:15:03+00:00",
-      "summary": "Plug your own memory, tools, and skills into any AI Discussion | Link",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Gemini 3.8 & 3.8 Live Extended Thinking",
-      "url": "https://www.producthunt.com/products/gemini-3-8-3-8-live-extended-thinking",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-15T18:28:06+00:00",
-      "summary": "Our most advanced Gemini Audio models yet Discussion | Link",
-      "tags": [
-        "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Delivery Isn’t Free - All Things Product Podcast with Teresa Torres & Petra Wille",
-      "url": "https://www.producttalk.org/delivery-isnt-free-all-things-product-podcast-with-teresa-torres-petra-wille/",
-      "source": "Product Talk",
-      "type": "article",
-      "date": "2026-09-15T13:00:58+00:00",
-      "summary": "Listen to this episode on: Spotify | Apple Podcasts Everyone's saying it: \"Now that AI makes delivery free…\" But is it? In this episode of All Things Product, Petra Wille and Teresa Torres pull apart one of the most repeated claims in product right now. They",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "60+ new creative growth ideas",
-      "url": "https://www.lennysnewsletter.com/p/60-creative-growth-ideas",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-09-15T12:45:28+00:00",
-      "summary": "How to stand out when everyone is running the same playbook",
-      "tags": [
-        "Growth"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Building one product development lifecycle  across three continents",
-      "url": "https://www.productledalliance.com/building-one-product-development-lifecycle-across-three-continents/",
-      "source": "Product-Led Alliance",
-      "type": "event",
-      "date": "2026-09-15T12:00:45+00:00",
-      "summary": "What it takes to standardize product development without sacrificing team autonomy.",
-      "tags": [
-        "Product Culture"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "The North Star Metric Was Never the Business",
-      "url": "https://www.productcoalition.com/p/the-north-star-metric-was-never-the",
-      "source": "Product Coalition",
-      "type": "article",
-      "date": "2026-09-15T11:28:34+00:00",
-      "summary": "From 2015 to today, the archive shows one number moving from KPI to rule to warning",
-      "tags": [
-        "Metrics"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "OpenAI Ads, Amazon Ads in ChatGPT, Walmart to Accept Apple Pay",
-      "url": "https://stratechery.com/2026/openai-ads-amazon-ads-in-chatgpt-walmart-to-accept-apple-pay/",
-      "source": "Stratechery",
-      "type": "trend",
-      "date": "2026-09-15T10:00:00+00:00",
-      "summary": "ChatGPT ads are working, and solve Amazon's biggest problem with chatbots. Then, Walmart finally gives in to Apple Pay, because fighting the status quo is hard.",
-      "tags": [
-        "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "The Age of Body Futurism | Ruby Justice Thelot",
-      "url": "https://a16z.simplecast.com/episodes/the-age-of-body-futurism-ruby-justice-thelot-ZnUXyeWf",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-15T10:00:00+00:00",
-      "summary": "Elena Burger sits down with academic and cyber ethnographer Ruby Justice Thelot to explore the increasingly blurry line between internet culture and the real world, and how to tell the difference between a trend that’s actually changing behavior and one that simply feels enormous...",
-      "tags": [
-        "Product Culture"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "🔮 What would Adam Smith make of AI?",
-      "url": "https://www.exponentialview.co/p/adam-smith-ai",
-      "source": "Exponential View",
-      "type": "trend",
-      "date": "2026-09-15T09:48:43+00:00",
-      "summary": "A Smithian inquiry amidst the chaos",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Customer Health Score: Formula, Examples, and 8 Best Practices",
-      "url": "https://blog.venturemagazine.net/customer-health-score-formula-examples-and-8-best-practices-8dd357ce6bec?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-15T09:29:00+00:00",
-      "summary": "Originally published on Pro Content Studio (procontentstudio.net). Continue reading on Venture »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Expansion Revenue in SaaS: 8 Proven Ways to Grow Faster",
-      "url": "https://blog.startupstash.com/expansion-revenue-in-saas-8-proven-ways-to-grow-faster-691b3572d24d?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-15T09:23:12+00:00",
-      "summary": "Originally published on Pro Content Studio (procontentstudio.net). Continue reading on Startup Stash »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "From AI Assistants to an AI-Native Product Operating System",
-      "url": "https://medium.com/@johndineshgk4u/from-ai-assistants-to-an-ai-native-product-operating-system-9101783a4be1?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-15T05:41:09+00:00",
-      "summary": "Why the next evolution of product management isn’t more AI tools — it’s connecting evidence, decisions, execution, outcomes, and… Continue reading on Medium »",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Casper didn’t win on price or on the mattress",
-      "url": "https://medium.com/@aryan1999varma/casper-didnt-win-on-price-or-on-the-mattress-563b52b93531?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-15T03:54:12+00:00",
-      "summary": "Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "PeekPaste",
-      "url": "https://www.producthunt.com/products/lucidbit",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-15T00:44:31+00:00",
-      "summary": "Your clipboard, within reach Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Convo",
-      "url": "https://www.producthunt.com/products/convo-7",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-14T23:29:05+00:00",
-      "summary": "The AI copilot for people who sell Discussion | Link",
-      "tags": [
-        "AI Strategy",
-        "AI Tools"
       ],
       "is_fallback": true
     }
