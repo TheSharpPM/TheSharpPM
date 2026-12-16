@@ -1,7 +1,131 @@
 {
-  "updated": "2026-12-16T00:55:00.190051+00:00",
-  "total": 960,
+  "updated": "2026-12-16T15:47:22.994439+00:00",
+  "total": 957,
   "items": [
+    {
+      "title": "Before You Build App #26, Ask What Has to Survive the Switch",
+      "url": "https://medium.com/@klyra095/before-you-build-app-26-ask-what-has-to-survive-the-switch-5bee2ae14cd9?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-16T15:31:01+00:00",
+      "summary": "Imagine you’ve spent the weekend building a Facebook scheduler. Your first prospect sends you a photo of a house, a caption and the names… Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "MVP Building Roadmap for Fintech Startups",
+      "url": "https://medium.com/@ishika2178/mvp-building-roadmap-for-fintech-startups-3ace66d205ee?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-16T15:26:25+00:00",
+      "summary": "How do you build a financial product when the slightest calculation bug or regulatory misstep could freeze your operations? Continue reading on Medium »",
+      "tags": [
+        "Compliance",
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Discussion Guide: Product Discovery Can Start from a Solution, a Need, or an Outcome",
+      "url": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
+      "source": "Product Talk",
+      "type": "article",
+      "date": "2026-12-16T14:05:00+00:00",
+      "summary": "Reading an article is the easy part. The hard part is figuring out what it means for your team, your product and your week. That's why I created a discussion guide for Product Discovery Can Start from a Solution, a Need, or an Outcome (Here's How)",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Product Discovery Can Start from a Solution, a Need, or an Outcome (Here's How)",
+      "url": "https://www.producttalk.org/where-discovery-starts/",
+      "source": "Product Talk",
+      "type": "article",
+      "date": "2026-12-16T14:00:00+00:00",
+      "summary": "When it comes to the discovery habits , something is better than nothing. But I still meet teams who feel stuck. They don't know where to start. They are often told what to build by stakeholders and leaders. They don't feel empowered . And they feel like they",
+      "tags": [
+        "Stakeholders"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "🚨 The cyber siren",
+      "url": "https://www.exponentialview.co/p/the-cyber-siren",
+      "source": "Exponential View",
+      "type": "trend",
+      "date": "2026-12-16T13:20:01+00:00",
+      "summary": "Day 2 after a major intrusion worries me",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Your AI Roadmap Is a Depreciation Schedule With Sprint Names",
+      "url": "https://orbytlabs.medium.com/your-ai-roadmap-is-a-depreciation-schedule-with-sprint-names-bf559359d8fc?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-16T13:01:22+00:00",
+      "summary": "Summarization was a product in 2023. A feature in 2024. A checkbox in 2025. Continue reading on Medium »",
+      "tags": [
+        "AI Strategy",
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Las limitaciones de tu competencia no son tu ventaja competitiva",
+      "url": "https://fmiguezo.medium.com/las-limitaciones-de-tu-competencia-no-son-tu-ventaja-competitiva-80a32acad576?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-16T12:32:33+00:00",
+      "summary": "Por qué las startups confunden brechas funcionales temporales con ventajas competitivas sostenibles en la era de la inteligencia… Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Skydive, The Transition Period, Claude Widgets",
+      "url": "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/",
+      "source": "Stratechery",
+      "type": "trend",
+      "date": "2026-12-16T11:00:00+00:00",
+      "summary": "Skydive is impressive, but less important than it seems; Claude Widgets is more impressive strategically, and an embarrassment for Apple.",
+      "tags": [
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "The Big Ideas Shaping 2027",
+      "url": "https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-12-16T11:00:00+00:00",
+      "summary": "What happens as AI moves beyond the screen and starts learning from the physical world? In our annual Big Ideas episode, 11 a16z investors share what they’re watching in 2027, from AI-powered hardware engineering and continuously learning software to biocomputing, medical robotic...",
+      "tags": [
+        "AI Strategy",
+        "Hardware Differentiation",
+        "Security"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Willow Notetaker",
+      "url": "https://www.producthunt.com/products/willow-voice",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-16T03:12:05+00:00",
+      "summary": "Take meeting notes without inviting a bot Discussion | Link",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "A guided prototype is a better spec",
       "url": "https://medium.com/@lisachinmollica/a-guided-prototype-is-a-better-spec-136b15c60ea2?source=rss------product_management-5",
@@ -1581,6 +1705,18 @@
       "type": "event",
       "date": "2026-12-04T15:00:00+00:00",
       "summary": "The research is clear, and so is the fix.",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "SparrowCRM",
+      "url": "https://www.producthunt.com/products/sparrowcrm",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-04T13:04:37+00:00",
+      "summary": "Unified context AI CRM to research, reach & retain customers Discussion | Link",
       "tags": [
         "AI Strategy"
       ],
@@ -11815,180 +11951,6 @@
       "summary": "Find how your e-commerce business could earn more Discussion | Link",
       "tags": [
         "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Databench by Alkera",
-      "url": "https://www.producthunt.com/products/alkera",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-17T14:08:31+00:00",
-      "summary": "Open-source collaborative agentic workspace for data teams Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Creating Aha! Builder: Concept to Code, No Engineers Required",
-      "url": "https://www.producttalk.org/creating-aha-builder-concept-to-code-no-engineers-required/",
-      "source": "Product Talk",
-      "type": "article",
-      "date": "2026-09-17T13:00:52+00:00",
-      "summary": "Listen to this episode on: Spotify | Apple Podcasts What does it take to build an AI app builder specifically for product managers—not engineers—inside an already crowded market? In this episode of Just Now Possible, Teresa Torres talks with Brian De Haaff (CEO and Co-Founder), C...",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "🧠 I do not want your brains to rot",
-      "url": "https://www.exponentialview.co/p/i-do-not-want-your-brains-to-rot",
-      "source": "Exponential View",
-      "type": "trend",
-      "date": "2026-09-17T11:00:57+00:00",
-      "summary": "An email I sent to the team",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Product email impact report 2026",
-      "url": "https://www.productledalliance.com/product-email-impact-report/",
-      "source": "Product-Led Alliance",
-      "type": "event",
-      "date": "2026-09-17T11:00:07+00:00",
-      "summary": "Your product runs on email - does it work? Get sending data from 400B+ emails, deliverability benchmarks, and an EU requirement most EMEA teams haven't clocked yet.",
-      "tags": [
-        "Product Culture"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "An Interview with Joanna Stern About the iPhone Duo and AI for Normal People",
-      "url": "https://stratechery.com/2026/an-interview-with-joanna-stern-about-the-iphone-duo-and-ai-for-normal-people/",
-      "source": "Stratechery",
-      "type": "trend",
-      "date": "2026-09-17T10:00:00+00:00",
-      "summary": "An Interview with Joanna Stern About the iPhone Duo and AI for Normal People",
-      "tags": [
-        "AI Strategy",
-        "Career"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "The Next Frontier of AI Video Is Control",
-      "url": "https://a16z.simplecast.com/episodes/the-next-frontier-of-ai-video-is-control-RmfmPBwf",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-17T10:00:00+00:00",
-      "summary": "a16z General Partner Jennifer Li sits down with fal co-founder Gorkem Yurtseven and Head of Engineering Batuhan Taskaya to discuss what changes when generative video becomes fast enough to run in real time. They unpack the technical work behind H3 Max, fal’s post-trained version",
-      "tags": [
-        "AI Strategy",
-        "Hardware Differentiation"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Nobody Wanted the Software. It Worked Perfectly.",
-      "url": "https://medium.com/@cldeal/nobody-wanted-the-software-it-worked-perfectly-11571f81cfa1?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-17T09:15:36+00:00",
-      "summary": "What I Learned When I Inherited a Flagship Application Almost No One Used Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "I Stopped Checking Our Competitor’s Changelog Every Morning. Here’s What I Was Actually Avoiding.",
-      "url": "https://medium.com/@marcus-veld/i-stopped-checking-our-competitors-changelog-every-morning-here-s-what-i-was-actually-avoiding-7b51af9b6454?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-17T09:09:15+00:00",
-      "summary": "It was the first tab I opened, before email, before Slack, every single morning for over a year. I told myself it was diligence. It was… Continue reading on Medium »",
-      "tags": [
-        "Competitive Analysis"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Why Default Settings Dictate the Success of Your Product",
-      "url": "https://medium.com/@Aryan-Ahmed/why-default-settings-dictate-the-success-of-your-product-84a57cda09e7?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-17T07:55:00+00:00",
-      "summary": "They aren’t just suggestions. They are the silent architects of user behavior, trust, and long-term adoption. Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Typeform: AI Product Operations Lead",
-      "url": "https://weworkremotely.com/remote-jobs/typeform-ai-product-operations-lead",
-      "source": "We Work Remotely",
-      "type": "job",
-      "date": "2026-09-17T07:30:57+00:00",
-      "summary": "Headquarters: Germany (Remote) ; Ireland (Remote); Netherlands (Remote) ; Portugal (Remote) ; Spain (Remote) ; United Kingdom (Remote) Who we are Typeform is a refreshingly different form builder. We help over 150,000 businesses collect the data they need with forms, surveys, and...",
-      "tags": [
-        "Career",
-        "AI Strategy",
-        "Prioritization"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "ZoomInfo Technologies LLC: Director, Software Engineering",
-      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-director-software-engineering",
-      "source": "We Work Remotely",
-      "type": "job",
-      "date": "2026-09-17T07:30:57+00:00",
-      "summary": "Headquarters: Remote ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that amplify your impact and a culture",
-      "tags": [
-        "Career",
-        "Compliance",
-        "Privacy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "cubicles.lol",
-      "url": "https://www.producthunt.com/products/cubicles-lol",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-17T04:26:44+00:00",
-      "summary": "A metaverse for builders, side projects, and bad driving Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Anyone Can Build Fast: Speed Is No Longer Your Advantage. Value Realization Is. Here Is Why",
-      "url": "https://uxmag.medium.com/anyone-can-build-fast-speed-is-no-longer-your-advantage-value-realization-is-here-is-why-32d66b360954?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-17T04:02:01+00:00",
-      "summary": "Speed used to be the edge. Now everyone can build fast. So, why do so few products actually get used? The answer isn’t better tools. It’s… Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Pitchfire for Startups",
-      "url": "https://www.producthunt.com/products/pitchfire-for-startups",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-17T02:48:27+00:00",
-      "summary": "Reach investors that are aligned with you Discussion | Link",
-      "tags": [
-        "Product Strategy"
       ],
       "is_fallback": true
     }
