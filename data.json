@@ -1,7 +1,132 @@
 {
-  "updated": "2026-12-14T21:56:22.679609+00:00",
-  "total": 956,
+  "updated": "2026-12-16T00:55:00.190051+00:00",
+  "total": 960,
   "items": [
+    {
+      "title": "A guided prototype is a better spec",
+      "url": "https://medium.com/@lisachinmollica/a-guided-prototype-is-a-better-spec-136b15c60ea2?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-16T00:43:48+00:00",
+      "summary": "A page of decisions with a mock beside each one is the usual way to share a flow. It does not work well. People read it, agree, and then… Continue reading on Medium »",
+      "tags": [
+        "Product Design"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "I want your feedback",
+      "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
+      "source": "Lenny's Newsletter",
+      "type": "article",
+      "date": "2026-12-15T20:02:30+00:00",
+      "summary": "Take the 2026 readers’ survey—fabulous prizes await!",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "2026 Retro: AI Experiments - All Things Product Podcast with Teresa Torres & Petra Wille",
+      "url": "https://www.producttalk.org/2026-retro-ai-experiments-all-things-product-podcast-with-teresa-torres-petra-wille/",
+      "source": "Product Talk",
+      "type": "article",
+      "date": "2026-12-15T14:00:00+00:00",
+      "summary": "Listen to this episode on: Spotify | Apple Podcasts Teresa Torres asked her readers what they're most excited to learn in 2027. Every single answer, without exception, was AI. So for the final episode of the year, she and Petra open up their own lab notebooks. In this year-",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+      "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+      "source": "Lenny's Newsletter",
+      "type": "article",
+      "date": "2026-12-15T13:31:52+00:00",
+      "summary": "Listen now | How Google went from “cooked” to releasing the model of the year with Neon",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "CrossFit: Director, Product & Design",
+      "url": "https://weworkremotely.com/remote-jobs/crossfit-director-product-design?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-15T13:20:13+00:00",
+      "summary": "Headquarters: Remote CrossFit is looking to hire a Director, Product & Design to lead digital product strategy, design, and execution across our Affiliate, Sport, and Education lines of business. In this role, you will lead a team of Product Managers and Product Designers while m...",
+      "tags": [
+        "Career",
+        "Metrics",
+        "Product Design"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "7 things developers  wish product managers knew",
+      "url": "https://www.productledalliance.com/7-things-developers-wish-product-managers-knew/",
+      "source": "Product-Led Alliance",
+      "type": "event",
+      "date": "2026-12-15T12:00:00+00:00",
+      "summary": "Great products come from product managers and developers working as one team.",
+      "tags": [
+        "Product Culture"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "The Lakers RSN Deal, The MLB Lockout",
+      "url": "https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout/",
+      "source": "Stratechery",
+      "type": "trend",
+      "date": "2026-12-15T11:00:00+00:00",
+      "summary": "The Lakers might lose their RSN deal; the reasons explain another big sports story: the MLB lockout. Free distribution changes everything.",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "AI Needs a New Capital Playbook | Alan Waxman",
+      "url": "https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-12-15T11:00:00+00:00",
+      "summary": "Sixth Street co-founder and CEO Alan Waxman joins a16z General Partner David Haber to discuss why the capital intensity of AI is forcing Silicon Valley to rethink a playbook built for businesses where the marginal cost of adding a customer was close to zero. Alan explains how bot...",
+      "tags": [
+        "Hardware Differentiation",
+        "AI Strategy",
+        "Competitive Analysis"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Wait, KARMA Really?",
+      "url": "https://medium.com/@akinleyegbemisola1/wait-karma-really-54c3f15fa526?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-15T09:03:07+00:00",
+      "summary": "Never thought seeing KARMA would make me this excited. Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Canva’s AI Usage Tripled. Then Cost Became a Design Problem",
+      "url": "https://medium.com/@deborahprecious48/canvas-ai-usage-tripled-then-cost-became-a-design-problem-55842e96474a?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-15T07:06:09+00:00",
+      "summary": "Canva’s AI usage tripled, and the bill forced a rebuild. Why the cost of every AI call is now a design decision, and where designers can… Continue reading on Medium »",
+      "tags": [
+        "AI Strategy",
+        "Product Design"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "Stop answering me. Show me where I am.",
       "url": "https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9?source=rss------product_management-5",
@@ -87,6 +212,18 @@
         "AI Strategy",
         "Career",
         "Growth"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "RSCode",
+      "url": "https://www.producthunt.com/products/rscode",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-14T12:17:02+00:00",
+      "summary": "VS Code rebuilt as a native app in Rust on GPUI Discussion | Link",
+      "tags": [
+        "Product Strategy"
       ],
       "is_fallback": true
     },
@@ -203,6 +340,18 @@
         "Career",
         "AI Strategy",
         "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "ProxyRouter",
+      "url": "https://www.producthunt.com/products/proxyrouter",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-13T15:25:53+00:00",
+      "summary": "Give every Mac app its own proxy with no domain list, no TUN Discussion | Link",
+      "tags": [
+        "Product Strategy"
       ],
       "is_fallback": true
     },
@@ -11840,105 +11989,6 @@
       "summary": "Reach investors that are aligned with you Discussion | Link",
       "tags": [
         "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Higgsfield API",
-      "url": "https://www.producthunt.com/products/higgsfield",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-16T23:58:11+00:00",
-      "summary": "One async API for 50+ generative media models Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "4 New Evals and 16 Experiment Variants to Fix 1 Customer Complaint",
-      "url": "https://www.producttalk.org/4-new-evals-and-16-experiment-variants/",
-      "source": "Product Talk",
-      "type": "article",
-      "date": "2026-09-16T13:00:36+00:00",
-      "summary": "\"That is a lot of first layer opportunities there. I wish I could click on this card and be like, 'Clean this up.'\" This was a Vistaly customer reviewing her first AI-generated opportunity solution tree . Up until this point, the feedback was extremely positive. But",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Muse review: The personal AI agent that gets consumer UX right",
-      "url": "https://www.lennysnewsletter.com/p/muse-review-the-personal-ai-agent",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-09-16T12:02:14+00:00",
-      "summary": "Watch now (38 mins) | 🎙️ I gave Meta’s Muse my calendar, my email, and my kids’ chaotic schedule, and it produced a one-shot family PDF more beautiful than anything I’ve ever made with Claude or Codex",
-      "tags": [
-        "AI Tools",
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Salesforce AI Force, Agents as UI, The Race to Headless",
-      "url": "https://stratechery.com/2026/salesforce-ai-force-agents-as-ui-the-race-to-headless/",
-      "source": "Stratechery",
-      "type": "trend",
-      "date": "2026-09-16T10:18:04+00:00",
-      "summary": "Salesforce is abandoning UI as a moat, which is a very smart move because it's disappearing for everyone.",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "The AI-Native CRM",
-      "url": "https://a16z.simplecast.com/episodes/the-ai-native-crm-PM_eRvpt",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-16T10:00:00+00:00",
-      "summary": "a16z’s Alex Rampell and Joe Schmidt sit down with Lightfield co-founder and CEO Keith Peiris to discuss what it takes to rethink the CRM for an AI-native world, and the unusual pivot that got him there. Keith previously built Tome to 25 million users, but eventually walked away f...",
-      "tags": [
-        "AI Strategy",
-        "Communication",
-        "Pricing"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Fixing the Monsoon Marketplace Collapse: A Product Case Study on Uber & Rapido in India",
-      "url": "https://medium.com/@anshi230904/fixing-the-monsoon-marketplace-collapse-a-product-case-study-on-uber-rapido-in-india-482bf1593467?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-16T08:36:41+00:00",
-      "summary": "How a rain-soaked evening in Gurugram taught me more about two-sided marketplaces than any textbook could. Continue reading on Medium »",
-      "tags": [
-        "Platform Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Connecting Product Outcomes to Business Strategy",
-      "url": "https://romanpichler.medium.com/connecting-product-outcomes-to-business-strategy-c77568171f53?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-16T07:36:31+00:00",
-      "summary": "In theory, every product should create real value for a group of people and the business. But in practice, that’s not always the case… Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Where Is the Real Opportunity in AI Applications? Product Insights from 50 Top Podcast Conversations",
-      "url": "https://medium.com/@huanzidage/where-is-the-real-opportunity-in-ai-applications-product-insights-from-50-top-podcast-conversations-ba88091f70f4?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-16T07:26:56+00:00",
-      "summary": "AI applications win where they reshape workflows, own context, reduce effort, and turn model capability into trusted outcomes. Continue reading on Medium »",
-      "tags": [
-        "AI Strategy"
       ],
       "is_fallback": true
     }
