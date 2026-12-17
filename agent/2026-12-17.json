@@ -1,0 +1,46 @@
+{
+  "edition": "2026-12-17",
+  "headline_theme": "When Experiments Exhaust, Pull Back",
+  "target_audience": "Staff PM",
+  "hook_source": "Ben Evans",
+  "editorial": "Benedict Evans warned that Facebook’s relentless metric chase turned product teams into data‑driven copycats, blind to the creative work that actually moves users. The same tunnel‑vision infects today’s testing‑first culture, where the rush to launch A/B experiments eclipses the harder work of framing the right problem. When every hypothesis is reduced to a click‑through rate, teams lose sight of the deeper user pains they set out to solve.\n\nMind the Product’s rundown of ten reasons A/B testing can be the wrong move drives the point home: you waste weeks on marginal lifts, you lock in assumptions before you’ve validated them, and you invite decision fatigue that kills execution. The Medium piece on decision fatigue quantifies the cost – 68 % of users abandon tasks when faced with too many choices – a symptom that mirrors our own teams’ overload when we pile experiment after experiment without clear intent. The HBR article argues for a disciplined pre‑experiment checklist, but treating that checklist as a license to run more tests only deepens the treadmill. Real insight comes from stepping back, defining a single, high‑impact hypothesis, and measuring against a metric that matters beyond vanity clicks.\n\nStaff PMs, you sit at the intersection of strategy and delivery. Before you green‑light the next test, force a problem‑definition sprint: map the hypothesis to a real user pain, set a success metric that matters beyond clicks, and get explicit buy‑in from design and engineering on the experiment’s scope. Then, schedule a post‑mortem that asks not just “did we move the needle?” but “did we learn anything worth building?”. By treating experiments as validation tools, not the end goal, you protect your roadmap from the tyranny of endless testing and keep the team focused on outcomes that truly move the needle.",
+  "key_takeaways": [
+    "Metrics without purpose become a treadmill that stalls innovation.",
+    "Premature A/B tests waste resources and amplify decision fatigue.",
+    "A disciplined problem‑definition step restores focus and ensures experiments answer meaningful questions."
+  ],
+  "must_reads": [
+    {
+      "source": "Ben Evans",
+      "title": "Facebook and Snapchat: metrics versus creation",
+      "url": "https://www.ben-evans.com/benedictevans/2017/2/17/surfing-users-facebook-and-snap",
+      "why": "Evans nails the paradox: metrics can become a cage, encouraging teams to chase vanity numbers while ignoring the creative work that truly differentiates a product."
+    },
+    {
+      "source": "Mind the Product",
+      "title": "10 reasons why A/B testing might be the wrong move",
+      "url": "https://www.mindtheproduct.com/10-reasons-why-a-b-testing-might-be-the-wrong-move",
+      "why": "The article dismantles the myth that every decision should be tested, showing how premature experiments dilute focus and amplify decision fatigue."
+    },
+    {
+      "source": "Medium",
+      "title": "68 % of users abandon tasks due to decision fatigue – here’s how to fix it",
+      "url": "https://medium.com/@claus.nisslmueller/68-of-users-abandon-tasks-due-to-decision-fatigue-heres-how-to-fix-it-ac3b5dcc2ed8",
+      "why": "It quantifies the hidden cost of overload, reminding PMs that every extra fork in the user journey is a potential drop‑off point."
+    }
+  ],
+  "contrarian": {
+    "note": "The HBR guide insists that disciplined pre‑experiment preparation is essential, pushing back against the idea that we should scale back testing in favor of intuition.",
+    "source": "Harvard Business Review",
+    "title": "8 Things to Do Before You Run a Business Experiment",
+    "url": "https://hbr.org/2019/02/8-things-to-do-before-you-run-a-business-experiment"
+  },
+  "also_worth": [],
+  "pm_homework": [
+    "Run a one‑hour problem‑definition sprint before your next experiment.",
+    "Define a success metric that ties directly to a user pain, not just a click rate.",
+    "Schedule a post‑experiment review that evaluates learning, not just lift."
+  ],
+  "generated_at": "2026-12-17T17:30:49.071530+00:00",
+  "model_used": "openai/gpt-oss-120b"
+}
