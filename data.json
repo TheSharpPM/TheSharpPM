@@ -1,7 +1,83 @@
 {
-  "updated": "2026-12-16T15:47:22.994439+00:00",
+  "updated": "2026-12-17T11:25:10.541619+00:00",
   "total": 957,
   "items": [
+    {
+      "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+      "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+      "source": "Stratechery",
+      "type": "trend",
+      "date": "2026-12-17T11:00:00+00:00",
+      "summary": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
+      "tags": [
+        "AI Strategy",
+        "Career"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Top EV Charging Management Software Development Companies in India to Consider in 2027",
+      "url": "https://medium.com/@alexmercer.techo/top-ev-charging-management-software-development-companies-in-india-to-consider-in-2027-1dcf261954ca?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-17T10:56:08+00:00",
+      "summary": "A charger on a wall is only as useful as the software behind it. That software decides whether a driver can find the station, start a… Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "A risk nobody owns will ship with your product",
+      "url": "https://medium.com/@keviniancampbell/a-risk-nobody-owns-will-ship-with-your-product-d7aa785f7ecd?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-17T10:02:45+00:00",
+      "summary": "Careless People, Sarah Wynn-Williams’s memoir of seven years at Facebook, is a casebook for anyone who launches technology Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Everyone Says Taste Is the Moat. Write Yours Down.",
+      "url": "https://blog.cubed.run/everyone-says-taste-is-the-moat-write-yours-down-5a64832c3ea0?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-17T08:45:09+00:00",
+      "summary": "Product leaders keep naming taste and judgment as the edge. For designers, the strategic move is turning that judgment into words a team… Continue reading on Cubed »",
+      "tags": [
+        "Leadership",
+        "Product Design"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "How AI Agents Are Changing the Product Development Lifecycle",
+      "url": "https://medium.com/space-ux-design/how-ai-agents-are-changing-the-product-development-lifecycle-f5ce30ed22ae?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-17T07:31:01+00:00",
+      "summary": "From individual AI tools to connected, intelligent workflows that are transforming how businesses research, build, launch, and grow… Continue reading on Space UX Design »",
+      "tags": [
+        "AI Strategy",
+        "AI Tools",
+        "Product Design"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Hermes Mobile",
+      "url": "https://www.producthunt.com/products/hermes-4",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-17T02:43:15+00:00",
+      "summary": "The official Hermes Agent app for iOS and Android Discussion | Link",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "Before You Build App #26, Ask What Has to Survive the Switch",
       "url": "https://medium.com/@klyra095/before-you-build-app-26-ask-what-has-to-survive-the-switch-5bee2ae14cd9?source=rss------product_management-5",
@@ -147,6 +223,19 @@
       "summary": "Take the 2026 readers’ survey—fabulous prizes await!",
       "tags": [
         "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Ateve",
+      "url": "https://www.producthunt.com/products/ateve",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-15T14:12:03+00:00",
+      "summary": "Search built for AI Agents for a fraction of the cost of Exa Discussion | Link",
+      "tags": [
+        "AI Strategy",
+        "AI Tools"
       ],
       "is_fallback": true
     },
@@ -11865,92 +11954,6 @@
       "tags": [
         "AI Strategy",
         "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "AI Is Making Good Ideas Cheap",
-      "url": "https://medium.com/@chemalielias/ai-is-making-good-ideas-cheap-1b9a8015d630?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-18T08:47:23+00:00",
-      "summary": "And the more I think about it, the more I believe we’re focusing on the wrong part of that statement. Continue reading on Medium »",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "CPG Consultants in Texas, USA: What Growing Consumer Brands Should Know",
-      "url": "https://medium.com/@augustvega/cpg-consultants-in-texas-usa-what-growing-consumer-brands-should-know-f40fee47a35b?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-18T07:34:54+00:00",
-      "summary": "Growing a consumer product brand requires more than a great product. CPG Consultants in Texas, USA, can provide strategic guidance across… Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Collibra: CPS Engagement Manager",
-      "url": "https://weworkremotely.com/remote-jobs/collibra-cps-engagement-manager",
-      "source": "We Work Remotely",
-      "type": "job",
-      "date": "2026-09-18T07:30:47+00:00",
-      "summary": "Headquarters: Remote, USA Joining Collibra’s CPS Engagement team At Collibra Public Sector (CPS), our Professional Services team relies on Federal Engagement Managers to oversee the delivery of customer expectations for the services we sell, working directly with customer key pro...",
-      "tags": [
-        "Stakeholders",
-        "Career",
-        "Compliance"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "White-Label vs SaaS: Why Owning Your Source Code Matters",
-      "url": "https://myoyelabs.medium.com/white-label-vs-saas-why-owning-your-source-code-matters-868e93e5f185?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-18T03:30:25+00:00",
-      "summary": "On July 15, 2026, TV Time shut down. Not a struggling startup a popular, active community app with a real userbase, tracking shows and… Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "The Price of a Slow Yes",
-      "url": "https://www.productcoalition.com/p/the-price-of-a-slow-yes",
-      "source": "Product Coalition",
-      "type": "article",
-      "date": "2026-09-17T21:20:36+00:00",
-      "summary": "Every approval chain has a weekly rate, and I have rarely seen a team work out theirs",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "VoiceChanger.Live",
-      "url": "https://www.producthunt.com/products/voicechanger-live",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-17T17:42:35+00:00",
-      "summary": "Sound like anime girl in realtime on your next call Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Veltrix AI for E-commerce",
-      "url": "https://www.producthunt.com/products/veltrix-ai",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-17T15:49:25+00:00",
-      "summary": "Find how your e-commerce business could earn more Discussion | Link",
-      "tags": [
-        "AI Strategy"
       ],
       "is_fallback": true
     }
