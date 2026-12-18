@@ -1,7 +1,105 @@
 {
-  "updated": "2026-12-17T11:25:10.541619+00:00",
-  "total": 957,
+  "updated": "2026-12-18T10:57:44.316881+00:00",
+  "total": 953,
   "items": [
+    {
+      "title": "Biais cognitifs et rétention : quand l’optimisation court-terme tue la valeur produit",
+      "url": "https://medium.com/@dezeeuw.lisa/biais-cognitifs-et-r%C3%A9tention-quand-loptimisation-court-terme-tue-la-valeur-produit-dcec1bc2f74e?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-18T10:28:42+00:00",
+      "summary": "En tant que Product Manager, comprendre comment nos utilisateurs raisonnent est l’un de nos meilleurs leviers. À la lecture de travaux… Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Technical Due Diligence vs Product Due Diligence: What’s the Difference?",
+      "url": "https://medium.com/@ryan_80241/technical-due-diligence-vs-product-due-diligence-whats-the-difference-0b49df7642cc?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-18T09:10:55+00:00",
+      "summary": "Technical due diligence tests whether the technology platform can support the deal. Product due diligence tests whether the product… Continue reading on Medium »",
+      "tags": [
+        "Platform Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Your AI Prototype Looks Finished. Say What Is Still Open.",
+      "url": "https://blog.cubed.run/your-ai-prototype-looks-finished-say-what-is-still-open-9a1be3c3d7e8?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-18T06:59:11+00:00",
+      "summary": "AI can turn a rough idea into a polished prototype in an afternoon. Strategic designers can keep teams questioning the decisions behind a… Continue reading on Cubed »",
+      "tags": [
+        "Product Design",
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Revolte 2.0",
+      "url": "https://www.producthunt.com/products/revolte",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-18T02:10:14+00:00",
+      "summary": "Your always-on software factory. You approve what ships. Discussion | Link",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Snap by Brila",
+      "url": "https://www.producthunt.com/products/snap-by-brila",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-17T19:11:12+00:00",
+      "summary": "Build a website from a single video of your business Discussion | Link",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Why Venture Is Still Undersized | StepStone’s Brian Borton",
+      "url": "https://a16z.simplecast.com/episodes/why-venture-is-still-undersized-stepstones-brian-borton-gdHqqlCZ",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-12-17T16:45:07+00:00",
+      "summary": "Venture capital is getting bigger, but Brian Borton argues the opportunity is expanding even faster. a16z’s Jen Kha and David George sit down with Borton, a partner at StepStone Group focused on venture capital and growth equity, to discuss why dismissing large venture funds simp...",
+      "tags": [
+        "Growth"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "How Calendar Reminders Can Double Your App’s Retention Rate",
+      "url": "https://medium.com/@julianneagu/how-calendar-reminders-can-double-your-apps-retention-rate-5e4199f23223?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-17T15:09:56+00:00",
+      "summary": "Discover how one calendar reminder can double your app’s retention from 4% to 8% and build it with zero backend code. Continue reading on Medium »",
+      "tags": [
+        "Retention"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "What’s working: AI wins from product teams  at Talent-Ray, Tredence, Drooms, and more",
+      "url": "https://www.productledalliance.com/real-ai-wins-from-product-leaders/",
+      "source": "Product-Led Alliance",
+      "type": "event",
+      "date": "2026-12-17T15:00:00+00:00",
+      "summary": "Discover real-world case studies of the AI use cases that made a real impact for product leaders. Including hours saved, doubled active users, and millions in new revenue.",
+      "tags": [
+        "AI Strategy",
+        "Leadership"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
       "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
@@ -11802,155 +11900,6 @@
       "type": "trend",
       "date": "2026-09-19T14:01:14+00:00",
       "summary": "AI agents that resolve IT/HR tickets inside Slack and Teams Discussion | Link",
-      "tags": [
-        "AI Strategy",
-        "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "What Makes a Consumer AI Product Stick? | Josh Elman",
-      "url": "https://a16z.simplecast.com/episodes/what-makes-a-consumer-ai-product-stick-josh-elman-xHQUEG_W",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-19T10:00:00+00:00",
-      "summary": "a16z Partner Josh Elman joins Ollie Forsyth on New Economies to discuss the next wave of consumer AI and what separates a product people try once from one that becomes part of their everyday lives. Josh argues that getting attention has actually become easier, but getting consume...",
-      "tags": [
-        "AI Strategy",
-        "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Answers by Context.dev",
-      "url": "https://www.producthunt.com/products/context-dev",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-19T08:54:55+00:00",
-      "summary": "Give it a research task + the JSON shape you want back. Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Your Product Team Can Show Signs of Company Decay When You Let Them. I Was so Blind.",
-      "url": "https://medium.com/illumination/your-product-team-can-show-signs-of-company-decay-when-you-let-them-i-was-so-blind-cfb2113f59f9?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-19T08:09:34+00:00",
-      "summary": "I blame me Continue reading on ILLUMINATION »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Working for 10 years within 5, and how you can ruin your mental health:",
-      "url": "https://medium.com/@cuteheart/working-for-10-years-within-5-and-how-you-can-ruin-your-mental-health-0c239bade6f9?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-19T06:43:31+00:00",
-      "summary": "Dive in to the latest way to exploit your creative mind and become a slave to the maniacal big company terror Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "🚨 AI doesn’t need a mind to run amok",
-      "url": "https://www.exponentialview.co/p/ai-doesnt-need-a-mind-to-run-amok",
-      "source": "Exponential View",
-      "type": "trend",
-      "date": "2026-09-19T06:34:04+00:00",
-      "summary": "We can see the dangers. But we can also see a practical solution.",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "MOVO AI",
-      "url": "https://www.producthunt.com/products/movo-ai",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-19T05:45:58+00:00",
-      "summary": "The world's first long-form video agent for mobile Discussion | Link",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Databricks CEO on AI Pacing, Cyber Risk, and the Enterprise",
-      "url": "https://a16z.simplecast.com/episodes/databricks-ceo-on-ai-pacing-cyber-risk-and-the-enterprise-QM1oJt1I",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-18T21:37:54+00:00",
-      "summary": "Databricks co-founder and CEO Ali Ghodsi joins a16z General Partners Martin Casado and Sarah Wang for a conversation about AI risk, recursive self-improvement, cybersecurity, and what’s actually holding back enterprise adoption. Ali argues that today’s models are already capable",
-      "tags": [
-        "AI Strategy",
-        "Security"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "minimi 2.0",
-      "url": "https://www.producthunt.com/products/shram",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-18T20:16:52+00:00",
-      "summary": "AI cat that closes your open loops Discussion | Link",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "2026.38: Doomforce",
-      "url": "https://stratechery.com/2026/doomforce/",
-      "source": "Stratechery",
-      "type": "trend",
-      "date": "2026-09-18T17:00:00+00:00",
-      "summary": "The best Stratechery content from the week of September 14, 2026, including the view from anywhere but San Francisco, the limited potential for a pacing deal, and the Salesforce zag.",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "My Browser Tabs Describe My Job Better Than My Job Title",
-      "url": "https://medium.com/@ghcpgs/my-browser-tabs-describe-my-job-better-than-my-job-title-a6ab8589d53d?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-18T16:35:39+00:00",
-      "summary": "How AI, analytics, growth, and distribution expanded my role as a product designer beyond the interface. Continue reading on Medium »",
-      "tags": [
-        "Product Design",
-        "Growth",
-        "Metrics"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Instagram. How Radical Subtraction Built an Empire",
-      "url": "https://medium.com/@Khomichenko/instagram-how-radical-subtraction-built-an-empire-5688a186d264?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-18T15:00:42+00:00",
-      "summary": "The App That Almost Died — Until Its Founders Deleted Almost Everything Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Velozity",
-      "url": "https://www.producthunt.com/products/velozity-2",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-18T14:18:53+00:00",
-      "summary": "The workspace where your team and AI agents work together Discussion | Link",
       "tags": [
         "AI Strategy",
         "AI Tools"
