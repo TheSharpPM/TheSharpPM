@@ -1,7 +1,134 @@
 {
-  "updated": "2026-12-18T10:57:44.316881+00:00",
-  "total": 953,
+  "updated": "2026-12-19T10:29:05.628915+00:00",
+  "total": 955,
   "items": [
+    {
+      "title": "The Invoice Was Due on the 25th.",
+      "url": "https://medium.com/@wxxw1xwwx/the-invoice-was-due-on-the-25th-ebf943ac737e?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-19T09:46:21+00:00",
+      "summary": "It’s the third of the month, a little after eight in the morning. The owner opens the bank app to pay rent and scrolls past last month’s… Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "The Pilot Worked. Then Nobody Owned It.",
+      "url": "https://medium.com/@subhanshu.rathi/the-pilot-worked-then-nobody-owned-it-aa4cc2d6a82e?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-19T09:34:36+00:00",
+      "summary": "The demo was a success. The launch never happened. This is the gap I see again and again in enterprise AI. Continue reading on Medium »",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Hi Rasmus: Senior Product Manager, Integrations",
+      "url": "https://weworkremotely.com/remote-jobs/hi-rasmus-senior-product-manager-integrations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-18T18:20:08+00:00",
+      "summary": "Headquarters: United States - Remote About Hi Rasmus & the Role 🤝 Reports to : Rob Fox, Chief Product Officer 💼 Department : Product 📍 Location : Remote, United States ⏳ Employment : Full-time, Exempt 👥 Direct reports : None 💰 Compensation : Range of $135,000 to $150,000 annually...",
+      "tags": [
+        "Platform Strategy",
+        "Product Strategy",
+        "Career"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "2026.51: Widgets and Workbenches",
+      "url": "https://stratechery.com/2026/widgets-and-workbenches/",
+      "source": "Stratechery",
+      "type": "trend",
+      "date": "2026-12-18T18:00:00+00:00",
+      "summary": "The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents.",
+      "tags": [
+        "AI Strategy",
+        "Hardware Differentiation"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "VetsEZ: Software Product Engineer (Remote Opportunity)",
+      "url": "https://weworkremotely.com/remote-jobs/vetsez-software-product-engineer-remote-opportunity?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-18T17:00:07+00:00",
+      "summary": "Headquarters: Atlanta, GA We are currently looking for a Software Product Enginee r for a 100% remote position on a large federal government project. This role will lead the design and development of complex systems that automate complex workflows, support data-driven decision-ma...",
+      "tags": [
+        "Career",
+        "AI Strategy",
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Shruti Anand, Product Lead at Google,  on the roles that disappear, evolve, and emerge with AI",
+      "url": "https://www.productledalliance.com/ai-reshaping-product-roles-how-to-adapt/",
+      "source": "Product-Led Alliance",
+      "type": "event",
+      "date": "2026-12-18T15:00:00+00:00",
+      "summary": "Here's how to grow into the new one.",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "HeyGen Identity Vault",
+      "url": "https://www.producthunt.com/products/heygen",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-18T14:53:02+00:00",
+      "summary": "Protect your likeness from unauthorized AI avatar creation Discussion | Link",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "A Major Client Wants “Just One Change.” What Does It Mean for Everyone Else?",
+      "url": "https://medium.com/@qtim/a-major-client-wants-just-one-change-what-does-it-mean-for-everyone-else-e3019158f8f9?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-18T14:42:18+00:00",
+      "summary": "The development estimate covers the first release. The commitment also includes future role changes, support requests, and updates to the… Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats",
+      "url": "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/",
+      "source": "Stratechery",
+      "type": "trend",
+      "date": "2026-12-18T11:00:00+00:00",
+      "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+      "tags": [
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "The Capital Behind the AI Buildout | Blue Owl’s Marc Lipschultz",
+      "url": "https://a16z.simplecast.com/episodes/the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz-f4aWKcXO",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-12-18T11:00:00+00:00",
+      "summary": "AI may look like a software revolution, but financing it is becoming an infrastructure problem measured in trillions of dollars. a16z’s David Haber sits down with Blue Owl co-CEO Marc Lipschultz to discuss how private markets evolved from a niche corner of finance into a major so...",
+      "tags": [
+        "AI Strategy",
+        "Growth",
+        "Hardware Differentiation"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "Biais cognitifs et rétention : quand l’optimisation court-terme tue la valeur produit",
       "url": "https://medium.com/@dezeeuw.lisa/biais-cognitifs-et-r%C3%A9tention-quand-loptimisation-court-terme-tue-la-valeur-produit-dcec1bc2f74e?source=rss------product_management-5",
@@ -319,6 +446,18 @@
       "type": "article",
       "date": "2026-12-15T20:02:30+00:00",
       "summary": "Take the 2026 readers’ survey—fabulous prizes await!",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "polystatus.dev",
+      "url": "https://www.producthunt.com/products/polylane",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-15T19:34:56+00:00",
+      "summary": "A free status page for your site in seconds Discussion | Link",
       "tags": [
         "Product Strategy"
       ],
@@ -11792,117 +11931,6 @@
       "summary": "Peter Sellis on designing teams like terrorist organizations, riding your best people hard, and the three oxymorons of a truly great PM",
       "tags": [
         "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Nas, Grandmaster Caz, Steve Stoute & Ben Horowitz on Paying Hip-Hop’s Pioneers Their Due",
-      "url": "https://a16z.simplecast.com/episodes/nas-grandmaster-caz-steve-stoute-ben-horowitz-on-paying-hip-hops-pioneers-their-due-0OiuXVpk",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-20T10:01:39+00:00",
-      "summary": "Ben Horowitz and Erik Torenberg sit down with Nas, Grandmaster Caz, and Steve Stoute for a conversation about the Paid in Full Foundation and its mission to recognize and support the pioneers who built hip-hop. Ben, Nas, and Steve share how the foundation began, why simply giving...",
-      "tags": [
-        "Product Culture"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "SecAIQ Watch",
-      "url": "https://www.producthunt.com/products/secaiq-watch",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-20T09:44:03+00:00",
-      "summary": "What are your AI tools really doing on your machine? Discussion | Link",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Your Product Works at Home. But Will It Work in Another Country?",
-      "url": "https://starworklife.medium.com/your-product-works-at-home-but-will-it-work-in-another-country-bbf666adfc14?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-20T09:05:44+00:00",
-      "summary": "A product can be globally successful without being globally identical. Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "A marketplace agent needs a receipt for every promise",
-      "url": "https://medium.com/@abeliankin/a-marketplace-agent-needs-a-receipt-for-every-promise-7d2d9571e5bf?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-20T08:44:38+00:00",
-      "summary": "A customer can agree to a plan in a chat and still have 3 unanswered questions: who is doing the work, when will it start, and what… Continue reading on Medium »",
-      "tags": [
-        "Platform Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Fulvid",
-      "url": "https://www.producthunt.com/products/fulvid",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-20T04:12:19+00:00",
-      "summary": "A standalone desktop editor for Markdown and MDX Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "🧠 Community Wisdom: Finding your first users before the product exists, debriefing your own interviews, what to optimize for in the early years of your career, and more",
-      "url": "https://www.lennysnewsletter.com/p/community-wisdom-finding-your-first",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-09-19T19:42:24+00:00",
-      "summary": "Community Wisdom 299",
-      "tags": [
-        "Career",
-        "Community"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "To err is human!",
-      "url": "https://www.exponentialview.co/p/to-err-is-human",
-      "source": "Exponential View",
-      "type": "trend",
-      "date": "2026-09-19T14:45:05+00:00",
-      "summary": "Whoops!",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "🔮 AI politics & the future of growth ++ #602",
-      "url": "https://www.exponentialview.co/p/ev-602",
-      "source": "Exponential View",
-      "type": "trend",
-      "date": "2026-09-19T14:22:55+00:00",
-      "summary": "Plus: Fruit fly mines bitcoin, easy energy & AI-generated TV",
-      "tags": [
-        "AI Strategy",
-        "Growth"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Harmony",
-      "url": "https://www.producthunt.com/products/harmony-it",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-19T14:01:14+00:00",
-      "summary": "AI agents that resolve IT/HR tickets inside Slack and Teams Discussion | Link",
-      "tags": [
-        "AI Strategy",
-        "AI Tools"
       ],
       "is_fallback": true
     }
