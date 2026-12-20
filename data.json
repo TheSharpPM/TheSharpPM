@@ -1,7 +1,106 @@
 {
-  "updated": "2026-12-19T10:29:05.628915+00:00",
-  "total": 955,
+  "updated": "2026-12-20T10:34:42.586101+00:00",
+  "total": 959,
   "items": [
+    {
+      "title": "The Boring AI Use Case Beat Every Exciting Pilot",
+      "url": "https://medium.com/@subhanshu.rathi/the-boring-ai-use-case-beat-every-exciting-pilot-e2d999c71aff?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-20T09:32:29+00:00",
+      "summary": "Part 5 of my Forward Deployed field notes: why dull, high-volume work is where enterprise GenAI earns its keep. Continue reading on Medium »",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Why I Default to Static HTML Before Touching a Database",
+      "url": "https://medium.com/@misquith/why-i-default-to-static-html-before-touching-a-database-3c009b05eddb?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-20T09:06:44+00:00",
+      "summary": "Notes from an AI product manager who builds small web tools on nights and weekends Continue reading on Medium »",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "🔮 The 4th era of science; Model 7; tokens as commodities; the first quindecillionaire, the US is shrinking & AI eats homework++",
+      "url": "https://www.exponentialview.co/p/ev-615",
+      "source": "Exponential View",
+      "type": "trend",
+      "date": "2026-12-20T05:05:58+00:00",
+      "summary": "Your Sunday briefing on AI and the exponential age",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Three markets, three different product strategies",
+      "url": "https://medium.com/@ut.designer/three-markets-three-different-product-strategies-51299aec86ba?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-19T21:30:54+00:00",
+      "summary": "Applying Sequoia’s Arc framework to product design Continue reading on Medium »",
+      "tags": [
+        "Product Design"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+      "source": "Lenny's Newsletter",
+      "type": "article",
+      "date": "2026-12-19T16:10:03+00:00",
+      "summary": "Community Wisdom 310",
+      "tags": [
+        "AI Strategy",
+        "Career",
+        "Community"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "🔮 AI in science: oracle or telescope?",
+      "url": "https://www.exponentialview.co/p/fourth-era-science-ai",
+      "source": "Exponential View",
+      "type": "trend",
+      "date": "2026-12-19T11:21:42+00:00",
+      "summary": "Science has become harder and more expensive. AI could change that – and how we understand the world",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Martin Casado: Go Find the Frontier | Dialectic",
+      "url": "https://a16z.simplecast.com/episodes/martin-casado-go-find-the-frontier-dialectic-kUNKUC1g",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-12-19T11:00:00+00:00",
+      "summary": "a16z General Partner Martin Casado joins Jackson Dahl on Dialectic to discuss why AI is changing the relationship between capital and innovation, what venture investors actually contribute, and why he thinks we’re still dramatically underestimating how much remains to be built. M...",
+      "tags": [
+        "AI Strategy",
+        "Career"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Building a High-Turnover BMW F8X Dry Carbon Program Around the MP-Style Aero Line",
+      "url": "https://medium.com/@ccfrp/building-a-high-turnover-bmw-f8x-dry-carbon-program-around-the-mp-style-aero-line-9dd649c5227d?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-19T10:44:32+00:00",
+      "summary": "A practical merchandising, bundling, and inventory blueprint for aftermarket wholesalers, e-commerce sellers, and tuning shops stocking… Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "The Invoice Was Due on the 25th.",
       "url": "https://medium.com/@wxxw1xwwx/the-invoice-was-due-on-the-25th-ebf943ac737e?source=rss------product_management-5",
@@ -615,6 +714,18 @@
       "is_fallback": true
     },
     {
+      "title": "Fish Audio Realtime1-Mini",
+      "url": "https://www.producthunt.com/products/fish-speech",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-14T17:04:11+00:00",
+      "summary": "Open-weight full-duplex voice agent with 77 ms latency Discussion | Link",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
       "title": "State of Product 2027",
       "url": "https://www.productledalliance.com/state-of-product-2027/",
       "source": "Product-Led Alliance",
@@ -712,6 +823,18 @@
       "summary": "Catch up with all sessions from Product Operations Summit London, including insights from Uber, Wise, Sky, Ocado, and more.",
       "tags": [
         "Product Culture"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Helmo",
+      "url": "https://www.producthunt.com/products/helmo",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-14T09:28:13+00:00",
+      "summary": "Your coding agents, in the MacBook notch Discussion | Link",
+      "tags": [
+        "AI Tools"
       ],
       "is_fallback": true
     },
@@ -11859,78 +11982,6 @@
       "summary": "Challenge your thinking and mitigate risks before they happen.",
       "tags": [
         "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Frontier Overhangs",
-      "url": "https://stratechery.com/2026/frontier-overhangs/",
-      "source": "Stratechery",
-      "type": "trend",
-      "date": "2026-09-21T10:00:00+00:00",
-      "summary": "Pacing the frontier may be sincere, but it would also be strategically useful for the frontier labs to have time to reduce overhangs caused by model advancement.",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "When Everyone Is Right, the Technology Decision Can Still Be Wrong",
-      "url": "https://medium.com/@lekhasingh2021/when-everyone-is-right-the-technology-decision-can-still-be-wrong-599f323a338b?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-21T09:31:04+00:00",
-      "summary": "Why sensible decisions within individual teams can still lead to the wrong outcome for the system as a whole. Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Why does planning a trip still feel like a full-time job?",
-      "url": "https://fondairena.medium.com/why-does-planning-a-trip-still-feel-like-a-full-time-job-e712fa18102a?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-21T09:22:16+00:00",
-      "summary": "A trip is supposed to be something you look forward to. Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "We Track What We Ship. Why Don’t We Track What We Believed?",
-      "url": "https://medium.com/@johndineshgk4u/we-track-what-we-ship-why-dont-we-track-what-we-believed-17dfbaad2345?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-21T07:45:17+00:00",
-      "summary": "Product teams have systems for delivery, analytics and research. Continue reading on Medium »",
-      "tags": [
-        "Metrics"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Stop building products for perfection. Try this instead.",
-      "url": "https://medium.com/design-bootcamp/stop-building-products-for-perfection-try-this-instead-80da4da25575?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-20T12:34:06+00:00",
-      "summary": "Whether you are building a product from scratch or revamping an existing one, one piece of advice I have is to never build for perfection. Continue reading on Bootcamp »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "90 minutes of unfiltered product advice from Snap and Discord’s product chief | Peter Sellis",
-      "url": "https://www.lennysnewsletter.com/p/90-minutes-of-unfiltered-product",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-09-20T12:32:17+00:00",
-      "summary": "Peter Sellis on designing teams like terrorist organizations, riding your best people hard, and the three oxymorons of a truly great PM",
-      "tags": [
-        "Product Strategy"
       ],
       "is_fallback": true
     }
