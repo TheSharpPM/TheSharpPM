@@ -1,6 +1,11 @@
 {
   "editions": [
     {
+      "date": "2026-12-20",
+      "headline_theme": "Outcomes, AI Hype, and the Unseen Hardware Bottleneck",
+      "file": "agent/2026-12-20.json"
+    },
+    {
       "date": "2026-12-17",
       "headline_theme": "When Experiments Exhaust, Pull Back",
       "file": "agent/2026-12-17.json"
@@ -176,5 +181,5 @@
       "file": "agent/2026-05-03.json"
     }
   ],
-  "updated_at": "2026-12-17T17:30:49.071787+00:00"
+  "updated_at": "2026-12-20T13:11:47.278255+00:00"
 }
