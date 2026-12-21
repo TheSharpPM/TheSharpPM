@@ -1,7 +1,163 @@
 {
-  "updated": "2026-12-20T10:34:42.586101+00:00",
+  "updated": "2026-12-21T12:33:17.957267+00:00",
   "total": 959,
   "items": [
+    {
+      "title": "Rebuilding the product loop  for AI agents",
+      "url": "https://www.productledalliance.com/rebuilding-the-product-loop-for-ai-agents/",
+      "source": "Product-Led Alliance",
+      "type": "event",
+      "date": "2026-12-21T12:24:00+00:00",
+      "summary": "Shipping faster doesn't mean building the right things. Discover the six jobs in the product loop and how to automate every one of them.",
+      "tags": [
+        "AI Strategy",
+        "AI Tools",
+        "Engineering Velocity"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Day 02: Why Do Products Exist? Understanding Customer Problems and Needs",
+      "url": "https://medium.com/@workwithchiraggupta/day-02-why-do-products-exist-understanding-customer-problems-and-needs-009f1482fb7a?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-21T12:18:51+00:00",
+      "summary": "People don’t wake up wanting another app on their phones. They want something done, a problem solved, or an experience made better… Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Copilot, Claude or Wisibl: which one actually remembers your product?",
+      "url": "https://medium.com/wisibl/copilot-claude-or-wisibl-which-one-actually-remembers-your-product-d85dd9d68b05?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-21T12:17:15+00:00",
+      "summary": "Copilot and Claude answer when you ask. Wisibl builds your product’s context before you ask. A fair comparison for product teams. Continue reading on Wisibl »",
+      "tags": [
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "📈 How long would last year take today?",
+      "url": "https://www.exponentialview.co/p/monday-data-exponential-quiz",
+      "source": "Exponential View",
+      "type": "trend",
+      "date": "2026-12-21T12:06:04+00:00",
+      "summary": "An exponential quiz for the shortest day of the year",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Thomson Reuters: Senior AI Solutions Architect - Noetica",
+      "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-senior-ai-solutions-architect-noetica?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-21T12:00:13+00:00",
+      "summary": "Headquarters: United States of America, Frisco, Texas Job Description As a Senior AI Solutions Architect for Thomson Reuters’ Noetica Product, you will use your experience as a transactional lawyer to work with customers and potential customers in law firms and financial institut...",
+      "tags": [
+        "AI Strategy",
+        "Career",
+        "Communication"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "AI action  checklist",
+      "url": "https://www.productledalliance.com/ai-action-checklist-framework/",
+      "source": "Product-Led Alliance",
+      "type": "event",
+      "date": "2026-12-21T12:00:00+00:00",
+      "summary": "Track your team's AI readiness, one action at a time.",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Thomson Reuters: Director, Technology Partner Architecture Solutions – Legal",
+      "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-director-technology-partner-architecture-solutions-legal?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-21T11:46:37+00:00",
+      "summary": "Headquarters: United States of America, Eagan, Minnesota Job Description What if you could be the technical architect behind the partnerships that bring AI and workflow technology into legal practice, and you were accountable for whether those solutions actually work for customer...",
+      "tags": [
+        "AI Strategy",
+        "Career",
+        "Competitive Analysis"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "The 2026 Stratechery Year in Review",
+      "url": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
+      "source": "Stratechery",
+      "type": "trend",
+      "date": "2026-12-21T11:00:00+00:00",
+      "summary": "The most popular and most important posts on Stratechery in 2026.",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "From Xbox to Roblox: The New Rules of Consumer AI",
+      "url": "https://a16z.simplecast.com/episodes/from-xbox-to-roblox-the-new-rules-of-consumer-ai-ZgA3U9ze",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-12-21T11:00:00+00:00",
+      "summary": "a16z Partner Josh Elman sits down with longtime product leader Manuel Bronstein to discuss what previous platform shifts can teach us about building consumer products in the AI era. Drawing on his experience across Xbox, Zynga, YouTube, Google Assistant, and Roblox, Manuel explai...",
+      "tags": [
+        "AI Strategy",
+        "Leadership",
+        "Platform Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "The Strategic Designer: Why Beautiful UX Fails Without Product Strategy",
+      "url": "https://medium.com/@Baran-Ozdemir/the-strategic-designer-why-beautiful-ux-fails-without-product-strategy-790089c76889?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-21T07:40:43+00:00",
+      "summary": "We spend years mastering the interface. But the hardest design problems do not live on the canvas. They live in the business model. Continue reading on Medium »",
+      "tags": [
+        "Product Design",
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "₩9,900 Was Not a Price the Platform Would Accept",
+      "url": "https://medium.com/ai-minds/9-900-was-not-a-price-the-platform-would-accept-293ab44399ff?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-21T05:20:56+00:00",
+      "summary": "I built a five-rung price ladder in two days with two AI agents. The marketplaces had opinions about every number — and one of them raised… Continue reading on AI Minds »",
+      "tags": [
+        "Platform Strategy",
+        "AI Strategy",
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "The Path to AGI Runs Through the Enterprise | OpenAI’s Ronnie Chatterji",
+      "url": "https://a16z.simplecast.com/episodes/the-path-to-agi-runs-through-the-enterprise-openais-ronnie-chatterji-ZBb0ha0m",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-12-20T19:23:43+00:00",
+      "summary": "The path to AGI runs through the enterprise, argues OpenAI Chief Economist Ronnie Chatterji. He joins a16z Frontier Head of Research Tim Roughgarden and Research Partner Scott Duke Kominers to examine what the data says about how companies adopt AI, why some organizations capture...",
+      "tags": [
+        "AI Strategy",
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "The Boring AI Use Case Beat Every Exciting Pilot",
       "url": "https://medium.com/@subhanshu.rathi/the-boring-ai-use-case-beat-every-exciting-pilot-e2d999c71aff?source=rss------product_management-5",
@@ -61,6 +217,18 @@
         "AI Strategy",
         "Career",
         "Community"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "AgentWeb",
+      "url": "https://www.producthunt.com/products/agentweb-3",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-19T14:15:11+00:00",
+      "summary": "The action layer for agents across the signed-in web Discussion | Link",
+      "tags": [
+        "Product Strategy"
       ],
       "is_fallback": true
     },
@@ -387,6 +555,19 @@
         "AI Strategy",
         "AI Tools",
         "Product Design"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Lake Browser",
+      "url": "https://www.producthunt.com/products/lake-browser",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-17T05:21:22+00:00",
+      "summary": "Private iPhone browser where your data + AI stays on device Discussion | Link",
+      "tags": [
+        "AI Strategy",
+        "Hardware Differentiation"
       ],
       "is_fallback": true
     },
@@ -11810,178 +11991,6 @@
       "summary": "Listen to this episode on: Spotify | Apple Podcasts What if the ideas you throw away tell you more about the health of your product process than the ones you ship? In this episode of All Things Product, Petra Wille introduces trash can tracking — a deceptively simple technique fo...",
       "tags": [
         "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Why a16z is Building a New School for the AI Era | Ben Horowitz",
-      "url": "https://a16z.simplecast.com/episodes/why-a16z-is-building-a-new-school-for-the-ai-era-ben-horowitz-yv3mnCj_",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-22T12:05:00+00:00",
-      "summary": "Ben Horowitz and Erik Torenberg sit down with Gagan Biyani to introduce the Horowitz and Andreessen Academy and discuss a bigger question: what should education look like when AI is rapidly changing the skills people need to build, work, and create? Ben and Gagan explain why they...",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "When giving an ‘F’  is the right product decision",
-      "url": "https://www.productledalliance.com/when-giving-an-f-is-the-right-product-decision/",
-      "source": "Product-Led Alliance",
-      "type": "event",
-      "date": "2026-09-22T12:00:22+00:00",
-      "summary": "Build a seamless experience for real users, not for the intruders exploiting it.",
-      "tags": [
-        "Product Culture"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Amazon Blocks Muse, Amazon’s Moat, Aggregator v Aggregator",
-      "url": "https://stratechery.com/2026/amazon-blocks-muse-amazons-moat-aggregator-v-aggregator/",
-      "source": "Stratechery",
-      "type": "trend",
-      "date": "2026-09-22T10:00:00+00:00",
-      "summary": "Amazon predictably blocked Muse, but there is room for a deal based on the reality that Amazon's physical world investments are an AI moat.",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "New Market or New Use Case? How Fintechs Should Choose Their Next Growth Move",
-      "url": "https://medium.com/@maxineP/new-market-or-new-use-case-how-fintechs-should-choose-their-next-growth-move-0b91a0b8ab48?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-22T08:59:29+00:00",
-      "summary": "Among 4,658 current or prospective crypto users surveyed across 15 countries, 77% said they would open a stablecoin wallet if their… Continue reading on Medium »",
-      "tags": [
-        "Growth"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Why Manual Spreadsheets Fail on Intermittent FMLA Calculations (And How to Fix It)",
-      "url": "https://medium.com/@defhnhqf/why-manual-spreadsheets-fail-on-intermittent-fmla-calculations-and-how-to-fix-it-f48496affa26?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-22T08:54:42+00:00",
-      "summary": "A practical breakdown of the 480-hour rule, fluctuating schedules, and the math behind rolling 12-month lookback periods. Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Your product map may not reflect how decisions move through the organisation",
-      "url": "https://medium.com/@djjoannadechnik/your-product-map-may-not-reflect-how-decisions-move-through-the-organisation-a00c4fb243f1?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-22T08:04:25+00:00",
-      "summary": "Why understanding users and products isn’t enough when you don’t understand how decisions actually move through an organisation. Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Nobody Killed the Roadmap",
-      "url": "https://www.productcoalition.com/p/nobody-killed-the-roadmap",
-      "source": "Product Coalition",
-      "type": "article",
-      "date": "2026-09-22T08:02:02+00:00",
-      "summary": "Twelve years of product writing buried a document its own authors had already stopped defending",
-      "tags": [
-        "Communication",
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "It’s Never Been Easier to Build, and Never Been Harder to Build Something That Holds",
-      "url": "https://medium.com/@gi.inbal/its-never-been-easier-to-build-and-never-been-harder-to-build-something-that-holds-0de569be4c2e?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-22T07:43:55+00:00",
-      "summary": "Over the past year, I worked with Swimm on building an AI-powered platform for code understanding. Continue reading on Medium »",
-      "tags": [
-        "AI Strategy",
-        "Platform Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "AI Safety Language Is Destroying the Debate | Steven Sinofsky",
-      "url": "https://a16z.simplecast.com/episodes/ai-safety-language-is-destroying-the-debate-steven-sinofsky-p7Rb9M_7",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-21T18:05:35+00:00",
-      "summary": "a16z Board Partner and former Microsoft Windows president Steven Sinofsky joins Theo Jaffee and Sofia Puccini on MTS to argue that the language we use to describe AI failures is making it harder to understand what’s actually going wrong. Steven takes aim at terms like “alignment,...",
-      "tags": [
-        "AI Strategy",
-        "Compliance",
-        "Security"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "🎙️ How I AI: Meta’s Muse review + How Warp ships 2,000 PRs a month with AI factories",
-      "url": "https://www.lennysnewsletter.com/p/how-i-ai-metas-muse-review-how-warp",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-09-21T15:03:51+00:00",
-      "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "📈 Monday data: More AI numbers, more clarity?",
-      "url": "https://www.exponentialview.co/p/monday-data-ai-investment-brief",
-      "source": "Exponential View",
-      "type": "trend",
-      "date": "2026-09-21T13:28:07+00:00",
-      "summary": "Companies are backing their AI claims with more numbers.",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Ch. 10: Testing Assumptions",
-      "url": "https://www.producttalk.org/ch-10-testing-assumptions/",
-      "source": "Product Talk",
-      "type": "article",
-      "date": "2026-09-21T13:00:42+00:00",
-      "summary": "Continuous Discovery Habits* turns five this year. And to celebrate we are reading the book together. Each month, I am releasing an in-depth reading guide that includes: The chapters we will be reading A preview of the most important concepts we'll be learning about Short videos",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "How Warp ships 2,000 PRs a month with AI factories | Zach Lloyd (CEO, Warp)",
-      "url": "https://www.lennysnewsletter.com/p/how-warp-ships-2000-prs-a-month-with",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-09-21T12:04:11+00:00",
-      "summary": "Watch now (47 mins) | 🎙️ Warp CEO Zach Lloyd shows how his team turns requests from Slack, Linear, and GitHub into tracked, tested pull requests, then measures and improves its cloud-based AI software factory over time",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "AI-powered premortem  worksheet",
-      "url": "https://www.productledalliance.com/ai-powered-premortem-template-framework/",
-      "source": "Product-Led Alliance",
-      "type": "event",
-      "date": "2026-09-21T12:00:19+00:00",
-      "summary": "Challenge your thinking and mitigate risks before they happen.",
-      "tags": [
-        "AI Strategy"
       ],
       "is_fallback": true
     }
