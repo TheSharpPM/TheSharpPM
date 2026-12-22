@@ -1,7 +1,136 @@
 {
-  "updated": "2026-12-21T12:33:17.957267+00:00",
-  "total": 959,
+  "updated": "2026-12-22T12:24:14.408468+00:00",
+  "total": 960,
   "items": [
+    {
+      "title": "PostHog for People Who Don’t Write SQL: A Free QuickGuide",
+      "url": "https://medium.com/@jhanvipankhaniya2025/posthog-for-people-who-dont-write-sql-a-free-quickguide-8e676c15d536?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-22T12:06:35+00:00",
+      "summary": "Funnels, replays and PostHog AI, explained the way a friend would. Free, no SQL, no judgment. Continue reading on Medium »",
+      "tags": [
+        "Data",
+        "Growth"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Top 30 Multi-Agent Document Intelligence and AI Data Engineering Interview Questions and Answers…",
+      "url": "https://skphd.medium.com/top-30-multi-agent-document-intelligence-and-ai-data-engineering-interview-questions-and-answers-b9d63dc9e16e?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-22T12:01:39+00:00",
+      "summary": "Master Agentic AI, Document Classification, Intelligent Extraction, Data Quality, Distributed Processing, Model Evaluation and Enterprise… Continue reading on Medium »",
+      "tags": [
+        "AI Strategy",
+        "Career",
+        "Data"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Reddit: Staff Machine Learning Engineer, Ads",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-staff-machine-learning-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-22T12:00:09+00:00",
+      "summary": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most",
+      "tags": [
+        "Career",
+        "AI Strategy",
+        "Communication"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "The AI tools our team actually uses  and the ones we quietly dropped",
+      "url": "https://www.productledalliance.com/the-ai-tools-our-team-actually-uses-and-the-ones-we-quietly-dropped/",
+      "source": "Product-Led Alliance",
+      "type": "event",
+      "date": "2026-12-22T12:00:00+00:00",
+      "summary": "Not every AI tool deserves a place in your tech stack.",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "GitLab: Staff Product Manager, Authentication",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-manager-authentication?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-22T11:20:07+00:00",
+      "summary": "Headquarters: Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More t...",
+      "tags": [
+        "Career",
+        "Growth",
+        "Platform Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Gemini Is at the Frontier. Now Comes the Product Race.",
+      "url": "https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-12-22T11:00:00+00:00",
+      "summary": "Google DeepMind’s Logan Kilpatrick and Melvin Johnson join a16z’s Anish Acharya and Alex Immerman to discuss faster model iteration, the gap between model and product velocity, and what makes AI agents trustworthy enough to act on our behalf. They also cover general versus specia...",
+      "tags": [
+        "AI Strategy",
+        "AI Tools",
+        "Engineering Velocity"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Building AI-native? Ask what you own besides the model",
+      "url": "https://medium.com/design-bootcamp/building-ai-native-ask-what-you-own-besides-the-model-b2eb8ebb03fc?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-22T07:20:26+00:00",
+      "summary": "I still build with AI every day. I just ask a different first question. Continue reading on Bootcamp »",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Don’t List Everything: How to Choose Your First 10 Products",
+      "url": "https://medium.com/@sakatastore/dont-list-everything-how-to-choose-your-first-10-products-7ad688d100aa?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-22T06:12:28+00:00",
+      "summary": "If you can make or source fifty things, listing all fifty is how a first store stalls. Score your candidates on four practical points and… Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+      "source": "Lenny's Newsletter",
+      "type": "article",
+      "date": "2026-12-21T21:09:52+00:00",
+      "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+      "tags": [
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "My honest Opus 5.6 and Sonnet 5.6 review",
+      "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+      "source": "Lenny's Newsletter",
+      "type": "article",
+      "date": "2026-12-21T20:38:06+00:00",
+      "summary": "Listen now | 🎙️ My honest Opus 5.6 and Sonnet 5.6 review: what each model is great at, where both have bad taste, and the prompts that kept Opus working all night",
+      "tags": [
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "Rebuilding the product loop  for AI agents",
       "url": "https://www.productledalliance.com/rebuilding-the-product-loop-for-ai-agents/",
@@ -365,6 +494,18 @@
       "type": "article",
       "date": "2026-12-18T14:42:18+00:00",
       "summary": "The development estimate covers the first release. The commitment also includes future role changes, support requests, and updates to the… Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Tidy Pane",
+      "url": "https://www.producthunt.com/products/tidy-pane",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-18T12:57:44+00:00",
+      "summary": "Mac windows that tidy themselves Discussion | Link",
       "tags": [
         "Product Strategy"
       ],
@@ -11864,131 +12005,6 @@
       "type": "article",
       "date": "2026-09-24T03:31:02+00:00",
       "summary": "October 2023, Indian real-money gaming. Three of the things we shipped, we pulled within weeks. Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "More on Muse, Amazon, and Walmart; Muse and Expedia; Whither Google?",
-      "url": "https://stratechery.com/2026/more-on-muse-amazon-and-walmart-muse-and-expedia-whither-google/",
-      "source": "Stratechery",
-      "type": "trend",
-      "date": "2026-09-23T10:00:00+00:00",
-      "summary": "Meta needs Walmart to wait out Amazon; Expedia seeks to keep its middleware position; meanwhile, where is Google?",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Amjad Masad on Rethinking College for the AI Era",
-      "url": "https://a16z.simplecast.com/episodes/amjad-masad-on-rethinking-college-for-the-ai-era-sOmuMQGQ",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-23T10:00:00+00:00",
-      "summary": "Erik Torenberg sits down with Replit founder and CEO Amjad Masad and Horowitz and Andreessen Academy co-founder and CEO Gagan Biyani to ask what education should look like for a generation growing up with AI. Amjad argues that one of the most valuable things young people bring to...",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "I Gave 3 AI Agents One Job. They Finished It While I Went On Coffee Run.",
-      "url": "https://medium.com/titansoft-engineering/i-gave-3-ai-agents-one-job-they-finished-it-while-i-went-on-coffee-run-a361bb582cb3?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-23T08:48:14+00:00",
-      "summary": "Overview: How Kelvin Yap, a Product Manager at Titansoft, built a three-agent AI system — Researcher, Critic, Writer — using OpenClaw… Continue reading on T.8ytes by Titansoft »",
-      "tags": [
-        "AI Strategy",
-        "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Squarespace: Senior Product Director, Client Engagement Group",
-      "url": "https://weworkremotely.com/remote-jobs/squarespace-senior-product-director-client-engagement-group",
-      "source": "We Work Remotely",
-      "type": "job",
-      "date": "2026-09-23T07:31:13+00:00",
-      "summary": "Headquarters: Remote, United States At Squarespace, we empower our product teams to solve hard problems in ways that our customers love and strengthen our business. As Senior Director of Product for the Client Engagement Group (CEG), you will lead the product strategy and executi...",
-      "tags": [
-        "Career",
-        "Product Strategy",
-        "Competitive Analysis"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Opus 5.5 vs. GPT-6 Sol: which model won my blind taste test?",
-      "url": "https://www.lennysnewsletter.com/p/opus-55-vs-gpt-6-sol-which-model",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-09-22T23:12:49+00:00",
-      "summary": "Watch now (39 mins) | 🎙️ I ran blind evaluations across writing, frontend prototypes, long-running agentic tasks, SVGs, coding, and video editing, then put Opus 5.5 through Barbie Bench",
-      "tags": [
-        "AI Tools",
-        "Communication",
-        "Product Design"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Get Started With Claude: A Practical AI Toolkit for Product Managers",
-      "url": "https://medium.com/@arushi09rana/get-started-with-claude-a-practical-ai-toolkit-for-product-managers-a18a8c261158?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-22T21:07:49+00:00",
-      "summary": "Every day, Product Managers spend hours doing work around the product instead of thinking about the product. Continue reading on Medium »",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "I left Claude for months. Opus 5.5 is why I'm back",
-      "url": "https://www.lennysnewsletter.com/p/i-left-claude-for-months-opus-55",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-09-22T19:06:40+00:00",
-      "summary": "Watch now (25 mins) | 🎙️ I abandoned Claude for months because it drove me insane. Opus 5.5 changed that, and I'll show you exactly where it's earning a spot back in my stack for frontend, SVGs, and agentic tasks",
-      "tags": [
-        "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Jev State",
-      "url": "https://www.producthunt.com/products/jev-state",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-22T18:53:46+00:00",
-      "summary": "Turn AI conversations into tests and runnable code Discussion | Link",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Is It an Engagement Problem, or a Decision Problem?",
-      "url": "https://medium.com/@XAbhii/is-it-an-engagement-problem-or-a-decision-problem-d78cbaf438cf?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-22T16:14:46+00:00",
-      "summary": "Two products, eight years apart, where I read the same situation wrong. Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Trash Can Tracking - All Things Product Podcast with Teresa Torres & Petra Wille",
-      "url": "https://www.producttalk.org/trash-can-tracking-all-things-product-podcast-with-teresa-torres-petra-wille/",
-      "source": "Product Talk",
-      "type": "article",
-      "date": "2026-09-22T13:00:04+00:00",
-      "summary": "Listen to this episode on: Spotify | Apple Podcasts What if the ideas you throw away tell you more about the health of your product process than the ones you ship? In this episode of All Things Product, Petra Wille introduces trash can tracking — a deceptively simple technique fo...",
       "tags": [
         "Product Strategy"
       ],
