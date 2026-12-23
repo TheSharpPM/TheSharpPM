@@ -1,7 +1,158 @@
 {
-  "updated": "2026-12-22T12:24:14.408468+00:00",
-  "total": 960,
+  "updated": "2026-12-23T12:00:31.547647+00:00",
+  "total": 965,
   "items": [
+    {
+      "title": "Before the Dashboard: Designing Product Analytics from Scratch in Fintech",
+      "url": "https://medium.com/moneypay-tech/before-the-dashboard-designing-product-analytics-from-scratch-in-fintech-9b32089498ce?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-23T11:44:20+00:00",
+      "summary": "After spending several years working on MoneyPay’s digital wallet products, I transitioned into Banking as a Service (BaaS) as a Product… Continue reading on MoneyPay »",
+      "tags": [
+        "Metrics"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Shifting Baseline Syndrome in Projects: When We Slowly Forget What Good Looks Like",
+      "url": "https://medium.com/@gksabai/shifting-baseline-syndrome-in-projects-when-we-slowly-forget-what-good-looks-like-e85c30b92111?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-23T11:25:56+00:00",
+      "summary": "How repeated schedule revisions, cost overruns and declining expectations can create an illusion of project success. Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "GitLab: Regional Sales Director, Federal Civilian",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-regional-sales-director-federal-civilian?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-23T11:00:46+00:00",
+      "summary": "Headquarters: Remote, United States GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More th...",
+      "tags": [
+        "Career",
+        "Growth",
+        "Leadership"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next (2022)",
+      "url": "https://a16z.simplecast.com/episodes/replay-neal-stephenson-on-the-metaverse-ai-and-what-comes-next-2022-mZn40Fea",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-12-23T11:00:00+00:00",
+      "summary": "For this holiday replay, we’re revisiting our 2022 conversation with Neal Stephenson, who coined the term “metaverse” in Snow Crash three decades earlier and was then building Lamina1, a blockchain project designed around creators. Neal discusses what a metaverse actually require...",
+      "tags": [
+        "Product Culture"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "STOP BUILDING “LITE” VERSIONS FOR EMERGING MARKETS",
+      "url": "https://medium.com/@ibraheemtoyosi04/stop-building-lite-versions-for-emerging-markets-3188fe7d681e?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-23T08:56:33+00:00",
+      "summary": "How to decouple core capability from commercial packaging and deployment. Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Customer Discovery Challenges in Climate Tech Startups",
+      "url": "https://medium.com/@prathasingh37/customer-discovery-challenges-in-climate-tech-startups-4a7b5fd70714?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-23T08:29:21+00:00",
+      "summary": "How founders can identify real customer needs, validate commercial demand and build climate solutions that businesses are willing to adopt. Continue reading on Medium »",
+      "tags": [
+        "User Research"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Lelu",
+      "url": "https://www.producthunt.com/products/lelu-ai",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-23T06:23:35+00:00",
+      "summary": "Guardrails for Claude Code, Codex and AI Agents Discussion | Link",
+      "tags": [
+        "AI Tools",
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Snugward",
+      "url": "https://www.producthunt.com/products/snugward",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-23T02:41:06+00:00",
+      "summary": "Find leaked API keys on your Mac and clear out the junk Discussion | Link",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Thomson Reuters: Tax Advisory AI Solutions Specialist",
+      "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-tax-advisory-ai-solutions-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-22T23:20:21+00:00",
+      "summary": "Headquarters: United States of America, Eagan, Minnesota Tax Advisory AI Solutions Specialist Job Description: Our mission is to transform the tax advisory profession and support our customers' success year-round, equipping them to be strategic business partners to their clients....",
+      "tags": [
+        "AI Strategy",
+        "Career",
+        "Communication"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "🔮🔒 Six things to do before the next cyberattack",
+      "url": "https://www.exponentialview.co/p/family-guide-to-surviving-the-cyber-attacks",
+      "source": "Exponential View",
+      "type": "trend",
+      "date": "2026-12-22T16:40:34+00:00",
+      "summary": "A Christmas checklist to get your household ready for disruption",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Winter Break: December 22nd to January 4th",
+      "url": "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/",
+      "source": "Stratechery",
+      "type": "trend",
+      "date": "2026-12-22T15:04:04+00:00",
+      "summary": "Stratechery is on holiday from December 22, 2025 to January 2, 2026; the next Stratechery Update will be on Tuesday, January 5. In addition, Sharp Tech, Sharp China, and Dithering will all return the week of January 4. Greatest of All Talk and Asianometry will post through the ho...",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+      "source": "Lenny's Newsletter",
+      "type": "article",
+      "date": "2026-12-22T13:31:57+00:00",
+      "summary": "Listen now (73 mins) | Jack Brody, CPO of Suno, on AI and music rights, why PM demand is rising, and how to build a retention flywheel that actually compounds",
+      "tags": [
+        "AI Strategy",
+        "Leadership",
+        "Retention"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "PostHog for People Who Don’t Write SQL: A Free QuickGuide",
       "url": "https://medium.com/@jhanvipankhaniya2025/posthog-for-people-who-dont-write-sql-a-free-quickguide-8e676c15d536?source=rss------product_management-5",
@@ -11921,92 +12072,6 @@
       "summary": "Edit HTML presentations like PowerPoint Discussion | Link",
       "tags": [
         "Communication"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "An Interview with Colossus EIC Jeremy Stern About Profiling Mark Zuckerberg",
-      "url": "https://stratechery.com/2026/an-interview-with-colossus-eic-jeremy-stern-about-profiling-mark-zuckerberg/",
-      "source": "Stratechery",
-      "type": "trend",
-      "date": "2026-09-24T10:00:00+00:00",
-      "summary": "An interview with Colossus EIC Jeremy Stern about profiling Mark Zuckerberg and other prominent tech figures.",
-      "tags": [
-        "Career"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "I Used AI to Do Product Discovery on My Own Idea",
-      "url": "https://adityanandaaa.medium.com/i-used-ai-to-do-product-discovery-on-my-own-idea-628c97d8e755?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-24T09:21:42+00:00",
-      "summary": "I use Hevy for almost every workout. It tracks my exercises, sets, reps, weights and history, which means something slightly funny happens… Continue reading on Medium »",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Instagram broke the link my customers live on. I had a week to fix it.",
-      "url": "https://medium.com/age-of-awareness/instagram-broke-the-link-my-customers-live-on-i-had-a-week-to-fix-it-686faf179c01?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-24T09:15:51+00:00",
-      "summary": "On 18 March 2026, Meta changed one default in the Instagram app. By the end of the day, the agencies on my platform had lost most of their… Continue reading on Age of Awareness »",
-      "tags": [
-        "Platform Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Build or Buy Is Not a Technical Decision",
-      "url": "https://www.productcoalition.com/p/build-or-buy-is-not-a-technical-decision",
-      "source": "Product Coalition",
-      "type": "article",
-      "date": "2026-09-24T08:01:42+00:00",
-      "summary": "The build case is argued in sprints, and the bill turns up later as headcount",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "The Case Against an AI Pause | Eddy Lazzarin",
-      "url": "https://a16z.simplecast.com/episodes/the-case-against-an-ai-pause-eddy-lazzarin-oPay7sAU",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-24T07:00:00+00:00",
-      "summary": "a16z crypto General Partner Eddy Lazzarin joins Theo Jaffee on MTS to debate the increasingly prominent calls to slow AI development and whether the current safety conversation is conflating very different kinds of risk. Eddy argues that the debate puts too much emphasis on specu...",
-      "tags": [
-        "AI Strategy",
-        "Hardware Differentiation",
-        "Security"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "A Different View of Building a PPF Product Portfolio, Not Just One SKU",
-      "url": "https://medium.com/@SHIELD_SPIRIT/a-different-view-of-building-a-ppf-product-portfolio-not-just-one-sku-41cafa9984ba?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-24T06:04:12+00:00",
-      "summary": "One “best” film cannot serve every dealer, installer, fleet and private-label brief. I once watched an installer set aside a beautiful… Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "What Do You Ship When the Tax Is Bigger Than the Margin?",
-      "url": "https://medium.com/@XAbhii/what-do-you-ship-when-the-tax-is-bigger-than-the-margin-b90289e44840?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-24T03:31:02+00:00",
-      "summary": "October 2023, Indian real-money gaming. Three of the things we shipped, we pulled within weeks. Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
       ],
       "is_fallback": true
     }
