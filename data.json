@@ -1,7 +1,146 @@
 {
-  "updated": "2026-12-23T12:00:31.547647+00:00",
-  "total": 965,
+  "updated": "2026-12-24T12:05:12.421544+00:00",
+  "total": 968,
   "items": [
+    {
+      "title": "Algolia: Solutions Architect",
+      "url": "https://weworkremotely.com/remote-jobs/algolia-solutions-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-24T11:40:22+00:00",
+      "summary": "Headquarters: Remote - France Algolia is the retrieval intelligence layer that turns intent into trusted, decision-grade outcomes. Powering more than 1.7 trillion queries a year for over 18,000 customers with millisecond latency and 99.999% reliability, we are the recognized lead...",
+      "tags": [
+        "Career",
+        "Platform Strategy",
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Create a Profile That Customers Understand",
+      "url": "https://medium.com/@lucifershadowceo/create-a-profile-that-customers-understand-a17b108bbcad?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-24T11:37:17+00:00",
+      "summary": "Imagine someone in your neighbourhood looking for a birthday cake for Saturday. Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Four Companies That Turned Paperwork Nobody Wanted to Touch Into a Growth Engine",
+      "url": "https://grain.saltindex.com/four-companies-that-turned-paperwork-nobody-wanted-to-touch-into-a-growth-engine-88c0a5e28afa?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-24T11:33:07+00:00",
+      "summary": "Corporate incorporation, international wires, global payroll, and Asian visas. How Stripe Atlas, Wise, Deel, and Issa Compass turned… Continue reading on Salt Index »",
+      "tags": [
+        "Growth"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Your Team Won’t Switch All at Once. Microsoft Designed for That.",
+      "url": "https://blog.cubed.run/your-team-wont-switch-all-at-once-microsoft-designed-for-that-63277fc83c42?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-24T11:23:38+00:00",
+      "summary": "Microsoft put Word, Excel and PowerPoint inside Copilot so one person can work with AI while colleagues stay in the apps they know. A… Continue reading on Cubed »",
+      "tags": [
+        "AI Strategy",
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Your Team Won’t Switch All at Once. Microsoft Designed for That.",
+      "url": "https://blog.cubed.run/your-team-wont-switch-all-at-once-microsoft-designed-for-that-63277fc83c42?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-24T11:23:38+00:00",
+      "summary": "Microsoft put Word, Excel and PowerPoint inside Copilot so one person can work with AI while colleagues stay in the apps they know. A… Continue reading on Cubed »",
+      "tags": [
+        "AI Strategy",
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]",
+      "url": "https://a16z.simplecast.com/episodes/replay-the-journey-from-0-to-1-from-mosaic-to-netscape-december-16-2019-o3RfCG66",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-12-24T11:00:00+00:00",
+      "summary": "What did it take to turn a university browser project into the basis for a startup? Marc Andreessen joins investor Mike Maples Jr. on Starting Greatness to tell the story in his own words, from working on Mosaic at the University of Illinois to co-founding Netscape. Marc takes Mi...",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "CDW: Client Executive - Phoenix, AZ",
+      "url": "https://weworkremotely.com/remote-jobs/cdw-client-executive-phoenix-az?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-23T22:20:21+00:00",
+      "summary": "Headquarters: Tempe - AZ Job Description The Client Executive is responsible for driving strategic growth through the delivery of high-value solutions and services, with a core focus on generating product gross profit (GP) and expanding services revenue within a defined portfolio...",
+      "tags": [
+        "AI Strategy",
+        "Career",
+        "Communication"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "🔮 The exponential gap in 2027",
+      "url": "https://www.exponentialview.co/p/the-exponential-gap-in-2027",
+      "source": "Exponential View",
+      "type": "trend",
+      "date": "2026-12-23T22:18:38+00:00",
+      "summary": "Cyberattacks, sovereignty, the midterms and the AI economy: my read on the year ahead",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Flights by The Weather Channel",
+      "url": "https://www.producthunt.com/products/flights-by-the-weather-channel",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-23T18:15:22+00:00",
+      "summary": "Know why your flight is late, not only that it is Discussion | Link",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Roblox Build",
+      "url": "https://www.producthunt.com/products/roblox",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-23T17:44:23+00:00",
+      "summary": "Describe a game and Roblox builds it, right on your phone Discussion | Link",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+      "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+      "source": "Lenny's Newsletter",
+      "type": "article",
+      "date": "2026-12-23T13:02:43+00:00",
+      "summary": "Watch now (20 mins) | 🎙️ Jacob Andreou (Microsoft) shows how his team turned Copilot around and why context, not smarter models, makes AI useful at work",
+      "tags": [
+        "AI Strategy",
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "Before the Dashboard: Designing Product Analytics from Scratch in Fintech",
       "url": "https://medium.com/moneypay-tech/before-the-dashboard-designing-product-analytics-from-scratch-in-fintech-9b32089498ce?source=rss------product_management-5",
@@ -11974,104 +12113,6 @@
         "AI Strategy",
         "Career",
         "Hardware Differentiation"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "WattMate",
-      "url": "https://www.producthunt.com/products/wattmate",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-25T11:11:29+00:00",
-      "summary": "Which app is draining your Mac, in watts and minutes saved Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "GoodSocials",
-      "url": "https://www.producthunt.com/products/goodsocials",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-25T10:43:48+00:00",
-      "summary": "AI social media manager for LinkedIn. Only authentic content Discussion | Link",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Apple’s iPhone Duo Strategy: Why a More Expensive iPhone Could Sell More “Cheaper” iPhones",
-      "url": "https://medium.com/@farhad.rh/apples-iphone-duo-strategy-why-a-more-expensive-iphone-could-sell-more-cheaper-iphones-33fbebb87600?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-25T10:39:24+00:00",
-      "summary": "Apple’s introduction of the iPhone Duo is more than the launch of a new smartphone. It is a carefully designed pricing and… Continue reading on Medium »",
-      "tags": [
-        "Pricing"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "How My Cats Became the Face of a Tech Ecosystem",
-      "url": "https://medium.com/womenintechnology/how-my-cats-became-the-face-of-a-tech-ecosystem-9d5868141577?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-25T09:46:01+00:00",
-      "summary": "Tech doesn’t have to be boring. See how I used my pets’ personalities to build a cyberpunk brand and became the foundation of Jaxx’s Lab. Continue reading on Women in Technology »",
-      "tags": [
-        "Platform Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "The Question I Ask Every Founder in the First 10 Minutes and Why Most Cannot Answer It",
-      "url": "https://medium.com/@taherpittalvala/the-question-i-ask-every-founder-in-the-first-10-minutes-and-why-most-cannot-answer-it-db0df4891dad?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-25T09:26:01+00:00",
-      "summary": "Every founder I work with has a product idea. Most have thought about it for months. Some have a pitch deck. Some have a prototype. A few… Continue reading on Medium »",
-      "tags": [
-        "Product Design"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Thinking About a Career Change? How to Plan Your Next Move at Mid-Career",
-      "url": "https://medium.com/@rakeshvermacoach/thinking-about-a-career-change-how-to-plan-your-next-move-at-mid-career-2c32450a1857?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-25T08:45:37+00:00",
-      "summary": "At some point in your career, you may find yourself thinking: Continue reading on Medium »",
-      "tags": [
-        "Career"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "The AI Org Chart: Why Your Cheapest Model Might Be Your Best Hire",
-      "url": "https://medium.com/illumination/the-ai-org-chart-why-your-cheapest-model-might-be-your-best-hire-4e534fb303e0?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-25T05:55:02+00:00",
-      "summary": "There’s a decision every fintech product team eventually has to make, usually while staring at a usage-and-billing dashboard at 11pm: do… Continue reading on ILLUMINATION »",
-      "tags": [
-        "AI Strategy",
-        "Metrics",
-        "Pricing"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Decktly",
-      "url": "https://www.producthunt.com/products/decktly",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-24T18:54:08+00:00",
-      "summary": "Edit HTML presentations like PowerPoint Discussion | Link",
-      "tags": [
-        "Communication"
       ],
       "is_fallback": true
     }
