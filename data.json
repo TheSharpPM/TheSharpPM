@@ -1,7 +1,84 @@
 {
-  "updated": "2026-12-24T12:05:12.421544+00:00",
-  "total": 968,
+  "updated": "2026-12-25T11:56:39.667835+00:00",
+  "total": 967,
   "items": [
+    {
+      "title": "Part 2 — More Carriers Don’t Mean a Better Delivery Platform",
+      "url": "https://medium.com/@ali.yzv/part-2-more-carriers-dont-mean-a-better-delivery-platform-e63442defa82?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-25T11:52:55+00:00",
+      "summary": "Why carrier count is a weak measure of network value, and what aggregators should measure instead. Continue reading on Medium »",
+      "tags": [
+        "Platform Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Part 1 — A Delivery Aggregator Is Not a Delivery Company",
+      "url": "https://medium.com/@ali.yzv/part-1-a-delivery-aggregator-is-not-a-delivery-company-52879c411983?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-25T11:46:21+00:00",
+      "summary": "What building a multi-carrier platform taught me about product strategy, business models and success metrics. Rethinking the Delivery… Continue reading on Medium »",
+      "tags": [
+        "Metrics",
+        "Platform Strategy",
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Part 1 — A Delivery Aggregator Is Not a Delivery Company",
+      "url": "https://medium.com/@ali.yzv/part-1-a-delivery-aggregator-is-not-a-delivery-company-52879c411983?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-25T11:46:21+00:00",
+      "summary": "What building a multi-carrier platform taught me about product strategy, business models and success metrics. Rethinking the Delivery… Continue reading on Medium »",
+      "tags": [
+        "Metrics",
+        "Platform Strategy",
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "How to Estimate the Real Cost of Adding AI to Your Existing App",
+      "url": "https://medium.com/@khshah_68672/how-to-estimate-the-real-cost-of-adding-ai-to-your-existing-app-1e94a19fcf1a?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-25T11:29:54+00:00",
+      "summary": "Calling an AI API takes ten minutes. Connecting that AI safely to your existing database, user permissions, and billing takes real… Continue reading on Medium »",
+      "tags": [
+        "AI Strategy",
+        "Pricing"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "REPLAY: Inside Apple Software Design [2019]",
+      "url": "https://a16z.simplecast.com/episodes/replay-inside-apple-software-design-2019-jO_ntedM",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-12-25T11:00:00+00:00",
+      "summary": "How do you make typing on glass feel natural? Former Apple software engineer Ken Kocienda joins Frank Chen to explain how the iPhone team tackled the touchscreen keyboard and how Apple developed software under Steve Jobs. Ken takes us from the early days of building Safari to the...",
+      "tags": [
+        "Product Culture"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Hey Mint",
+      "url": "https://www.producthunt.com/products/hey-mint",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-24T21:16:34+00:00",
+      "summary": "Open-source voice assistant that lives in your Mac's notch Discussion | Link",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "Algolia: Solutions Architect",
       "url": "https://weworkremotely.com/remote-jobs/algolia-solutions-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
@@ -79,6 +156,18 @@
       "is_fallback": true
     },
     {
+      "title": "Sound Generation in ChatGPT and Codex",
+      "url": "https://www.producthunt.com/products/openai-o3-mini",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-24T10:32:34+00:00",
+      "summary": "Generate realistic sound for games, videos and animations Discussion | Link",
+      "tags": [
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
       "title": "CDW: Client Executive - Phoenix, AZ",
       "url": "https://weworkremotely.com/remote-jobs/cdw-client-executive-phoenix-az?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
       "source": "We Work Remotely",
@@ -100,6 +189,20 @@
       "date": "2026-12-23T22:18:38+00:00",
       "summary": "Cyberattacks, sovereignty, the midterms and the AI economy: my read on the year ahead",
       "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Model N: Sr. Product Manager",
+      "url": "https://weworkremotely.com/remote-jobs/model-n-sr-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-23T22:00:30+00:00",
+      "summary": "Headquarters: Remote, US Build What Matters at Model N At Model N, we help life sciences companies solve complex revenue challenges so they can operate smarter and bring important innovations to market faster. We are looking for people who like practical problem solving, cross-fu...",
+      "tags": [
+        "AI Tools",
+        "Career",
         "AI Strategy"
       ],
       "is_fallback": true
@@ -12001,118 +12104,6 @@
         "AI Strategy",
         "Community",
         "Metrics"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "vantage.ai",
-      "url": "https://www.producthunt.com/products/vantage-ai-2",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-26T10:22:26+00:00",
-      "summary": "See and control what your coding agent does. Discussion | Link",
-      "tags": [
-        "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Aaron Levie, Steven Sinofsky & Martin Casado: How Do You Secure a World of AI Agents?",
-      "url": "https://a16z.simplecast.com/episodes/aaron-levie-steven-sinofsky-martin-casado-how-do-you-secure-a-world-of-ai-agents-v8Q401cc",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-26T10:00:00+00:00",
-      "summary": "Erik Torenberg sits down with Box CEO Aaron Levie, and a16z’s Martin Casado, and Steven Sinofsky to debate how the AI industry should think about safety, security, and regulation as increasingly capable agents move into the real world. They argue that much of today’s conversation...",
-      "tags": [
-        "Security",
-        "AI Strategy",
-        "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Before You Build It: How FEA Helps Engineers Find Mechanical Design Risks",
-      "url": "https://medium.com/@designx57/before-you-build-it-how-fea-helps-engineers-find-mechanical-design-risks-4540b8d1afd2?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-26T08:56:44+00:00",
-      "summary": "Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Beyond the First Answer: Designing AI for Deeper Understanding",
-      "url": "https://medium.com/@kubrasakk/beyond-the-first-answer-designing-ai-for-deeper-understanding-91aa450705f3?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-26T08:34:37+00:00",
-      "summary": "What changes when AI helps us move from observations to hypotheses, evidence, and better questions? Continue reading on Medium »",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "🔮 Safety in numbness",
-      "url": "https://www.exponentialview.co/p/safety-in-numbness",
-      "source": "Exponential View",
-      "type": "trend",
-      "date": "2026-09-26T06:49:41+00:00",
-      "summary": "On originality, intellectual bravery and why disagreeing with LLMs is a good sign",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Experts Lead Experts",
-      "url": "https://www.svpg.com/experts-lead-experts/",
-      "source": "SVPG",
-      "type": "article",
-      "date": "2026-09-25T18:17:29+00:00",
-      "summary": "We are still early in the journey to learn the long-term impact of AI, but one trend that continues to capture attention is that managers and other leaders will be much less important, and that all we really need are skilled individual contributor builders. We’ve all seen the hea...",
-      "tags": [
-        "Hardware Differentiation"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "2026.39: Begun, the Aggregator Wars Have",
-      "url": "https://stratechery.com/2026/begun-the-aggregator-wars-have/",
-      "source": "Stratechery",
-      "type": "trend",
-      "date": "2026-09-25T17:00:00+00:00",
-      "summary": "The best Stratechery content from the week of September 21, 2026, including Meta vs. Amazon, GM bending the knee to CarPlay, and profiling the profiler.",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "🤖 Your agent, whose interests?",
-      "url": "https://www.exponentialview.co/p/meta-muse-digital-butler",
-      "source": "Exponential View",
-      "type": "trend",
-      "date": "2026-09-25T15:11:52+00:00",
-      "summary": "Meta’s Muse shows that users want a digital butler, but there may be a conflict of interests",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "The Reputation Graph of Silicon Valley | Introducing Cosign",
-      "url": "https://a16z.simplecast.com/episodes/the-reputation-graph-of-silicon-valley-introducing-cosign-qLcU00IT",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-25T14:00:00+00:00",
-      "summary": "a16z’s Erik Torenberg sits down with Josh Elman, Olivia Moore, and David Booth to introduce Cosign, a new product built around professional reputation and the people, companies, and products you’re willing to put your name behind. They unpack a simple idea at the heart of Silicon...",
-      "tags": [
-        "AI Strategy",
-        "Career",
-        "Hardware Differentiation"
       ],
       "is_fallback": true
     }
