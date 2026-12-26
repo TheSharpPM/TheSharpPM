@@ -1,7 +1,69 @@
 {
-  "updated": "2026-12-25T11:56:39.667835+00:00",
-  "total": 967,
+  "updated": "2026-12-26T11:26:48.185073+00:00",
+  "total": 969,
   "items": [
+    {
+      "title": "The AI Glasses Sold Out at ₩650,000, So I Bought a Pair for ₩30,000–40,000",
+      "url": "https://medium.com/@mypoohut/the-ai-glasses-sold-out-at-650-000-so-i-bought-a-pair-for-30-000-40-000-d7d413ff50ab?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-26T10:18:09+00:00",
+      "summary": "In short: After reading about expensive AI glasses, I bought a cheap pair. Gemini could hear me through them, but it couldn’t see through… Continue reading on Medium »",
+      "tags": [
+        "AI Strategy",
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Beyond Words: The craft of being understood in the age of AI",
+      "url": "https://medium.com/design-bootcamp/beyond-words-the-craft-of-being-understood-in-the-age-of-ai-9effd9a9865f?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-26T10:14:31+00:00",
+      "summary": "How designers are best set up to articulate the complexities of human meaning in a world built on data. Continue reading on Bootcamp »",
+      "tags": [
+        "AI Strategy",
+        "Product Design"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "The All-in-One Platform Lie. Start With One Craigslist Category Instead",
+      "url": "https://medium.com/@covalescu.andrei/the-all-in-one-platform-lie-start-with-one-craigslist-category-instead-853f134d92d3?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-25T17:10:41+00:00",
+      "summary": "Craigslist bundled jobs, housing, rooms and services into one wall of links. Airbnb, Zillow, Indeed and Thumbtack built huge businesses by… Continue reading on Medium »",
+      "tags": [
+        "Platform Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Your Users Made Something. Will They Come Back to It?",
+      "url": "https://blog.cubed.run/your-users-made-something-will-they-come-back-to-it-d460afe15a89?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-25T15:57:46+00:00",
+      "summary": "Suno’s product chief says the behavior most tied to retention is people returning to hear songs they made. Continue reading on Cubed »",
+      "tags": [
+        "Retention"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Google Flow Agent",
+      "url": "https://www.producthunt.com/products/google-flow",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-25T12:39:59+00:00",
+      "summary": "Make a 60-second video with voice and music in one chat Discussion | Link",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "Part 2 — More Carriers Don’t Mean a Better Delivery Platform",
       "url": "https://medium.com/@ali.yzv/part-2-more-carriers-dont-mean-a-better-delivery-platform-e63442defa82?source=rss------product_strategy-5",
@@ -203,6 +265,18 @@
       "tags": [
         "AI Tools",
         "Career",
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Vercel Racing Club",
+      "url": "https://www.producthunt.com/products/vercel",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-23T19:42:12+00:00",
+      "summary": "Race against drivers trained by leading AI models Discussion | Link",
+      "tags": [
         "AI Strategy"
       ],
       "is_fallback": true
@@ -12051,59 +12125,6 @@
       "tags": [
         "AI Strategy",
         "Career"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "- :   …",
-      "url": "https://elevatemindset82.medium.com/-d80971394a81?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-27T10:14:07+00:00",
-      "summary": "From chaos to consistency: a practical, psychology-backed guide to CMMI, process maturity, workplace behavior, real-world examples, and… Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Building a Team at AI Speed | Harvey’s Maggie Landers",
-      "url": "https://a16z.simplecast.com/episodes/building-a-team-at-ai-speed-harveys-maggie-landers-1mxeFqtp",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-27T10:00:00+00:00",
-      "summary": "a16z’s Katie Kirsch sits down with Harvey VP of Talent Maggie Landers to discuss what happens inside a company growing at AI speed, and how you preserve culture while adding more than 1,000 employees in a year. Maggie explains why Harvey prioritizes progress over perfection, how",
-      "tags": [
-        "AI Strategy",
-        "Prioritization",
-        "Product Culture"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "🔮 The pros and cons of collective AI #603",
-      "url": "https://www.exponentialview.co/p/ev-603",
-      "source": "Exponential View",
-      "type": "trend",
-      "date": "2026-09-27T04:06:52+00:00",
-      "summary": "AGI and new moral subjects; ChatGPT drives a car; energy and AI need each other++",
-      "tags": [
-        "AI Strategy",
-        "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "🧠 Community Wisdom: AI doomerism, speeding up discovery in a big org, verifying engineering answers as a new PM, where analytics adds the most value, and more",
-      "url": "https://www.lennysnewsletter.com/p/community-wisdom-ai-doomerism-speeding",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-09-26T17:54:02+00:00",
-      "summary": "Community Wisdom 300",
-      "tags": [
-        "AI Strategy",
-        "Community",
-        "Metrics"
       ],
       "is_fallback": true
     }
