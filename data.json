@@ -1,7 +1,118 @@
 {
-  "updated": "2026-12-26T11:26:48.185073+00:00",
-  "total": 969,
+  "updated": "2026-12-27T11:35:15.665369+00:00",
+  "total": 968,
   "items": [
+    {
+      "title": "One Latte, Two Funnels. The Key Difference Between a Web Quiz and In-App Onboarding",
+      "url": "https://medium.com/@juliapiratova/one-latte-two-funnels-the-key-difference-between-a-web-quiz-and-in-app-onboarding-8083af3dbadc?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-27T11:17:25+00:00",
+      "summary": "Try 2 interactive prototypes for a fictional calorie tracker. The web quiz builds a menu around your latte. In the app, log it in one tap. Continue reading on Medium »",
+      "tags": [
+        "Growth",
+        "Product Design"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Now That We Can Build Almost Anything, How Do We Decide What’s Worth Building?",
+      "url": "https://uxavic.medium.com/now-that-we-can-build-almost-anything-how-do-we-decide-whats-worth-building-3965b8bb6f4d?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-27T10:48:13+00:00",
+      "summary": "Revisiting guest checkout, AI and the cost of getting a product decision wrong. Continue reading on Medium »",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Beyond the Search Bar: Why US Companies Need a Product Design Director for AI Search Platforms in…",
+      "url": "https://medium.com/@Vikasrajputusa/beyond-the-search-bar-why-us-companies-need-a-product-design-director-for-ai-search-platforms-in-8b010ca9d161?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-27T09:48:26+00:00",
+      "summary": "A Product Design Director for AI Search Platforms helps organizations transform traditional search experiences into intelligent… Continue reading on Medium »",
+      "tags": [
+        "AI Strategy",
+        "Platform Strategy",
+        "Product Design"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Output is cheap now, but the thinking is missing",
+      "url": "https://medium.com/clarity-notepad/output-is-cheap-now-but-the-thinking-is-missing-5c635350c10a?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-27T08:44:12+00:00",
+      "summary": "Why we built Clarity Notepad — the notepad for product thinking Continue reading on Clarity Notepad »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "🔮 The reads that shaped our 2026",
+      "url": "https://www.exponentialview.co/p/key-reads-2026",
+      "source": "Exponential View",
+      "type": "trend",
+      "date": "2026-12-27T07:14:28+00:00",
+      "summary": "The team and I have picked our top key reads from the 160 we have covered in our Sunday wondermissives this year.",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Blood Browser",
+      "url": "https://www.producthunt.com/products/blood-browser",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-27T04:13:34+00:00",
+      "summary": "A 26 MB headless browser written from scratch in Blood Discussion | Link",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "2027 – The Year of the Product Model",
+      "url": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+      "source": "SVPG",
+      "type": "article",
+      "date": "2026-12-26T18:48:05+00:00",
+      "summary": "In this article, I’m going to make a big prediction for 2027. But let me admit this up front: my prediction may just be wishful thinking. And further, it’s not the first year I’ve made this prediction. Yet even with those caveats, I do think there are some very meaningful signals...",
+      "tags": [
+        "Hardware Differentiation"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "whatthefuck.in",
+      "url": "https://www.producthunt.com/products/whatthefuck-in",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-26T16:46:28+00:00",
+      "summary": "Everyday things, cut in half. A new chart every day. Discussion | Link",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "🔮 Why AI might reverse the science slowdown",
+      "url": "https://www.exponentialview.co/p/three-ways-ai-unjams-science",
+      "source": "Exponential View",
+      "type": "trend",
+      "date": "2026-12-26T11:43:44+00:00",
+      "summary": "Silos, slow experiments and complexity are holding discovery back.",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "The AI Glasses Sold Out at ₩650,000, So I Bought a Pair for ₩30,000–40,000",
       "url": "https://medium.com/@mypoohut/the-ai-glasses-sold-out-at-650-000-so-i-bought-a-pair-for-30-000-40-000-d7d413ff50ab?source=rss------product_management-5",
@@ -12002,129 +12113,6 @@
       "summary": "Watch now (26 mins) | 🎙️ Jev returns type-safe structured values instead of text, which makes it the fastest, cheapest classification layer I’ve ever put in a pipeline—and this week I shipped three real projects with it",
       "tags": [
         "Product Culture"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "A engenharia reversa é o novo jeito de estudar",
-      "url": "https://cleitonmafra.medium.com/a-engenharia-reversa-%C3%A9-o-novo-jeito-de-estudar-2d00effabacf?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-28T10:51:44+00:00",
-      "summary": "Mês passado estive na Codecon e um dos participantes me parou com uma pergunta que ficou girando na minha cabeça nos dias seguintes. Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "How boAt Conquered India’s Consumer Tech Market: A Product & Marketing Teardown",
-      "url": "https://medium.com/@naravindr321/how-boat-conquered-indias-consumer-tech-market-a-product-marketing-teardown-ce83a17f29cc?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-28T10:49:42+00:00",
-      "summary": "Tags: Marketing Strategy | Consumer Electronics | Product Management Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Timeless Code",
-      "url": "https://www.producthunt.com/products/timeos",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-28T10:37:27+00:00",
-      "summary": "Meeting notetaker that installs and runs inside Claude Code Discussion | Link",
-      "tags": [
-        "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Apps, Agents, and Aggregation",
-      "url": "https://stratechery.com/2026/apps-agents-and-aggregation/",
-      "source": "Stratechery",
-      "type": "trend",
-      "date": "2026-09-28T10:25:37+00:00",
-      "summary": "Agents are the ultimate Aggregators; they reveal apps as a means, not an ends, and providing them is tech's biggest prize.",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "AI Can Write Code. Why Isn’t Software Better?",
-      "url": "https://a16z.simplecast.com/episodes/ai-can-write-code-why-isnt-software-better-je38wEkC",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-28T10:00:00+00:00",
-      "summary": "a16z’s Ben Horowitz and Martin Casado sit down with TypeSafe AI founder Diogo Almeida to ask a simple question: AI has become remarkably capable, so where is all the automation? Diogo argues that coding agents may help us write software faster, but the software they produce still...",
-      "tags": [
-        "AI Strategy",
-        "AI Tools",
-        "Automation"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Zumbo",
-      "url": "https://www.producthunt.com/products/zumbo",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-28T07:36:26+00:00",
-      "summary": "Open source local AI voice-to-text for Mac for private STT Discussion | Link",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Antes de operar, diagnostica",
-      "url": "https://manuarjo.medium.com/antes-de-operar-hay-que-diagnosticar-7d2bc77fbfa6?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-28T07:31:33+00:00",
-      "summary": "Construir se ve y descubrir no. Esa asimetría explica por qué tantos equipos entregan rápido y aciertan poco. Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "MuM",
-      "url": "https://www.producthunt.com/products/mum-multi-project-markdown",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-28T05:04:26+00:00",
-      "summary": "A reading-first Markdown engine for macOS Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "The 7-Part Test I Run on a Startup Idea Before Anyone Writes Code",
-      "url": "https://medium.com/startup-insider-edge/the-7-part-test-i-run-on-a-startup-idea-before-anyone-writes-code-b48ce86fa33c?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-27T15:06:22+00:00",
-      "summary": "I automated it and ran 50 startups through it in two weeks. The same seven checks separated the ready from the not-ready every time. Continue reading on StartupInsider »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "The grief, loneliness, and burnout sweeping through the tech industry right now | Molly Graham",
-      "url": "https://www.lennysnewsletter.com/p/the-grief-loneliness-and-burnout",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-09-27T12:32:18+00:00",
-      "summary": "Listen now (94 mins) | Molly Graham revisits her famous career advice for the AI era, and explains why delegating to a robot is nothing like delegating to a human",
-      "tags": [
-        "AI Strategy",
-        "Career"
       ],
       "is_fallback": true
     }
