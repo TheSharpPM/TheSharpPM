@@ -1,6 +1,11 @@
 {
   "editions": [
     {
+      "date": "2026-12-27",
+      "headline_theme": "AI Hype Is Not a Feature Toggle",
+      "file": "agent/2026-12-27.json"
+    },
+    {
       "date": "2026-12-20",
       "headline_theme": "Outcomes, AI Hype, and the Unseen Hardware Bottleneck",
       "file": "agent/2026-12-20.json"
@@ -181,5 +186,5 @@
       "file": "agent/2026-05-03.json"
     }
   ],
-  "updated_at": "2026-12-20T13:11:47.278255+00:00"
+  "updated_at": "2026-12-27T14:27:28.246029+00:00"
 }

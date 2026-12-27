@@ -1,0 +1,47 @@
+{
+  "edition": "2026-12-27",
+  "headline_theme": "AI Hype Is Not a Feature Toggle",
+  "target_audience": "Lead/Principal PM",
+  "hook_source": "SVPG",
+  "editorial": "SVPG warns that the AI hype is reshaping the product role, but most PMs are still treating AI like a feature toggle. The article makes it clear: if you aren’t the one writing the AI narrative, someone else will—often with a narrower view that leaves the rest of the organization scrambling. That misalignment shows up in boardrooms, where senior leaders demand a story that ties AI to revenue, not a showcase of model accuracy.\n\nThe same pattern repeats across the ecosystem. Mind the Product’s guide to board alignment stresses that a crisp, outcomes‑first pitch wins the funding and patience needed for any AI rollout. Meanwhile, Reforge pulls the rug out from under the “run‑more‑experiments” mantra, showing that without a hierarchy of hypotheses, data becomes background noise. Even the classic pitfalls of product experimentation—over‑testing, under‑thinking—are amplified when the variable is a black‑box model. The Information’s coverage of Google’s Gemi experiment pushes the opposite view: rapid, aggressive iteration can win market share even if the underlying AI isn’t fully proven. SVPG’s warning that product leaders must own the AI narrative echoes the board‑alignment playbook: without a unified story, cross‑functional teams end up building siloed prototypes that never converge. This tension forces Lead PMs to decide whether to double‑down on disciplined hypothesis‑driven work or to gamble on speed to capture early adopters.\n\nFor Lead/Principal PMs, the choice isn’t abstract—it’s the lever you pull daily. Your credibility with the board hinges on a tight, outcome‑oriented AI story that you can defend with hard metrics. Your team’s sprint cadence must be governed by a hypothesis hierarchy that turns every test into a decision point, not a data dump. And when the market rewards speed, you need a rapid‑iteration framework that still respects the strategic guardrails you’ve set. Finally, embed a quarterly AI health check with the exec team to surface drift early, ensuring the roadmap stays tethered to measurable business impact. Master these three moves, and you’ll turn AI from a hype‑driven gamble into a disciplined growth engine.",
+  "key_takeaways": [
+    "AI is a strategic lever, not a switch you flip on a product screen.",
+    "Board alignment requires an outcomes‑first narrative, not a demo‑first pitch.",
+    "Experimentation without a hypothesis hierarchy dilutes insight and stalls progress.",
+    "Blindly sprinting on AI features can backfire, but disciplined rapid iteration can capture early advantage if grounded in clear success metrics."
+  ],
+  "must_reads": [
+    {
+      "source": "SVPG",
+      "title": "AI and the Future of the Product Role",
+      "url": "https://www.svpg.com/ai-and-the-future-of-the-product-role/",
+      "why": "The piece insists that product leaders must become the AI narrative architects, not just the custodians of a new model. Ignoring that mandate leaves you vulnerable to half‑baked rollouts that erode trust across the org."
+    },
+    {
+      "source": "Mind the Product",
+      "title": "How to Get Alignment from the Board with Your AI Strategy",
+      "url": "https://www.mindtheproduct.com/how-to-get-alignment-from-the-board-with-your-ai-strategy-karen-stroup-chief-digital-officer-wex",
+      "why": "Board‑level buy‑in collapses unless you frame AI as a revenue lever, not a tech demo; skipping this forces Lead PMs into months of pilots that never scale."
+    },
+    {
+      "source": "Reforge",
+      "title": "You Cannot Be Data‑Driven with Experimentation",
+      "url": "https://www.reforge.com/blog/you-cannot-be-data-driven-with-experimentation",
+      "why": "Reforge demolishes the myth that endless A/B tests replace strategic thinking; without a hypothesis hierarchy, data becomes noise and decision‑fatigue."
+    }
+  ],
+  "contrarian": {
+    "note": "The article argues that aggressive prioritization and rapid iteration, even with shaky AI foundations, can win market share—a direct counterpoint to the cautionary tone of the must‑reads.",
+    "source": "The Information",
+    "title": "Prioritize Product Roadmap – Google’s Gemi Experiment",
+    "url": "https://www.theinformation.com/articles/prioritize-product-roadmap-google-gemi"
+  },
+  "also_worth": [],
+  "pm_homework": [
+    "Craft a one‑page AI vision that ties model impact to a top‑line business outcome and present it at the next executive sync.",
+    "Audit your active experiments: ensure each has a hypothesis, a success metric, and a decision rule before the next sprint.",
+    "Map the AI feature roadmap against the board’s strategic priorities, flagging any mis‑aligned items for immediate reprioritization."
+  ],
+  "generated_at": "2026-12-27T14:27:28.245758+00:00",
+  "model_used": "openai/gpt-oss-120b"
+}
