@@ -1,7 +1,94 @@
 {
-  "updated": "2026-12-27T11:35:15.665369+00:00",
-  "total": 968,
+  "updated": "2026-12-28T13:52:44.185245+00:00",
+  "total": 960,
   "items": [
+    {
+      "title": "Who writes PRDs in 2027?",
+      "url": "https://medium.com/@csababaloghcse/who-writes-prds-in-2027-ccbb85cef8c2?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-28T13:35:12+00:00",
+      "summary": "Someone asked me lately: “How are you writing PRDs?”. I froze for a bit, because I haven’t written one in years. Or at least, we never… Continue reading on Medium »",
+      "tags": [
+        "Communication"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "What Is the Best Product Management Certification in 2027? Top Certifications Compared",
+      "url": "https://medium.com/agile-methodologies/what-is-the-best-product-management-certification-in-2027-top-certifications-compared-015e8f0f1423?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-28T13:35:11+00:00",
+      "summary": "The best product management certification in 2027 depends on your experience, budget, and career objectives. BVOP® Certified Product… Continue reading on Agile methodologies »",
+      "tags": [
+        "Career"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+      "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+      "source": "Lenny's Newsletter",
+      "type": "article",
+      "date": "2026-12-28T13:02:52+00:00",
+      "summary": "Watch now (27 mins) | 🎙️ Loom’s Zach Waugh and Rick Messer show how they rebuilt the Loom Mac app from scratch with AI in six weeks",
+      "tags": [
+        "AI Strategy",
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Smarter Models Won’t Save Your Product. Better Context Will.",
+      "url": "https://blog.cubed.run/smarter-models-wont-save-your-product-better-context-will-e0682e918400?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-28T11:55:21+00:00",
+      "summary": "Microsoft, OpenAI, Nvidia, and Notion all made context the center of their December AI bets. Continue reading on Cubed »",
+      "tags": [
+        "AI Strategy",
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "What Does a Product Design Director Do in 2027? A Guide for US Companies",
+      "url": "https://medium.com/@Vikasrajputusa/what-does-a-product-design-director-do-in-2027-a-guide-for-us-companies-06062bd87e7c?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-28T11:45:37+00:00",
+      "summary": "A Product Design Director in the USA connects customer needs, product strategy, design team performance, and business goals. For US-based… Continue reading on Medium »",
+      "tags": [
+        "Product Design",
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "🔮 Solar after sunset",
+      "url": "https://www.exponentialview.co/p/solar-after-sunset",
+      "source": "Exponential View",
+      "type": "trend",
+      "date": "2026-12-28T11:24:27+00:00",
+      "summary": "Cheap batteries extend our solar supercycle model. But flying cars and humanoid robots will need another breakthrough.",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "REPLAY: Mellody Hobson and Ben Horowitz Talk Investing, Career, and Star Wars! [2016]",
+      "url": "https://a16z.simplecast.com/episodes/replay-mellody-hobson-and-ben-horowitz-talk-investing-career-and-star-wars-2016-Oyeh0hmU",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-12-28T11:00:00+00:00",
+      "summary": "How did Mellody Hobson find her way into investing? In this conversation from the 2015 a16z Tech Summit, Hobson talks with Ben Horowitz about her path into finance, how she developed as an investor, and how she was reading the markets at the time. The conversation also turns to S...",
+      "tags": [
+        "Career"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "One Latte, Two Funnels. The Key Difference Between a Web Quiz and In-App Onboarding",
       "url": "https://medium.com/@juliapiratova/one-latte-two-funnels-the-key-difference-between-a-web-quiz-and-in-app-onboarding-8083af3dbadc?source=rss------product_management-5",
@@ -74,6 +161,18 @@
       "summary": "A 26 MB headless browser written from scratch in Blood Discussion | Link",
       "tags": [
         "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "2027 – The Year of the Product Model",
+      "url": "https://www.svpg.com/year-of-the-product-model/",
+      "source": "SVPG",
+      "type": "article",
+      "date": "2026-12-26T18:48:05+00:00",
+      "summary": "In this article, I’m going to make a big prediction for 2027. But let me admit this up front: my prediction may just be wishful thinking. And further, it’s not the first year I’ve made this prediction. Yet even with those caveats, I do think there are some very meaningful signals...",
+      "tags": [
+        "Hardware Differentiation"
       ],
       "is_fallback": true
     },
@@ -11916,201 +12015,6 @@
       "type": "event",
       "date": "2026-09-29T15:06:18+00:00",
       "summary": "Catch up with all sessions from Product-Led Summit San Francisco, including insights from eBay, Microsoft, Mastercard, RingCentral, and more.",
-      "tags": [
-        "Product Culture"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Prefer",
-      "url": "https://www.producthunt.com/products/prefer-2",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-29T13:37:08+00:00",
-      "summary": "The execution layer for AEO Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "All of the Lenny & Friends Summit talks are now online!",
-      "url": "https://www.lennysnewsletter.com/p/all-of-the-lenny-and-friends-summit",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-09-29T13:15:57+00:00",
-      "summary": "Plus, some reflections and takeaways from the day",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Unpacking Innovation - All Things Product Podcast with Teresa Torres & Petra Wille",
-      "url": "https://www.producttalk.org/unpacking-innovation-all-things-product-podcast-with-teresa-torres-petra-wille/",
-      "source": "Product Talk",
-      "type": "article",
-      "date": "2026-09-29T13:00:27+00:00",
-      "summary": "Listen to this episode on: Spotify | Apple Podcasts Is innovation the goal — or just a byproduct of solving customer problems well? In this episode of All Things Product, Petra Wille and Teresa Torres unpack one of the most misused words in product: \"innovation.\" Teresa makes the...",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Phare C1®",
-      "url": "https://www.producthunt.com/products/phare-c1",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-29T12:51:48+00:00",
-      "summary": "A smoke alarm that detects fire, not toast. Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "OpenBot",
-      "url": "https://www.producthunt.com/products/openbot-3",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-29T12:36:29+00:00",
-      "summary": "Grok Bot alternative: free, local, open-source, multiplayer Discussion | Link",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Where the deterministic boundary goes  in agent design",
-      "url": "https://www.productledalliance.com/where-the-deterministic-boundary-goes-in-agent-design/",
-      "source": "Product-Led Alliance",
-      "type": "event",
-      "date": "2026-09-29T12:00:49+00:00",
-      "summary": "The boundary between a correct answer and a good one.",
-      "tags": [
-        "Product Culture"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Managing the Talent Portfolio: Skill, Will, or Wrong Role? (Performance Mgmt. Series 5/7)",
-      "url": "https://medium.com/swlh/managing-the-talent-portfolio-skill-will-or-wrong-role-performance-mgmt-series-5-7-6f50436d98b9?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-29T10:54:52+00:00",
-      "summary": "On almost every team, high performers raise the bar, steady performers deliver reliably, and some individuals fall below the role’s… Continue reading on The Startup »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Studying Management Is a Real Challenge!",
-      "url": "https://medium.com/illumination/studying-management-is-a-real-challenge-845e227085cc?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-09-29T10:48:56+00:00",
-      "summary": "“Management? It’s just part of business. How hard can it be?” Continue reading on ILLUMINATION »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "One More Note on Agents, Meta Connect, Meta Enterprise Platform",
-      "url": "https://stratechery.com/2026/one-more-note-on-agents-meta-connect-meta-enterprise-platform/",
-      "source": "Stratechery",
-      "type": "trend",
-      "date": "2026-09-29T10:00:00+00:00",
-      "summary": "Meta has the chance to own the consumer agentic space; going for enterprise is a big mistake.",
-      "tags": [
-        "Platform Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "The Personal Agent Race Is Here | Anish Acharya & David Pawlan",
-      "url": "https://a16z.simplecast.com/episodes/the-personal-agent-race-is-here-anish-acharya-david-pawlan-ZNslbKZk",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-09-29T10:00:00+00:00",
-      "summary": "a16z General Partner Anish Acharya sits down with Assistant Benchmark creator David Pawlan to unpack the sudden explosion of personal AI agents and what it will take for one to become part of everyday life. David has been testing dozens of assistants across real-world tasks, from...",
-      "tags": [
-        "AI Strategy",
-        "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Agile's Real Opponent Was Never Waterfall",
-      "url": "https://www.productcoalition.com/p/agiles-real-opponent-was-never-waterfall",
-      "source": "Product Coalition",
-      "type": "article",
-      "date": "2026-09-29T08:01:18+00:00",
-      "summary": "Nine years of Product Coalition writing keep landing on the same obstacle, and no framework removes it",
-      "tags": [
-        "Communication"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "m’kay",
-      "url": "https://www.producthunt.com/products/m-kay",
-      "source": "Product Hunt",
-      "type": "trend",
-      "date": "2026-09-29T02:18:05+00:00",
-      "summary": "One voice for all your coding agents, from your phone Discussion | Link",
-      "tags": [
-        "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "🎙️ How I AI: Jev for beginners + I left Claude for months, Opus 5.5 brought me back + Opus 5.5 vs. GPT-6 Sol bench",
-      "url": "https://www.lennysnewsletter.com/p/how-i-ai-jev-for-beginners-i-left",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-09-28T15:03:13+00:00",
-      "summary": "Your weekly listens from How I AI, part of the Lenny's Podcast Network",
-      "tags": [
-        "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Zanda Health: Product Owner",
-      "url": "https://weworkremotely.com/remote-jobs/zanda-health-product-owner",
-      "source": "We Work Remotely",
-      "type": "job",
-      "date": "2026-09-28T14:39:57+00:00",
-      "summary": "Headquarters: Australia URL: https://zandahealth.com/eu/ Product Owner Remote | Permanent Contractor | Core EU Collaboration Hours Reports to: Product Manager Are you a product driven problem solver who enjoys turning customer insight into things that actually get built? Do you l...",
-      "tags": [
-        "Career",
-        "Prioritization",
-        "Stakeholders"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "📈 Monday data: Damming the slop floods",
-      "url": "https://www.exponentialview.co/p/monday-data-damming-the-slop-floods",
-      "source": "Exponential View",
-      "type": "trend",
-      "date": "2026-09-28T14:38:32+00:00",
-      "summary": "AI makes content cheap. Who pays to make it trustworthy?",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Jev for beginners: how to use it and what to build",
-      "url": "https://www.lennysnewsletter.com/p/jev-for-beginners-how-to-use-it-and",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-09-28T12:03:04+00:00",
-      "summary": "Watch now (26 mins) | 🎙️ Jev returns type-safe structured values instead of text, which makes it the fastest, cheapest classification layer I’ve ever put in a pipeline—and this week I shipped three real projects with it",
       "tags": [
         "Product Culture"
       ],
