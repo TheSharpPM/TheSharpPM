@@ -1,7 +1,119 @@
 {
-  "updated": "2026-12-29T13:17:22.754389+00:00",
-  "total": 955,
+  "updated": "2026-12-30T12:30:43.897252+00:00",
+  "total": 956,
   "items": [
+    {
+      "title": "A $0 AI Study Stack Covers What Most Paid Apps Sell",
+      "url": "https://forasoft.medium.com/a-0-ai-study-stack-covers-what-most-paid-apps-sell-8bf88ab8786e?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-30T12:01:01+00:00",
+      "summary": "Nine AI study tools, priced as of October 2026 and matched to the learner each one fits Continue reading on Medium »",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "From Front-End to Product Management: Day 3",
+      "url": "https://medium.com/@atefeh_sa93/from-front-end-to-product-management-day-3-0b9d0475fcce?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2026-12-30T11:31:26+00:00",
+      "summary": "People Don’t Want Gold Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "REPLAY: Straight Outta Compton, The Interview [2015]",
+      "url": "https://a16z.simplecast.com/episodes/replay-straight-outta-compton-the-interview-2015-xCz5OZFo",
+      "source": "a16z Podcast",
+      "type": "podcast",
+      "date": "2026-12-30T11:00:00+00:00",
+      "summary": "How do you bring the story of N.W.A. to the screen? After an early screening of Straight Outta Compton, Ben Horowitz leads a conversation with N.W.A. founding member and film producer Ice Cube, director F. Gary Gray, and cast members Corey Hawkins, Jason Mitchell, and O’Shea Jack...",
+      "tags": [
+        "Career"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Product management — the payment worked, the product didn’t",
+      "url": "https://medium.com/design-bootcamp/product-management-the-payment-worked-the-product-didnt-03ccae725584?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-30T10:32:29+00:00",
+      "summary": "My first real customer paid. Every AI call they made that day failed, because the account that had run dry was mine. Continue reading on Bootcamp »",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "🔮 What to watch in the AI economy in 2027",
+      "url": "https://www.exponentialview.co/p/ai-economy-2027",
+      "source": "Exponential View",
+      "type": "trend",
+      "date": "2026-12-30T08:30:53+00:00",
+      "summary": "$200 billion of AI spend and the signals that matter for the year ahead",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Vertical SaaS Startups in India: Which Workflow Should You Build First?",
+      "url": "https://medium.com/@connect_4251/vertical-saas-startups-in-india-which-workflow-should-you-build-first-c3a4ab93146d?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2026-12-30T06:12:27+00:00",
+      "summary": "The first workflow should give customers a reason to use the product again and founders a way to learn what to build next. Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Bybit: EU Product Operations Expert - Assets & Liquidity",
+      "url": "https://weworkremotely.com/remote-jobs/bybit-eu-product-operations-expert-assets-liquidity?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-30T02:15:03+00:00",
+      "summary": "Headquarters: Europe - Remote About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first m...",
+      "tags": [
+        "Metrics",
+        "Platform Strategy",
+        "Career"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Bloodmotion",
+      "url": "https://www.producthunt.com/products/bloodmotion",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-29T21:35:14+00:00",
+      "summary": "Open-source software to turn HTML to video without a browser Discussion | Link",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "NVIDIA: Senior System Software Engineer",
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-system-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-29T16:00:04+00:00",
+      "summary": "Headquarters: US, CA, Remote NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of",
+      "tags": [
+        "AI Strategy",
+        "Career",
+        "AI Tools"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "7 Stages of Mobile App Development: What to Get Right Before You Build",
       "url": "https://medium.com/@zyntechlabs/7-stages-of-mobile-app-development-what-to-get-right-before-you-build-180e1d34db30?source=rss------product_management-5",
@@ -48,6 +160,18 @@
       "summary": "Netflix went from mailing DVDs to streaming and then to making its own shows. In this conversation recorded for the Commonwealth Club of California, Netflix co-founder Reed Hastings joins Ben Horowitz to discuss the management choices behind those shifts and the ideas in his book...",
       "tags": [
         "Product Culture"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "YapShelf",
+      "url": "https://www.producthunt.com/products/yapshelf",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-29T06:23:27+00:00",
+      "summary": "Turn the AI chats you already have into a second brain Discussion | Link",
+      "tags": [
+        "AI Strategy"
       ],
       "is_fallback": true
     },
@@ -11834,123 +11958,6 @@
       "tags": [
         "AI Strategy",
         "Career"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "OpenAI launched a tool this summer that looks exactly like a shot at Wix and Squarespace.",
-      "url": "https://medium.com/@olugbenga.akinwumi/openai-launched-a-tool-this-summer-that-looks-exactly-like-a-shot-at-wix-and-squarespace-ecac2e332858?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-10-01T10:32:51+00:00",
-      "summary": "OpenAI launched a tool this summer that looks exactly like a shot at Wix and Squarespace. Describe a website, ChatGPT builds it, you get a… Continue reading on Medium »",
-      "tags": [
-        "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "An Interview with Jason Del Rey About Muse, Amazon, and Walmart",
-      "url": "https://stratechery.com/2026/an-interview-with-jason-del-rey-about-muse-amazon-and-walmart/",
-      "source": "Stratechery",
-      "type": "trend",
-      "date": "2026-10-01T10:00:00+00:00",
-      "summary": "An interview with Jason Del Rey about Amazon versus Meta, which is a continuation of the oldest battle in retail between Amazon and Walmart.",
-      "tags": [
-        "Career"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "You can't prove AI value with metrics that don't  ask a user: Q&A with Keith Zubchevich, CEO of Conviva",
-      "url": "https://www.productledalliance.com/you-cant-prove-ai-value-with-metrics-that-dont-ask-a-user-q-a-with-keith-zubchevich-ceo-of-conviva/",
-      "source": "Product-Led Alliance",
-      "type": "event",
-      "date": "2026-10-01T09:31:42+00:00",
-      "summary": "Discover why AI agents can pass every check and still lose customers, and how product leaders should measure agent quality.",
-      "tags": [
-        "AI Strategy",
-        "AI Tools",
-        "Leadership"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "The Loan Nobody Wrote Down",
-      "url": "https://www.productcoalition.com/p/the-loan-nobody-wrote-down",
-      "source": "Product Coalition",
-      "type": "article",
-      "date": "2026-10-01T08:01:34+00:00",
-      "summary": "Technical debt is borrowing, and the terms get agreed long after the money is spent",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Vercel: Product Manager, Dashboard",
-      "url": "https://weworkremotely.com/remote-jobs/vercel-product-manager-dashboard",
-      "source": "We Work Remotely",
-      "type": "job",
-      "date": "2026-10-01T07:30:56+00:00",
-      "summary": "Headquarters: Remote - United States About Vercel: Vercel is the agentic infrastructure company, freeing people and agents to ship what's next. For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience. No...",
-      "tags": [
-        "Career",
-        "Growth",
-        "Engineering Velocity"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Calm.com: Growth Product Manager",
-      "url": "https://weworkremotely.com/remote-jobs/calm-com-growth-product-manager",
-      "source": "We Work Remotely",
-      "type": "job",
-      "date": "2026-10-01T07:30:44+00:00",
-      "summary": "Headquarters: Remote, United States About Calm Calm is the leading mental health brand on a mission to make the world happier and healthier. Known for its flagship consumer app—ranked #1 in its category with over 180 million downloads and availability in ten languages across 190",
-      "tags": [
-        "Growth",
-        "AI Strategy",
-        "Career"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "The Conversation That Almost Cost a Company Its Renewal",
-      "url": "https://uxplanet.org/the-conversation-that-almost-cost-a-company-its-renewal-e92f95002df7?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-10-01T04:05:56+00:00",
-      "summary": "Part 1 of 4 — Why Your AI Agent Needs a Designer, Not Just a Model Continue reading on UX Planet »",
-      "tags": [
-        "AI Strategy",
-        "AI Tools",
-        "Product Design"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "How to Implement Design Thinking Effectively",
-      "url": "https://yetistudio.medium.com/how-to-implement-design-thinking-effectively-e08156407b90?source=rss------product_strategy-5",
-      "source": "Medium Strategy",
-      "type": "article",
-      "date": "2026-09-30T18:27:50+00:00",
-      "summary": "Design thinking is a practical way to solve problems by understanding people first, testing ideas early, and improving solutions through… Continue reading on Medium »",
-      "tags": [
-        "Product Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "OpenAI Dev Day 2026: The releases that actually matter",
-      "url": "https://www.lennysnewsletter.com/p/openai-dev-day-2026-the-releases",
-      "source": "Lenny's Newsletter",
-      "type": "article",
-      "date": "2026-09-30T14:45:15+00:00",
-      "summary": "Watch now (24 mins) | 🎙️ Claire tests OpenAI’s DevDay releases, from Dots, Spaces, and Sites to AI-picked thumbnails and a $97 game, and shares what’s worth trying first",
-      "tags": [
-        "AI Strategy",
-        "AI Tools"
       ],
       "is_fallback": true
     }
