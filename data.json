@@ -1,7 +1,96 @@
 {
-  "updated": "2026-12-31T12:53:02.909354+00:00",
+  "updated": "2027-01-01T13:23:07.155633+00:00",
   "total": 953,
   "items": [
+    {
+      "title": "I Started 2027 With Fried Rice",
+      "url": "https://osebi-alabi.medium.com/i-started-2027-with-fried-rice-1bf085e11b09?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2027-01-01T13:05:38+00:00",
+      "summary": "Last year was hard. This year, I am showing my work. Continue reading on Medium »",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "I Don’t Write Code. I Built Our Team’s Tools Anyway.",
+      "url": "https://medium.com/@denalidigital/i-dont-write-code-i-built-our-team-s-tools-anyway-1ab938d527a4?source=rss------product_management-5",
+      "source": "Medium PM",
+      "type": "article",
+      "date": "2027-01-01T11:53:42+00:00",
+      "summary": "What a product manager at Denali made with an AI coding assistant, how the work really went, and the rules that keep it safe. Continue reading on Medium »",
+      "tags": [
+        "AI Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Your Engineers Are Ready. Nobody Has Decided What They’re Building.",
+      "url": "https://medium.com/@zeroto1experts/your-engineers-are-ready-nobody-has-decided-what-theyre-building-4826dea1469f?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2027-01-01T10:31:01+00:00",
+      "summary": "When a startup needs a fractional product manager, what the role does, and how it differs from a fractional CPO Continue reading on Medium »",
+      "tags": [
+        "Leadership"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Rabbit Sold the R1 With No Subscription. Now Its AI Features Are Metered.",
+      "url": "https://medium.com/@deborahprecious48/rabbit-sold-the-r1-with-no-subscription-now-its-ai-features-are-metered-a7a325f55c6b?source=rss------product_strategy-5",
+      "source": "Medium Strategy",
+      "type": "article",
+      "date": "2027-01-01T07:09:55+00:00",
+      "summary": "Rabbit rebuilt its pocket AI gadget on Christmas Eve and ended free AI access, including for owners who did not install the update. Continue reading on Medium »",
+      "tags": [
+        "AI Strategy",
+        "Pricing"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "mindmirror",
+      "url": "https://www.producthunt.com/products/mindmirror-4",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-31T18:49:02+00:00",
+      "summary": "A Mac notes app where your agent answers in the note Discussion | Link",
+      "tags": [
+        "Product Strategy"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Samsara: Regional Sales Director, Asset Tags, Product Specialists",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-regional-sales-director-asset-tags-product-specialists?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-31T14:08:38+00:00",
+      "summary": "Headquarters: Remote - US URL: https://samsara.com Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable in...",
+      "tags": [
+        "Career",
+        "Stakeholders",
+        "Communication"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "Samsara: Regional Sales Director, Connected Asset Maintenance, Product Specialists",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-regional-sales-director-connected-asset-maintenance-product-specialists?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "source": "We Work Remotely",
+      "type": "job",
+      "date": "2026-12-31T14:08:36+00:00",
+      "summary": "Headquarters: Remote - US URL: https://samsara.com Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable in...",
+      "tags": [
+        "Career",
+        "Stakeholders",
+        "Communication"
+      ],
+      "is_fallback": true
+    },
     {
       "title": "ACP, UCP, AP2, x402 and More: Seven Agentic Commerce Protocols in Plain English",
       "url": "https://medium.com/@bhathi18/acp-ucp-ap2-x402-and-more-seven-agentic-commerce-protocols-in-plain-english-eaf2dcdbefa2?source=rss------product_management-5",
@@ -35,6 +124,18 @@
       "summary": "Dapper Dan built a fashion business in Harlem by paying close attention to what his customers wanted to wear. In this conversation with Ben Horowitz about his memoir Made in Harlem, Daniel Day recounts how he turned luxury logos into custom designs for musicians, athletes, and cu...",
       "tags": [
         "Product Design"
+      ],
+      "is_fallback": true
+    },
+    {
+      "title": "meadow",
+      "url": "https://www.producthunt.com/products/meadow-4",
+      "source": "Product Hunt",
+      "type": "trend",
+      "date": "2026-12-31T10:40:09+00:00",
+      "summary": "a computer in a link to build small apps & share them Discussion | Link",
+      "tags": [
+        "Product Strategy"
       ],
       "is_fallback": true
     },
@@ -11817,108 +11918,6 @@
         "AI Strategy",
         "AI Tools",
         "Community"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "🔮 Quick weekend reads: the big AI questions",
-      "url": "https://www.exponentialview.co/p/quick-weekend-reads-the-big-ai-questions",
-      "source": "Exponential View",
-      "type": "trend",
-      "date": "2026-10-03T12:54:07+00:00",
-      "summary": "A short set of readings on some of the biggest questions.",
-      "tags": [
-        "AI Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Beyond the God Model | Alex Atallah & Amjad Masad",
-      "url": "https://a16z.simplecast.com/episodes/beyond-the-god-model-alex-atallah-amjad-masad-OPhKxfHE",
-      "source": "a16z Podcast",
-      "type": "podcast",
-      "date": "2026-10-03T10:00:00+00:00",
-      "summary": "A16z’s Erik Torenberg sits down with OpenRouter’s Alex Atallah and Replit founder and CEO Amjad Masad to discuss why the future of AI may look less like one all-purpose model and more like an ecosystem of specialized models working together. Alex explains why OpenRouter is bettin...",
-      "tags": [
-        "AI Strategy",
-        "Communication",
-        "Platform Strategy"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Why Claude Can’t Be Your PM (Yet)?",
-      "url": "https://samkmbuilds.medium.com/why-claude-cant-be-your-pm-yet-47580857639a?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-10-03T09:48:50+00:00",
-      "summary": "Before we begin, let’s start with the bugging question. Continue reading on Medium »",
-      "tags": [
-        "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "What product designers can learn from McKinsey and Toyota",
-      "url": "https://medium.com/@alesyachuk/what-product-designers-can-learn-from-mckinsey-and-toyota-00e8650cc87a?source=rss------product_management-5",
-      "source": "Medium PM",
-      "type": "article",
-      "date": "2026-10-03T09:38:17+00:00",
-      "summary": "Three frameworks for thinking more clearly about product problems, root causes, and design decisions. Continue reading on Medium »",
-      "tags": [
-        "Product Design"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "Feedzai: Global Solutions Consultant, Identity",
-      "url": "https://weworkremotely.com/remote-jobs/feedzai-global-solutions-consultant-identity",
-      "source": "We Work Remotely",
-      "type": "job",
-      "date": "2026-10-03T07:31:07+00:00",
-      "summary": "Headquarters: Spain Remote At Feedzai, we're building a world of safer money. A world where financial institutions move faster than criminals. Where the payments that fund real lives through salaries, savings, and businesses are protected in real time. We use trusted AI to detect...",
-      "tags": [
-        "Communication",
-        "AI Strategy",
-        "Career"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "6sense: Product Lead, Predictive Platform",
-      "url": "https://weworkremotely.com/remote-jobs/6sense-product-lead-predictive-platform",
-      "source": "We Work Remotely",
-      "type": "job",
-      "date": "2026-10-03T07:31:07+00:00",
-      "summary": "Headquarters: United States, Remote Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with",
-      "tags": [
-        "Career",
-        "AI Strategy",
-        "Growth"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "2026.40: Dots and Question Marks",
-      "url": "https://stratechery.com/2026/dots-and-question-marks/",
-      "source": "Stratechery",
-      "type": "trend",
-      "date": "2026-10-02T17:00:00+00:00",
-      "summary": "The best Stratechery content from the week of September 28, 2026, including Meta's focus, what OpenAI is doing, and Mao and NBA Media Day.",
-      "tags": [
-        "AI Tools"
-      ],
-      "is_fallback": true
-    },
-    {
-      "title": "What Shopify, Netflix, and Klarna  can teach us about working with AI teammates",
-      "url": "https://www.productledalliance.com/shopify-netflix-and-klarna-teach-us-about-ai-teammates/",
-      "source": "Product-Led Alliance",
-      "type": "event",
-      "date": "2026-10-02T15:00:17+00:00",
-      "summary": "Your newest teammate is AI. Here's how to work alongside it.",
-      "tags": [
-        "AI Strategy"
       ],
       "is_fallback": true
     }
